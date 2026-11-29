@@ -6,6 +6,13 @@ on:
         description: CI prerelease tag
         type: string
         required: true
+      emulator_gpu:
+        description: Emulator software GPU backend
+        type: choice
+        options:
+          - swiftshader
+          - lavapipe
+        default: swiftshader
 permissions:
   contents: read
 jobs:
@@ -27,6 +34,7 @@ jobs:
       REALKL_ANDROID_API: ${{ matrix.api }}
       REALKL_ANDROID_IMAGE: ${{ matrix.image }}
       REALKL_ANDROID_VARIANT: ${{ matrix.variant }}
+      REALKL_ANDROID_GPU: ${{ inputs.emulator_gpu }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Probe hosted hardware virtualization

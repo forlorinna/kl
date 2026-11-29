@@ -18,7 +18,7 @@ cli="$sdk/cmdline-tools/latest/bin"
 "$cli/sdkmanager" --sdk_root="$sdk" platform-tools emulator "$image" > "$evidence/packages.txt" 2>&1
 "$sdk/emulator/emulator" -accel-check | tee "$evidence/acceleration.txt"
 "$cli/avdmanager" create avd --name RealKLTest --package "$image" --device pixel_7 < <(printf 'no\n')
-"$sdk/emulator/emulator" -avd RealKLTest -accel on -no-window -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu swiftshader -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
+"$sdk/emulator/emulator" -avd RealKLTest -accel on -no-window -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu "${REALKL_ANDROID_GPU:-swiftshader}" -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
 emulator_pid=$!
 adb=("$sdk/platform-tools/adb" -s emulator-5554)
 finish() {
@@ -133,12 +133,18 @@ PY
     pedal_y="$((968 * height / 1080))"
     "${adb[@]}" shell input swipe "$pedal_x" "$pedal_y" "$pedal_x" "$pedal_y" 4300
     "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-driving.txt"
-    grep -q 'REALKL_CORRIDOR_MOVED' "$evidence/corridor-driving.txt"
 fi
-if grep -Ei 'Program linking failed|active uniforms exceed|Could not initialize Vulkan|Fatal signal' \
+if grep -Ei 'Program linking failed|active uniforms exceed|Could not initialize Vulkan|present to Vulkan queue|Fatal signal' \
     "$evidence/app.txt" "$evidence"/corridor-*.txt; then
     echo 'The observed application had a graphics failure.'
     exit 1
+fi
+if [[ -f "$evidence/corridor-driving.txt" ]]; then
+    grep -q 'REALKL_CORRIDOR_MOVED' "$evidence/corridor-driving.txt"
+    if cmp -s "$evidence/title.png" "$evidence/corridor.png"; then
+        echo 'The menu and driving captures were identical.'
+        exit 1
+    fi
 fi
 "${adb[@]}" install --streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
 grep -q '^Success' "$evidence/same-version-reinstall.txt"
