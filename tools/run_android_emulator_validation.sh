@@ -25,7 +25,12 @@ cli="$sdk/cmdline-tools/latest/bin"
 "$sdk/emulator/emulator" -version > "$evidence/emulator-version.txt" 2>&1
 "$sdk/emulator/emulator" -accel-check | tee "$evidence/acceleration.txt"
 "$cli/avdmanager" create avd --name RealKLTest --package "$image" --device pixel_7 < <(printf 'no\n')
-"$sdk/emulator/emulator" -avd RealKLTest -accel on -no-window -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu "${REALKL_ANDROID_GPU:-swiftshader}" -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
+display_args=(-no-window)
+if [[ "${REALKL_ANDROID_DISPLAY:-headless}" == x11 ]]; then
+    : "${DISPLAY:?X11 presentation requires a display}"
+    display_args=()
+fi
+"$sdk/emulator/emulator" -avd RealKLTest -accel on "${display_args[@]}" -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu "${REALKL_ANDROID_GPU:-swiftshader}" -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
 emulator_pid=$!
 adb=("$sdk/platform-tools/adb" -s emulator-5554)
 finish() {

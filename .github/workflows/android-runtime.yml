@@ -15,7 +15,15 @@ on:
         options:
           - swiftshader
           - lavapipe
+          - host
         default: swiftshader
+      emulator_display:
+        description: Emulator display surface
+        type: choice
+        options:
+          - headless
+          - x11
+        default: headless
 permissions:
   contents: read
 jobs:
@@ -42,6 +50,7 @@ jobs:
       REALKL_ANDROID_IMAGE: ${{ matrix.image }}
       REALKL_ANDROID_VARIANT: ${{ matrix.variant }}
       REALKL_ANDROID_GPU: ${{ inputs.emulator_gpu }}
+      REALKL_ANDROID_DISPLAY: ${{ inputs.emulator_display }}
       REALKL_ANDROID_ABI: x86_64
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -77,7 +86,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          tools/run_android_emulator_validation.sh build/android 2>&1 | tee build/android/validation.txt
+          runner=()
+          if [[ "$REALKL_ANDROID_DISPLAY" == x11 ]]; then
+            command -v xvfb-run
+            export LIBGL_ALWAYS_SOFTWARE=1
+            runner=(xvfb-run -a -s '-screen 0 1440x900x24')
+          fi
+          "${runner[@]}" tools/run_android_emulator_validation.sh build/android 2>&1 | tee build/android/validation.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
