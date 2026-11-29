@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   build:
-    uses: ./.github/workflows/android-candidate.yml
+    uses: ./.github/workflows/android-build.yml
     with:
       emulator_renderer: ${{ inputs.emulator_renderer }}
   emulator:
