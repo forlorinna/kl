@@ -92,10 +92,25 @@ activity="$package/com.godot.game.GodotAppLauncher"
 "${adb[@]}" shell cmd connectivity airplane-mode enable
 "${adb[@]}" shell svc wifi disable
 "${adb[@]}" shell svc data disable
-"${adb[@]}" shell 'settings get global airplane_mode_on; settings get global wifi_on; settings get global mobile_data; ip route' > "$evidence/network.txt"
-test "$(sed -n '1p' "$evidence/network.txt" | tr -d '\r')" = 1
-test "$(sed -n '2p' "$evidence/network.txt" | tr -d '\r')" = 0
-test "$(sed -n '3p' "$evidence/network.txt" | tr -d '\r')" = 0
+assert_offline() {
+    local report="$1"
+    for attempt in $(seq 1 12); do
+        "${adb[@]}" shell 'settings get global airplane_mode_on; settings get global wifi_on; dumpsys connectivity | grep "Active default network:"' \
+            | tr -d '\r' > "$report"
+        if [[ "$(sed -n '1p' "$report")" == 1 && "$(sed -n '2p' "$report")" == 0 ]] \
+            && grep -Eq '^ *Active default network: none$' "$report"; then
+            cat "$report"
+            return 0
+        fi
+        sleep 2
+    done
+    cat "$report" >&2
+    echo 'Android still has a default network or failed to enter airplane mode.' >&2
+    return 1
+}
+# The Android 17 ATD image can retain the mobile_data preference even without
+# an active data network. Verify actual connectivity state instead.
+assert_offline "$evidence/network-before-launch.txt"
 # The emulator is disposable. Acknowledge the operating system's first-use
 # tutorial before testing coordinates and capturing the game window.
 "${adb[@]}" shell settings put secure immersive_mode_confirmations confirmed
@@ -170,5 +185,6 @@ if [[ -f "$evidence/corridor-driving.txt" ]]; then
         exit 1
     fi
 fi
+assert_offline "$evidence/network-after-driving.txt"
 "${adb[@]}" install --streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
 grep -q '^Success' "$evidence/same-version-reinstall.txt"
