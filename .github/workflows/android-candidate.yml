@@ -73,6 +73,21 @@ jobs:
           XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/driving_corridor.gd"
           XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/offline_art_pack.gd" -- "$PWD/releases/RealKL-dataran-art-v1.pck"
           tools/build_android.sh
+      - name: Build an upgrade baseline with the same CI certificate
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_prerelease
+        shell: bash
+        run: |
+          set -euo pipefail
+          baseline_commit=10170f7ba784630217aa0a5655cabf043156a2dc
+          baseline="$RUNNER_TEMP/realkl-upgrade-baseline"
+          git fetch --depth=1 origin "$baseline_commit"
+          mkdir -p "$baseline/build"
+          git archive "$baseline_commit" | tar -x -C "$baseline"
+          install -m 600 build/realkl-candidate.jks build/keystore.pass "$baseline/build/"
+          "$baseline/tools/build_android.sh"
+          cp "$baseline/releases/RealKL-v0.1.0-candidate-arm64.apk" releases/RealKL-upgrade-baseline-arm64.apk
+          diff -u <(grep 'Signer #1 certificate SHA-256 digest:' "$baseline/build/logs/apksigner.txt") \
+            <(grep 'Signer #1 certificate SHA-256 digest:' build/logs/apksigner.txt)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: RealKL-candidate
@@ -99,7 +114,7 @@ jobs:
           set -euo pipefail
           tag="android-ci-${GITHUB_RUN_ID}"
           cat > build/release-notes.md <<'NOTES'
-          RealKL 开发候选。该构建使用 GitHub Actions 的独立测试证书。
+          RealKL 开发候选。该构建使用 GitHub Actions 的独立测试证书。附带与候选包证书相同的 0.1 版升级基线，供自动安装测试使用。
           APK 已执行包结构、签名及 16 KB 对齐静态检查。各 API 的安装和启动结果单独记录。
           GitHub 提供对应提交的源码压缩包。离线轨道资料包只提供线路参考。
           NOTES

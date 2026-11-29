@@ -40,9 +40,19 @@ shopt -s nullglob
 candidates=("$evidence"/release/RealKL-v*-arm64.apk)
 test "${#candidates[@]}" -eq 1
 apk="${candidates[0]}"
+package=com.realkl.citylife
+baseline="$evidence/release/RealKL-upgrade-baseline-arm64.apk"
+install_args=(--streaming)
+if [[ -f "$baseline" ]]; then
+    "${adb[@]}" install --streaming "$baseline" | tee "$evidence/upgrade-baseline-install.txt"
+    grep -q '^Success' "$evidence/upgrade-baseline-install.txt"
+    "${adb[@]}" shell dumpsys package "$package" > "$evidence/upgrade-before.txt"
+    grep -Eq 'versionCode=1( |$)' "$evidence/upgrade-before.txt"
+    install_args+=(-r)
+fi
 for attempt in 1 2 3; do
     "${adb[@]}" shell cmd package list packages android > "$evidence/package-readiness.txt" 2>&1 || true
-    if timeout 100s "${adb[@]}" install --streaming "$apk" 2>&1 | tee -a "$evidence/install.txt"; then
+    if timeout 100s "${adb[@]}" install "${install_args[@]}" "$apk" 2>&1 | tee -a "$evidence/install.txt"; then
         break
     fi
     if ! tail -8 "$evidence/install.txt" | grep -Ei 'Broken pipe|device.*booting|offline|closed'; then
@@ -51,7 +61,10 @@ for attempt in 1 2 3; do
     sleep 12
 done
 grep -q '^Success' "$evidence/install.txt"
-package=com.realkl.citylife
+if [[ -f "$baseline" ]]; then
+    "${adb[@]}" shell dumpsys package "$package" > "$evidence/upgrade-after.txt"
+    grep -Eq 'versionCode=2( |$)' "$evidence/upgrade-after.txt"
+fi
 activity="$package/com.godot.game.GodotAppLauncher"
 "${adb[@]}" shell cmd connectivity airplane-mode enable
 "${adb[@]}" shell svc wifi disable
