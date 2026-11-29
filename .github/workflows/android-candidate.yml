@@ -1,5 +1,11 @@
 name: Android ARM64 candidate
 on:
+  workflow_call:
+    inputs:
+      emulator_renderer:
+        description: Renderer for an additional x86_64 emulator build
+        type: string
+        default: ''
   push:
     branches: [main]
   workflow_dispatch:
@@ -73,6 +79,17 @@ jobs:
           XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/driving_corridor.gd"
           XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/offline_art_pack.gd" -- "$PWD/releases/RealKL-dataran-art-v1.pck"
           tools/build_android.sh
+      - name: Build native emulator APKs
+        if: inputs.emulator_renderer != ''
+        shell: bash
+        env:
+          REALKL_EMULATOR_RENDERER: ${{ inputs.emulator_renderer }}
+        run: bash tools/build_android_emulator_apks.sh "$REALKL_EMULATOR_RENDERER"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: inputs.emulator_renderer != ''
+        with:
+          name: RealKL-emulator-x86_64
+          path: build/android-emulator-apks
       - name: Build an upgrade baseline with the same CI certificate
         if: github.event_name == 'workflow_dispatch' && inputs.publish_prerelease
         shell: bash

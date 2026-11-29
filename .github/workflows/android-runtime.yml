@@ -2,10 +2,13 @@ name: Android emulator installation and offline launch
 on:
   workflow_dispatch:
     inputs:
-      release_tag:
-        description: CI prerelease tag
-        type: string
-        required: true
+      emulator_renderer:
+        description: Godot renderer for the native emulator APK
+        type: choice
+        options:
+          - mobile
+          - gl_compatibility
+        default: mobile
       emulator_gpu:
         description: Emulator software GPU backend
         type: choice
@@ -16,7 +19,12 @@ on:
 permissions:
   contents: read
 jobs:
+  build:
+    uses: ./.github/workflows/android-candidate.yml
+    with:
+      emulator_renderer: ${{ inputs.emulator_renderer }}
   emulator:
+    needs: build
     strategy:
       fail-fast: false
       matrix:
@@ -30,11 +38,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 22
     env:
-      REALKL_RELEASE_TAG: ${{ inputs.release_tag }}
       REALKL_ANDROID_API: ${{ matrix.api }}
       REALKL_ANDROID_IMAGE: ${{ matrix.image }}
       REALKL_ANDROID_VARIANT: ${{ matrix.variant }}
       REALKL_ANDROID_GPU: ${{ inputs.emulator_gpu }}
+      REALKL_ANDROID_ABI: x86_64
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Probe hosted hardware virtualization
@@ -44,6 +52,8 @@ jobs:
           mkdir -p build/android
           {
             uname -a
+            free -h
+            df -h "$RUNNER_TEMP"
             ls -l /dev/kvm
             test -c /dev/kvm
             sudo chmod a+rw /dev/kvm
@@ -52,17 +62,17 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Download the exact released APK
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: RealKL-emulator-x86_64
+          path: build/android/release
+      - name: Verify the native APKs and their source commit
         shell: bash
         run: |
           set -euo pipefail
-          [[ "$REALKL_RELEASE_TAG" =~ ^android-ci-[0-9]+$ ]]
-          mkdir -p build/android/release
-          gh release download "$REALKL_RELEASE_TAG" --dir build/android/release
+          test "$(cat build/android/release/source-commit.txt)" = "$GITHUB_SHA"
           (cd build/android/release && sha256sum -c SHA256SUMS.txt) | tee build/android/release-sha256.txt
+          cp build/android/release/{source-commit,candidate-renderer,candidate-elf}.txt build/android/
       - name: Boot, install and launch with network disabled
         shell: bash
         run: |

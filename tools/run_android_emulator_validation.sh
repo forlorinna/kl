@@ -3,6 +3,12 @@ set -euo pipefail
 
 evidence="$(realpath "$1")"
 image="system-images;${REALKL_ANDROID_IMAGE:?};${REALKL_ANDROID_VARIANT:-google_apis};x86_64"
+abi="${REALKL_ANDROID_ABI:-arm64-v8a}"
+case "$abi" in
+    arm64-v8a) apk_arch=arm64 ;;
+    x86_64) apk_arch=x86_64 ;;
+    *) echo "Unsupported Android APK ABI: $abi" >&2; exit 2 ;;
+esac
 sdk="$RUNNER_TEMP/android-emulator-sdk"
 archive="$RUNNER_TEMP/android-tools.zip"
 mkdir -p "$sdk/cmdline-tools"
@@ -14,8 +20,9 @@ export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
 export ANDROID_AVD_HOME="$RUNNER_TEMP/android-avd"
 mkdir -p "$ANDROID_AVD_HOME"
 cli="$sdk/cmdline-tools/latest/bin"
-"$cli/sdkmanager" --sdk_root="$sdk" --licenses < <(yes) > "$evidence/licenses.txt"
+"$cli/sdkmanager" --sdk_root="$sdk" --licenses < <(yes 2>/dev/null) > "$evidence/licenses.txt"
 "$cli/sdkmanager" --sdk_root="$sdk" platform-tools emulator "$image" > "$evidence/packages.txt" 2>&1
+"$sdk/emulator/emulator" -version > "$evidence/emulator-version.txt" 2>&1
 "$sdk/emulator/emulator" -accel-check | tee "$evidence/acceleration.txt"
 "$cli/avdmanager" create avd --name RealKLTest --package "$image" --device pixel_7 < <(printf 'no\n')
 "$sdk/emulator/emulator" -avd RealKLTest -accel on -no-window -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu "${REALKL_ANDROID_GPU:-swiftshader}" -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
@@ -32,16 +39,23 @@ for attempt in $(seq 1 65); do
     if [[ "$boot" == 1 ]]; then break; fi
     sleep 5
 done
-[[ "$boot" == 1 ]]
+if [[ "$boot" != 1 ]]; then
+    echo "Android API $REALKL_ANDROID_API never completed boot" >&2
+    tail -40 "$evidence/emulator.txt" >&2
+    exit 1
+fi
 test "$("${adb[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = "$REALKL_ANDROID_API"
 "${adb[@]}" shell 'getprop ro.build.version.release; getprop ro.product.cpu.abilist; getconf PAGE_SIZE; wm size' | tee "$evidence/guest.txt"
-grep -q 'arm64-v8a' "$evidence/guest.txt"
+if ! sed -n '2p' "$evidence/guest.txt" | tr ',' '\n' | grep -Fxq "$abi"; then
+    echo "The Android API $REALKL_ANDROID_API guest does not support APK ABI $abi" >&2
+    exit 1
+fi
 shopt -s nullglob
-candidates=("$evidence"/release/RealKL-v*-arm64.apk)
+candidates=("$evidence"/release/RealKL-v*-"$apk_arch".apk)
 test "${#candidates[@]}" -eq 1
 apk="${candidates[0]}"
 package=com.realkl.citylife
-baseline="$evidence/release/RealKL-upgrade-baseline-arm64.apk"
+baseline="$evidence/release/RealKL-upgrade-baseline-$apk_arch.apk"
 install_args=(--streaming)
 if [[ -f "$baseline" ]]; then
     "${adb[@]}" install --streaming "$baseline" | tee "$evidence/upgrade-baseline-install.txt"
@@ -63,7 +77,8 @@ done
 grep -q '^Success' "$evidence/install.txt"
 if [[ -f "$baseline" ]]; then
     "${adb[@]}" shell dumpsys package "$package" > "$evidence/upgrade-after.txt"
-    expected_name="$(basename "$apk" | sed -E 's/^RealKL-v(.*)-arm64\.apk$/\1/')"
+    expected_name="$(basename "$apk" "-$apk_arch.apk")"
+    expected_name="${expected_name#RealKL-v}"
     grep -Fq "versionName=$expected_name" "$evidence/upgrade-after.txt"
     upgraded_code="$(sed -nE 's/^[[:space:]]*versionCode=([0-9]+).*/\1/p' "$evidence/upgrade-after.txt" | head -1)"
     test "$upgraded_code" -gt 1
@@ -71,7 +86,11 @@ fi
 activity="$package/com.godot.game.GodotAppLauncher"
 "${adb[@]}" shell cmd connectivity airplane-mode enable
 "${adb[@]}" shell svc wifi disable
-test "$("${adb[@]}" shell settings get global airplane_mode_on | tr -d '\r')" = 1
+"${adb[@]}" shell svc data disable
+"${adb[@]}" shell 'settings get global airplane_mode_on; settings get global wifi_on; settings get global mobile_data; ip route' > "$evidence/network.txt"
+test "$(sed -n '1p' "$evidence/network.txt" | tr -d '\r')" = 1
+test "$(sed -n '2p' "$evidence/network.txt" | tr -d '\r')" = 0
+test "$(sed -n '3p' "$evidence/network.txt" | tr -d '\r')" = 0
 # The emulator is disposable. Acknowledge the operating system's first-use
 # tutorial before testing coordinates and capturing the game window.
 "${adb[@]}" shell settings put secure immersive_mode_confirmations confirmed
