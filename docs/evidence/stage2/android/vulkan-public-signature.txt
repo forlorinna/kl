@@ -1,0 +1,6 @@
+Signer #1 certificate DN: CN=RealKL development candidate
+Signer #1 certificate SHA-256 digest: 36f9ceac67f794284092ca470c66cfbfa2822a4a12e79ec2a5f7c833b10700fa
+Signer #1 certificate SHA-1 digest: f33ff46c9323fbb40c1f842f881eba5c3584edaa
+Signer #1 certificate MD5 digest: fa6b25238db69dad87ee47015a7a9621
+lib/arm64-v8a/libc++_shared.so ELF AArch64 PT_LOAD alignments: 0x4000, 0x4000, 0x4000
+lib/arm64-v8a/libgodot_android.so ELF AArch64 PT_LOAD alignments: 0x4000, 0x4000, 0x4000

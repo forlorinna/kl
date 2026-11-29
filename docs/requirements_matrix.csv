@@ -395,8 +395,8 @@
 23.013,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),167,IN_PROGRESS,docs/gates.md,adb shell getprop ro.build.version.sdk
 23.014,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),168,IN_PROGRESS,docs/gates.md,adb shell getprop ro.product.cpu.abilist
 23.015,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),169,IN_PROGRESS,docs/gates.md,adb shell getconf PAGE_SIZE
-23.016,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),170,IN_PROGRESS,docs/gates.md,adb install -r KL.apk
-23.017,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),171,IN_PROGRESS,docs/gates.md,adb shell am start -W -n <actual_package>/<actual_activity>
+23.016,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),170,PASS,docs/evidence/stage2/android/validation.txt; Android 16 emulated ARM64 baseline,adb install -r KL.apk
+23.017,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),171,PASS,docs/evidence/stage2/android/start.txt; Android 16 emulated ARM64 baseline,adb shell am start -W -n <actual_package>/<actual_activity>
 23.018,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),172,IN_PROGRESS,docs/gates.md,adb logcat -d
 23.019,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,检测未压缩 .so 的 ZIP 对齐和每个 native ELF LOAD segment 对齐（官方16KB文档工具/llvm-readelf等）；签名后不可随意修改ZIP
 23.020,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,若 ADB 报 INSTALL_PARSE_FAILED / INVALID_APK / ABI错误等，依据真实日志修复

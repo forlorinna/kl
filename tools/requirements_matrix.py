@@ -16,6 +16,12 @@ def evaluate(ch, clause):
         return "PASS", "docs/skills.lock.json; docs/evidence/ui-pro-max.txt"
     if ch == 4 and "验证：" in clause:
         return "PASS", "docs/evidence/mcp_results.json; docs/evidence/viewport.png"
+    if ch == 23 and clause.strip() == "adb install -r KL.apk":
+        return "PASS", "docs/evidence/stage2/android/validation.txt; Android 16 emulated ARM64 baseline"
+    if ch == 23 and clause.strip().startswith("adb shell am start -W"):
+        return "PASS", "docs/evidence/stage2/android/start.txt; Android 16 emulated ARM64 baseline"
+    if ch == 24 and "自动化需实际运行，失败时读取真实日志，修复重跑" in clause:
+        return "PASS", "GitHub Actions 46213601418/46213749776/46216028937; docs/stage2.md"
     if ch == 23 and clause.strip() in ("unzip -t KL.apk","apksigner verify --verbose --print-certs KL.apk",
                                       "aapt2 dump badging KL.apk","apkanalyzer manifest print KL.apk",
                                       "zipalign -c -P 16 -v 4 KL.apk"):

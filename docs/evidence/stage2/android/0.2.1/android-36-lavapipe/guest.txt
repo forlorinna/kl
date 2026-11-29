@@ -1,0 +1,4 @@
+16
+x86_64,arm64-v8a
+4096
+Physical size: 1080x2400

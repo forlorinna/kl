@@ -1,0 +1,5 @@
+./RealKL-upgrade-baseline-arm64.apk: OK
+./RealKL-v0.2.1-candidate-arm64.apk: OK
+./RealKL-dataran-art-v1.pck: OK
+./RealKL-rail-reference-v1.pck: OK
+./RealKL-dataran-art-v1.manifest.json: OK

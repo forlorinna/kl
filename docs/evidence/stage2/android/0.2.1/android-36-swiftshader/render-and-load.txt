@@ -1,0 +1,5 @@
+11-29 02:47:14.470  3213  3282 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+11-29 02:47:29.553  3213  3282 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).
+11-29 02:47:39.719  3213  3282 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).
+11-29 02:47:44.069  3213  3282 I godot   : REALKL_CORRIDOR_READY 3514 samples
+11-29 02:47:44.323  3213  3282 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).

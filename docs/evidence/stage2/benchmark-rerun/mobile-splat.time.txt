@@ -1,0 +1,23 @@
+	Command being timed: "timeout 120s godot --path engine --audio-driver Dummy --disable-vsync --resolution 960x540 --rendering-method mobile --rendering-driver vulkan --script /workspace/RealKL/tools/benchmark_renderers.gd -- splat /workspace/RealKL/build/stage2-repeat-benchmark/mobile-splat"
+	User time (seconds): 21.41
+	System time (seconds): 0.80
+	Percent of CPU this job got: 273%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 445520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 151475
+	Voluntary context switches: 13317
+	Involuntary context switches: 5515
+	Swaps: 0
+	File system inputs: 48888
+	File system outputs: 192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

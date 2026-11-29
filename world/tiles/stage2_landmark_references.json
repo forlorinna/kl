@@ -1,0 +1,2484 @@
+{
+  "license": "ODbL-1.0",
+  "author": "© OpenStreetMap contributors",
+  "source": "Geofabrik Malaysia data cropped to the driving study envelope",
+  "notes": "All matches are GIS research candidates. A point centroid or level tag does not establish survey precision or exterior completion.",
+  "landmarks": {
+    "Petronas Twin Towers": [
+      {
+        "name": "Menara Berkembar Petronas",
+        "osm_url": "https://www.openstreetmap.org/way/279944536",
+        "representative_wgs84_lon_lat": [
+          101.7117554,
+          3.1579601
+        ],
+        "source_bounds_wgs84": [
+          101.7111023,
+          3.1573483,
+          101.7124197,
+          3.1585926
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": "office",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Suria KLCC": [
+      {
+        "name": "Suria KLCC",
+        "osm_url": "https://www.openstreetmap.org/way/23034336",
+        "representative_wgs84_lon_lat": [
+          101.7119948,
+          3.1577866
+        ],
+        "source_bounds_wgs84": [
+          101.7111158,
+          3.1563385,
+          101.713294,
+          3.1584137
+        ],
+        "height_tag": "30",
+        "levels_tag": null,
+        "building_tag": "yes",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "KLCC Park": [
+      {
+        "name": "KLCC Park",
+        "osm_url": "https://www.openstreetmap.org/way/10590000",
+        "representative_wgs84_lon_lat": [
+          101.7138952,
+          3.1553194
+        ],
+        "source_bounds_wgs84": [
+          101.7121772,
+          3.1540227,
+          101.7174027,
+          3.1572246
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Taman KLCC",
+        "osm_url": "https://www.openstreetmap.org/node/13526279216",
+        "representative_wgs84_lon_lat": [
+          101.7165607,
+          3.156826
+        ],
+        "source_bounds_wgs84": [
+          101.7165607,
+          3.156826,
+          101.7165607,
+          3.156826
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Menara Kuala Lumpur": [
+      {
+        "name": "Menara Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/node/5839389988",
+        "representative_wgs84_lon_lat": [
+          101.7037604,
+          3.152859
+        ],
+        "source_bounds_wgs84": [
+          101.7037604,
+          3.152859,
+          101.7037604,
+          3.152859
+        ],
+        "height_tag": "421",
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Menara Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/node/478561933",
+        "representative_wgs84_lon_lat": [
+          101.7051341,
+          3.1503164
+        ],
+        "source_bounds_wgs84": [
+          101.7051341,
+          3.1503164,
+          101.7051341,
+          3.1503164
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Menara Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/node/10621852785",
+        "representative_wgs84_lon_lat": [
+          101.7051189,
+          3.1503429
+        ],
+        "source_bounds_wgs84": [
+          101.7051189,
+          3.1503429,
+          101.7051189,
+          3.1503429
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "bus_stop",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Kuala Lumpur Tower",
+        "osm_url": "https://www.openstreetmap.org/node/11832151817",
+        "representative_wgs84_lon_lat": [
+          101.7035782,
+          3.152664
+        ],
+        "source_bounds_wgs84": [
+          101.7035782,
+          3.152664,
+          101.7035782,
+          3.152664
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Merdeka 118": [
+      {
+        "name": "Menara Merdeka Maybank",
+        "osm_url": "https://www.openstreetmap.org/way/645604854",
+        "representative_wgs84_lon_lat": [
+          101.700735,
+          3.1416996
+        ],
+        "source_bounds_wgs84": [
+          101.7004897,
+          3.1413017,
+          101.700878,
+          3.1418873
+        ],
+        "height_tag": "678.9",
+        "levels_tag": "118",
+        "building_tag": "office",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Masjid Al-Sultan Abdullah",
+        "osm_url": "https://www.openstreetmap.org/way/1137841268",
+        "representative_wgs84_lon_lat": [
+          101.6993334,
+          3.13959
+        ],
+        "source_bounds_wgs84": [
+          101.6991499,
+          3.1391487,
+          101.6997003,
+          3.139923
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": "mosque",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Presint Merdeka 118",
+        "osm_url": "https://www.openstreetmap.org/way/467181794",
+        "representative_wgs84_lon_lat": [
+          101.7007671,
+          3.1404004
+        ],
+        "source_bounds_wgs84": [
+          101.6986607,
+          3.1376859,
+          101.7036018,
+          3.142651
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "South Entrance, Merdeka 118",
+        "osm_url": "https://www.openstreetmap.org/way/1308618540",
+        "representative_wgs84_lon_lat": [
+          101.6994988,
+          3.1388174
+        ],
+        "source_bounds_wgs84": [
+          101.6994381,
+          3.1387635,
+          101.6995596,
+          3.1388713
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "steps",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "South Entrance, Merdeka 118",
+        "osm_url": "https://www.openstreetmap.org/way/1361151162",
+        "representative_wgs84_lon_lat": [
+          101.699471,
+          3.1387877
+        ],
+        "source_bounds_wgs84": [
+          101.6994071,
+          3.1387329,
+          101.699535,
+          3.1388424
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "steps",
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "The Exchange 106": [
+      {
+        "name": "The Exchange 106",
+        "osm_url": "https://www.openstreetmap.org/way/503451214",
+        "representative_wgs84_lon_lat": [
+          101.7186789,
+          3.1418251
+        ],
+        "source_bounds_wgs84": [
+          101.7183064,
+          3.1414062,
+          101.7190473,
+          3.1422119
+        ],
+        "height_tag": "453.6",
+        "levels_tag": "95",
+        "building_tag": "office",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "The Exchange TRX": [
+      {
+        "name": "The Exchange TRX",
+        "osm_url": "https://www.openstreetmap.org/way/863227716",
+        "representative_wgs84_lon_lat": [
+          101.7178181,
+          3.1427617
+        ],
+        "source_bounds_wgs84": [
+          101.7163811,
+          3.1414163,
+          101.7195187,
+          3.1438585
+        ],
+        "height_tag": null,
+        "levels_tag": "5",
+        "building_tag": "retail",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "TRX City Park": [
+      {
+        "name": "TRX City Park",
+        "osm_url": "https://www.openstreetmap.org/way/1137841255",
+        "representative_wgs84_lon_lat": [
+          101.7175079,
+          3.1428057
+        ],
+        "source_bounds_wgs84": [
+          101.7164346,
+          3.1414594,
+          101.718733,
+          3.1438449
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Pavilion Kuala Lumpur": [
+      {
+        "name": "Pavilion Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/way/28271276",
+        "representative_wgs84_lon_lat": [
+          101.7132611,
+          3.1491225
+        ],
+        "source_bounds_wgs84": [
+          101.7119494,
+          3.148215,
+          101.715089,
+          3.1500181
+        ],
+        "height_tag": "30",
+        "levels_tag": "7",
+        "building_tag": "retail",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Bukit Bintang commercial street": [
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/4578273",
+        "representative_wgs84_lon_lat": [
+          101.7223576,
+          3.1479593
+        ],
+        "source_bounds_wgs84": [
+          101.7220922,
+          3.1478894,
+          101.722657,
+          3.1479855
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/24521923",
+        "representative_wgs84_lon_lat": [
+          101.7163094,
+          3.148168
+        ],
+        "source_bounds_wgs84": [
+          101.716087,
+          3.1480824,
+          101.7165317,
+          3.1482536
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/145087055",
+        "representative_wgs84_lon_lat": [
+          101.7167981,
+          3.1481492
+        ],
+        "source_bounds_wgs84": [
+          101.7164284,
+          3.1479276,
+          101.7173624,
+          3.1482925
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/170293868",
+        "representative_wgs84_lon_lat": [
+          101.7178045,
+          3.1475926
+        ],
+        "source_bounds_wgs84": [
+          101.7177152,
+          3.1475582,
+          101.7178937,
+          3.1476269
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/170293871",
+        "representative_wgs84_lon_lat": [
+          101.7193555,
+          3.1472984
+        ],
+        "source_bounds_wgs84": [
+          101.7188018,
+          3.147255,
+          101.7199422,
+          3.1473906
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/252085185",
+        "representative_wgs84_lon_lat": [
+          101.7135294,
+          3.1480908
+        ],
+        "source_bounds_wgs84": [
+          101.713133,
+          3.1480511,
+          101.7141361,
+          3.1481515
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/403470387",
+        "representative_wgs84_lon_lat": [
+          101.7073315,
+          3.143579
+        ],
+        "source_bounds_wgs84": [
+          101.7073274,
+          3.1435097,
+          101.7073361,
+          3.14365
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary_link",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/403470388",
+        "representative_wgs84_lon_lat": [
+          101.7073662,
+          3.1434288
+        ],
+        "source_bounds_wgs84": [
+          101.707331,
+          3.1432963,
+          101.7074265,
+          3.1435097
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary_link",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/667363039",
+        "representative_wgs84_lon_lat": [
+          101.7202227,
+          3.1473755
+        ],
+        "source_bounds_wgs84": [
+          101.7201833,
+          3.1473634,
+          101.7202621,
+          3.1473876
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/698411996",
+        "representative_wgs84_lon_lat": [
+          101.7091522,
+          3.1450749
+        ],
+        "source_bounds_wgs84": [
+          101.7088707,
+          3.144859,
+          101.70963,
+          3.1454398
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771705808",
+        "representative_wgs84_lon_lat": [
+          101.7189188,
+          3.147193
+        ],
+        "source_bounds_wgs84": [
+          101.7187024,
+          3.147131,
+          101.7191726,
+          3.1472469
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771705809",
+        "representative_wgs84_lon_lat": [
+          101.7210118,
+          3.1476243
+        ],
+        "source_bounds_wgs84": [
+          101.7209219,
+          3.1475954,
+          101.7211017,
+          3.1476532
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771705810",
+        "representative_wgs84_lon_lat": [
+          101.7218521,
+          3.1479056
+        ],
+        "source_bounds_wgs84": [
+          101.7214585,
+          3.1477765,
+          101.7220922,
+          3.1479855
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771705812",
+        "representative_wgs84_lon_lat": [
+          101.7215087,
+          3.1479598
+        ],
+        "source_bounds_wgs84": [
+          101.721033,
+          3.1477991,
+          101.7219844,
+          3.1481205
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771705814",
+        "representative_wgs84_lon_lat": [
+          101.7207471,
+          3.1476625
+        ],
+        "source_bounds_wgs84": [
+          101.7206979,
+          3.1476254,
+          101.7207964,
+          3.1476997
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771706127",
+        "representative_wgs84_lon_lat": [
+          101.7187723,
+          3.1473765
+        ],
+        "source_bounds_wgs84": [
+          101.7187429,
+          3.1473632,
+          101.7188018,
+          3.1473898
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771714667",
+        "representative_wgs84_lon_lat": [
+          101.716762,
+          3.1479938
+        ],
+        "source_bounds_wgs84": [
+          101.7165317,
+          3.1478799,
+          101.717058,
+          3.1480824
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771714668",
+        "representative_wgs84_lon_lat": [
+          101.7183369,
+          3.1473871
+        ],
+        "source_bounds_wgs84": [
+          101.7178937,
+          3.1472469,
+          101.7187024,
+          3.1475582
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/771715344",
+        "representative_wgs84_lon_lat": [
+          101.7186101,
+          3.147441
+        ],
+        "source_bounds_wgs84": [
+          101.7183755,
+          3.1473898,
+          101.7187429,
+          3.1475316
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772003163",
+        "representative_wgs84_lon_lat": [
+          101.7172434,
+          3.1478085
+        ],
+        "source_bounds_wgs84": [
+          101.717058,
+          3.1477486,
+          101.7173989,
+          3.1478799
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772003164",
+        "representative_wgs84_lon_lat": [
+          101.7175571,
+          3.1476878
+        ],
+        "source_bounds_wgs84": [
+          101.7173989,
+          3.1476269,
+          101.7177152,
+          3.1477486
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772005036",
+        "representative_wgs84_lon_lat": [
+          101.7154061,
+          3.1482331
+        ],
+        "source_bounds_wgs84": [
+          101.7152681,
+          3.1482259,
+          101.7155599,
+          3.1482411
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772005037",
+        "representative_wgs84_lon_lat": [
+          101.7158689,
+          3.1482656
+        ],
+        "source_bounds_wgs84": [
+          101.7158141,
+          3.1482631,
+          101.7159686,
+          3.1482696
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772005038",
+        "representative_wgs84_lon_lat": [
+          101.7156595,
+          3.1482497
+        ],
+        "source_bounds_wgs84": [
+          101.7155599,
+          3.1482411,
+          101.7158141,
+          3.1482631
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772006809",
+        "representative_wgs84_lon_lat": [
+          101.7141965,
+          3.1481576
+        ],
+        "source_bounds_wgs84": [
+          101.7141361,
+          3.1481515,
+          101.7142569,
+          3.1481636
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772006810",
+        "representative_wgs84_lon_lat": [
+          101.7148045,
+          3.1482014
+        ],
+        "source_bounds_wgs84": [
+          101.7142569,
+          3.1481636,
+          101.7152321,
+          3.1482251
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772007905",
+        "representative_wgs84_lon_lat": [
+          101.7127737,
+          3.1479117
+        ],
+        "source_bounds_wgs84": [
+          101.7126826,
+          3.1478382,
+          101.7128647,
+          3.1479852
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772010856",
+        "representative_wgs84_lon_lat": [
+          101.7123172,
+          3.1475481
+        ],
+        "source_bounds_wgs84": [
+          101.7122549,
+          3.1474985,
+          101.7124242,
+          3.1476333
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772010857",
+        "representative_wgs84_lon_lat": [
+          101.7125934,
+          3.1477679
+        ],
+        "source_bounds_wgs84": [
+          101.7124242,
+          3.1476333,
+          101.7126826,
+          3.1478382
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772227065",
+        "representative_wgs84_lon_lat": [
+          101.7077069,
+          3.143971
+        ],
+        "source_bounds_wgs84": [
+          101.7073361,
+          3.14365,
+          101.70804,
+          3.1442262
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary_link",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772267423",
+        "representative_wgs84_lon_lat": [
+          101.7118703,
+          3.1471786
+        ],
+        "source_bounds_wgs84": [
+          101.7115999,
+          3.1469575,
+          101.7121379,
+          3.1473983
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772267424",
+        "representative_wgs84_lon_lat": [
+          101.7121825,
+          3.1474376
+        ],
+        "source_bounds_wgs84": [
+          101.7121379,
+          3.1473983,
+          101.712227,
+          3.1474768
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772269532",
+        "representative_wgs84_lon_lat": [
+          101.7102975,
+          3.1459559
+        ],
+        "source_bounds_wgs84": [
+          101.7101578,
+          3.145843,
+          101.7105668,
+          3.1461664
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772269533",
+        "representative_wgs84_lon_lat": [
+          101.7106529,
+          3.146243
+        ],
+        "source_bounds_wgs84": [
+          101.7105668,
+          3.1461664,
+          101.7107389,
+          3.1463196
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772269534",
+        "representative_wgs84_lon_lat": [
+          101.7108062,
+          3.1463735
+        ],
+        "source_bounds_wgs84": [
+          101.7107389,
+          3.1463196,
+          101.7109399,
+          3.1464808
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772270861",
+        "representative_wgs84_lon_lat": [
+          101.7081128,
+          3.1442776
+        ],
+        "source_bounds_wgs84": [
+          101.70804,
+          3.1442262,
+          101.7081857,
+          3.144329
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772270862",
+        "representative_wgs84_lon_lat": [
+          101.7083276,
+          3.1444362
+        ],
+        "source_bounds_wgs84": [
+          101.7081857,
+          3.144329,
+          101.7084694,
+          3.1445434
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772270864",
+        "representative_wgs84_lon_lat": [
+          101.7097296,
+          3.1455142
+        ],
+        "source_bounds_wgs84": [
+          101.70963,
+          3.1454398,
+          101.7098292,
+          3.1455886
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/772270865",
+        "representative_wgs84_lon_lat": [
+          101.7100093,
+          3.1457328
+        ],
+        "source_bounds_wgs84": [
+          101.7098292,
+          3.1455886,
+          101.7101578,
+          3.145843
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088503",
+        "representative_wgs84_lon_lat": [
+          101.7207944,
+          3.1475536
+        ],
+        "source_bounds_wgs84": [
+          101.7206668,
+          3.1475119,
+          101.7209219,
+          3.1475954
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088504",
+        "representative_wgs84_lon_lat": [
+          101.720574,
+          3.1474831
+        ],
+        "source_bounds_wgs84": [
+          101.7204811,
+          3.1474543,
+          101.7206668,
+          3.1475119
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088506",
+        "representative_wgs84_lon_lat": [
+          101.7203716,
+          3.1474209
+        ],
+        "source_bounds_wgs84": [
+          101.7202621,
+          3.1473876,
+          101.7204811,
+          3.1474543
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088508",
+        "representative_wgs84_lon_lat": [
+          101.7203062,
+          3.147504
+        ],
+        "source_bounds_wgs84": [
+          101.7202326,
+          3.1474817,
+          101.7204499,
+          3.1475476
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088509",
+        "representative_wgs84_lon_lat": [
+          101.7205559,
+          3.1475806
+        ],
+        "source_bounds_wgs84": [
+          101.7204499,
+          3.1475476,
+          101.7206979,
+          3.1476254
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088510",
+        "representative_wgs84_lon_lat": [
+          101.7200847,
+          3.1473321
+        ],
+        "source_bounds_wgs84": [
+          101.7199723,
+          3.1472963,
+          101.7201833,
+          3.1473634
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1042088512",
+        "representative_wgs84_lon_lat": [
+          101.7201929,
+          3.1474697
+        ],
+        "source_bounds_wgs84": [
+          101.7201532,
+          3.1474577,
+          101.7202326,
+          3.1474817
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1108989095",
+        "representative_wgs84_lon_lat": [
+          101.7086748,
+          3.1447042
+        ],
+        "source_bounds_wgs84": [
+          101.7084694,
+          3.1445434,
+          101.7088707,
+          3.144859
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1138582710",
+        "representative_wgs84_lon_lat": [
+          101.7194846,
+          3.1471768
+        ],
+        "source_bounds_wgs84": [
+          101.7191726,
+          3.147131,
+          101.7199723,
+          3.1472963
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1138582712",
+        "representative_wgs84_lon_lat": [
+          101.7200477,
+          3.1474241
+        ],
+        "source_bounds_wgs84": [
+          101.7199422,
+          3.1473906,
+          101.7201532,
+          3.1474577
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1145059955",
+        "representative_wgs84_lon_lat": [
+          101.7223747,
+          3.1480984
+        ],
+        "source_bounds_wgs84": [
+          101.7219844,
+          3.1480254,
+          101.7227028,
+          3.1481517
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1168181461",
+        "representative_wgs84_lon_lat": [
+          101.7209055,
+          3.1477502
+        ],
+        "source_bounds_wgs84": [
+          101.7207964,
+          3.1476997,
+          101.721033,
+          3.1477991
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179663409",
+        "representative_wgs84_lon_lat": [
+          101.7113293,
+          3.1467556
+        ],
+        "source_bounds_wgs84": [
+          101.7112763,
+          3.1467145,
+          101.7113927,
+          3.1468053
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179663410",
+        "representative_wgs84_lon_lat": [
+          101.7114963,
+          3.1468814
+        ],
+        "source_bounds_wgs84": [
+          101.7113927,
+          3.1468053,
+          101.7115999,
+          3.1469575
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179663415",
+        "representative_wgs84_lon_lat": [
+          101.7110406,
+          3.1465497
+        ],
+        "source_bounds_wgs84": [
+          101.7109399,
+          3.1464808,
+          101.7111413,
+          3.1466186
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179663428",
+        "representative_wgs84_lon_lat": [
+          101.7122409,
+          3.1474877
+        ],
+        "source_bounds_wgs84": [
+          101.712227,
+          3.1474768,
+          101.7122549,
+          3.1474985
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179663429",
+        "representative_wgs84_lon_lat": [
+          101.7152486,
+          3.1482255
+        ],
+        "source_bounds_wgs84": [
+          101.7152321,
+          3.1482251,
+          101.7152681,
+          3.1482259
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1179816735",
+        "representative_wgs84_lon_lat": [
+          101.7111788,
+          3.1466435
+        ],
+        "source_bounds_wgs84": [
+          101.7111413,
+          3.1466186,
+          101.7112163,
+          3.1466684
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1188814177",
+        "representative_wgs84_lon_lat": [
+          101.7112463,
+          3.1466914
+        ],
+        "source_bounds_wgs84": [
+          101.7112163,
+          3.1466684,
+          101.7112763,
+          3.1467145
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1221539418",
+        "representative_wgs84_lon_lat": [
+          101.7210486,
+          3.1477259
+        ],
+        "source_bounds_wgs84": [
+          101.7206979,
+          3.1476254,
+          101.7216023,
+          3.147898
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary_link",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1221658419",
+        "representative_wgs84_lon_lat": [
+          101.7158633,
+          3.1485329
+        ],
+        "source_bounds_wgs84": [
+          101.7157777,
+          3.1484925,
+          101.7159489,
+          3.1485734
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1221658420",
+        "representative_wgs84_lon_lat": [
+          101.7162656,
+          3.1483561
+        ],
+        "source_bounds_wgs84": [
+          101.7161028,
+          3.1482925,
+          101.7164284,
+          3.1484197
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1304093416",
+        "representative_wgs84_lon_lat": [
+          101.7159999,
+          3.1482655
+        ],
+        "source_bounds_wgs84": [
+          101.7159686,
+          3.1482613,
+          101.7160312,
+          3.1482696
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1346301542",
+        "representative_wgs84_lon_lat": [
+          101.7160258,
+          3.1484561
+        ],
+        "source_bounds_wgs84": [
+          101.7159489,
+          3.1484197,
+          101.7161028,
+          3.1484925
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1346301543",
+        "representative_wgs84_lon_lat": [
+          101.7160591,
+          3.1482575
+        ],
+        "source_bounds_wgs84": [
+          101.7160312,
+          3.1482536,
+          101.716087,
+          3.1482613
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1357131904",
+        "representative_wgs84_lon_lat": [
+          101.7129489,
+          3.1480218
+        ],
+        "source_bounds_wgs84": [
+          101.7128647,
+          3.1479852,
+          101.7130376,
+          3.1480416
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1357131905",
+        "representative_wgs84_lon_lat": [
+          101.7130853,
+          3.1480463
+        ],
+        "source_bounds_wgs84": [
+          101.7130376,
+          3.1480416,
+          101.713133,
+          3.1480511
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1373416727",
+        "representative_wgs84_lon_lat": [
+          101.7212801,
+          3.1477148
+        ],
+        "source_bounds_wgs84": [
+          101.7211017,
+          3.1476532,
+          101.7214585,
+          3.1477765
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Bukit Bintang",
+        "osm_url": "https://www.openstreetmap.org/way/1377340663",
+        "representative_wgs84_lon_lat": [
+          101.7178,
+          3.1477565
+        ],
+        "source_bounds_wgs84": [
+          101.7173624,
+          3.1475316,
+          101.7183755,
+          3.1479276
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "secondary",
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Dataran Merdeka": [
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/way/23069513",
+        "representative_wgs84_lon_lat": [
+          101.6937258,
+          3.1487448
+        ],
+        "source_bounds_wgs84": [
+          101.6930128,
+          3.1473213,
+          101.6942834,
+          3.1499563
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/node/4282577990",
+        "representative_wgs84_lon_lat": [
+          101.6944253,
+          3.1491137
+        ],
+        "source_bounds_wgs84": [
+          101.6944253,
+          3.1491137,
+          101.6944253,
+          3.1491137
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/node/10621347487",
+        "representative_wgs84_lon_lat": [
+          101.693997,
+          3.148344
+        ],
+        "source_bounds_wgs84": [
+          101.693997,
+          3.148344,
+          101.693997,
+          3.148344
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "bus_stop",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/node/10621646938",
+        "representative_wgs84_lon_lat": [
+          101.6938735,
+          3.1499322
+        ],
+        "source_bounds_wgs84": [
+          101.6938735,
+          3.1499322,
+          101.6938735,
+          3.1499322
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "bus_stop",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/node/11244942667",
+        "representative_wgs84_lon_lat": [
+          101.6941186,
+          3.1483221
+        ],
+        "source_bounds_wgs84": [
+          101.6941186,
+          3.1483221,
+          101.6941186,
+          3.1483221
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Dataran Merdeka",
+        "osm_url": "https://www.openstreetmap.org/node/11244942669",
+        "representative_wgs84_lon_lat": [
+          101.6938557,
+          3.1498794
+        ],
+        "source_bounds_wgs84": [
+          101.6938557,
+          3.1498794,
+          101.6938557,
+          3.1498794
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Sultan Abdul Samad Building": [
+      {
+        "name": "Bangunan Sultan Abdul Samad",
+        "osm_url": "https://www.openstreetmap.org/way/801337963",
+        "representative_wgs84_lon_lat": [
+          101.6944868,
+          3.148447
+        ],
+        "source_bounds_wgs84": [
+          101.6940799,
+          3.1472604,
+          101.6950005,
+          3.1492858
+        ],
+        "height_tag": null,
+        "levels_tag": "4",
+        "building_tag": "public",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Bangunan Sultan Abdul Samad",
+        "osm_url": "https://www.openstreetmap.org/way/480708779",
+        "representative_wgs84_lon_lat": [
+          101.6948508,
+          3.1484748
+        ],
+        "source_bounds_wgs84": [
+          101.6944824,
+          3.1471392,
+          101.6951915,
+          3.1497785
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "pedestrian",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Bangunan Sultan Abdul Samad",
+        "osm_url": "https://www.openstreetmap.org/node/13527849283",
+        "representative_wgs84_lon_lat": [
+          101.6944497,
+          3.1486259
+        ],
+        "source_bounds_wgs84": [
+          101.6944497,
+          3.1486259,
+          101.6944497,
+          3.1486259
+        ],
+        "height_tag": null,
+        "levels_tag": "2",
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Masjid Jamek": [
+      {
+        "name": "Masjid Jamek Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/way/480717734",
+        "representative_wgs84_lon_lat": [
+          101.6957253,
+          3.1488721
+        ],
+        "source_bounds_wgs84": [
+          101.6952805,
+          3.1480137,
+          101.6963176,
+          3.1496595
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Saloma Link": [
+      {
+        "name": "Pintasan Saloma",
+        "osm_url": "https://www.openstreetmap.org/way/765200301",
+        "representative_wgs84_lon_lat": [
+          101.7082266,
+          3.1610113
+        ],
+        "source_bounds_wgs84": [
+          101.7080099,
+          3.160753,
+          101.7084433,
+          3.1612697
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "footway",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Pintasan Saloma",
+        "osm_url": "https://www.openstreetmap.org/way/765200306",
+        "representative_wgs84_lon_lat": [
+          101.7091175,
+          3.16054
+        ],
+        "source_bounds_wgs84": [
+          101.7084433,
+          3.1602843,
+          101.7093596,
+          3.1609597
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "footway",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Pintasan Solama",
+        "osm_url": "https://www.openstreetmap.org/way/775839625",
+        "representative_wgs84_lon_lat": [
+          101.7084511,
+          3.1610424
+        ],
+        "source_bounds_wgs84": [
+          101.7077308,
+          3.1604163,
+          101.7092694,
+          3.1615276
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Pintasan Saloma",
+        "osm_url": "https://www.openstreetmap.org/way/1237772915",
+        "representative_wgs84_lon_lat": [
+          101.7078676,
+          3.1614122
+        ],
+        "source_bounds_wgs84": [
+          101.7077741,
+          3.1612697,
+          101.7080099,
+          3.1614798
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "footway",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Pintasan Saloma",
+        "osm_url": "https://www.openstreetmap.org/node/7223866740",
+        "representative_wgs84_lon_lat": [
+          101.7077998,
+          3.1613788
+        ],
+        "source_bounds_wgs84": [
+          101.7077998,
+          3.1613788,
+          101.7077998,
+          3.1613788
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Stadium Merdeka": [
+      {
+        "name": "Stadium Merdeka",
+        "osm_url": "https://www.openstreetmap.org/way/39922134",
+        "representative_wgs84_lon_lat": [
+          101.7006638,
+          3.1393614
+        ],
+        "source_bounds_wgs84": [
+          101.7000083,
+          3.1382754,
+          101.7016092,
+          3.1402714
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Stadium Negara": [
+      {
+        "name": "Stadium Negara",
+        "osm_url": "https://www.openstreetmap.org/way/39907518",
+        "representative_wgs84_lon_lat": [
+          101.7028494,
+          3.1407723
+        ],
+        "source_bounds_wgs84": [
+          101.7023819,
+          3.1402848,
+          101.7033333,
+          3.1412357
+        ],
+        "height_tag": null,
+        "levels_tag": "2",
+        "building_tag": "stadium",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Stadium Negara",
+        "osm_url": "https://www.openstreetmap.org/node/6597715485",
+        "representative_wgs84_lon_lat": [
+          101.7135696,
+          3.1621649
+        ],
+        "source_bounds_wgs84": [
+          101.7135696,
+          3.1621649,
+          101.7135696,
+          3.1621649
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Berjaya Times Square": [
+      {
+        "name": "Berjaya Times Square",
+        "osm_url": "https://www.openstreetmap.org/way/1322901688",
+        "representative_wgs84_lon_lat": [
+          101.710837,
+          3.1420545
+        ],
+        "source_bounds_wgs84": [
+          101.7094279,
+          3.141439,
+          101.7117843,
+          3.1430034
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": "retail",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Berjaya Times Square",
+        "osm_url": "https://www.openstreetmap.org/way/583622233",
+        "representative_wgs84_lon_lat": [
+          101.7103464,
+          3.1424535
+        ],
+        "source_bounds_wgs84": [
+          101.7096417,
+          3.1420392,
+          101.7110617,
+          3.1429394
+        ],
+        "height_tag": null,
+        "levels_tag": "10",
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Central Market": [
+      {
+        "name": "Pasar Seni",
+        "osm_url": "https://www.openstreetmap.org/way/23768012",
+        "representative_wgs84_lon_lat": [
+          101.6954983,
+          3.1455153
+        ],
+        "source_bounds_wgs84": [
+          101.695123,
+          3.1451249,
+          101.6957988,
+          3.1463077
+        ],
+        "height_tag": "9",
+        "levels_tag": "3",
+        "building_tag": "retail",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Petaling Street": [
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/23768626",
+        "representative_wgs84_lon_lat": [
+          101.697424,
+          3.1453124
+        ],
+        "source_bounds_wgs84": [
+          101.6974043,
+          3.1452691,
+          101.6974436,
+          3.1453556
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "unclassified",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/24570780",
+        "representative_wgs84_lon_lat": [
+          101.6977568,
+          3.1434402
+        ],
+        "source_bounds_wgs84": [
+          101.6976259,
+          3.1424924,
+          101.697898,
+          3.1444223
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "pedestrian",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/24578042",
+        "representative_wgs84_lon_lat": [
+          101.6979159,
+          3.1403164
+        ],
+        "source_bounds_wgs84": [
+          101.697818,
+          3.1401866,
+          101.6979979,
+          3.1404761
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "tertiary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/135623338",
+        "representative_wgs84_lon_lat": [
+          101.6966997,
+          3.1463748
+        ],
+        "source_bounds_wgs84": [
+          101.6965504,
+          3.1459882,
+          101.6969691,
+          3.1466984
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "unclassified",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/137366598",
+        "representative_wgs84_lon_lat": [
+          101.6972988,
+          3.1455114
+        ],
+        "source_bounds_wgs84": [
+          101.6971696,
+          3.1453556,
+          101.6974043,
+          3.1456922
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "unclassified",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/446256442",
+        "representative_wgs84_lon_lat": [
+          101.6975977,
+          3.1444369
+        ],
+        "source_bounds_wgs84": [
+          101.6966741,
+          3.1425322,
+          101.6985701,
+          3.1452028
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/771698631",
+        "representative_wgs84_lon_lat": [
+          101.697055,
+          3.1458617
+        ],
+        "source_bounds_wgs84": [
+          101.6969691,
+          3.1456922,
+          101.6971696,
+          3.1459882
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "unclassified",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/771722920",
+        "representative_wgs84_lon_lat": [
+          101.6979643,
+          3.1417553
+        ],
+        "source_bounds_wgs84": [
+          101.697898,
+          3.140989,
+          101.698016,
+          3.1424924
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "tertiary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/771918717",
+        "representative_wgs84_lon_lat": [
+          101.6980163,
+          3.1409104
+        ],
+        "source_bounds_wgs84": [
+          101.698016,
+          3.1408318,
+          101.6980167,
+          3.140989
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "tertiary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/771918718",
+        "representative_wgs84_lon_lat": [
+          101.6980082,
+          3.1406121
+        ],
+        "source_bounds_wgs84": [
+          101.6979979,
+          3.1404761,
+          101.6980167,
+          3.1408318
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "tertiary",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Jalan Petaling",
+        "osm_url": "https://www.openstreetmap.org/way/1248146315",
+        "representative_wgs84_lon_lat": [
+          101.6975147,
+          3.1449682
+        ],
+        "source_bounds_wgs84": [
+          101.6974436,
+          3.1444223,
+          101.6976259,
+          3.1452691
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "pedestrian",
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "UTMKL": [
+      {
+        "name": "Universiti Teknologi Malaysia Kuala Lumpur",
+        "osm_url": "https://www.openstreetmap.org/way/1076507073",
+        "representative_wgs84_lon_lat": [
+          101.7209059,
+          3.1728269
+        ],
+        "source_bounds_wgs84": [
+          101.718242,
+          3.1708502,
+          101.7235362,
+          3.1754855
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Setapak Central": [
+      {
+        "name": "Setapak Central",
+        "osm_url": "https://www.openstreetmap.org/way/226029603",
+        "representative_wgs84_lon_lat": [
+          101.7205006,
+          3.2044513
+        ],
+        "source_bounds_wgs84": [
+          101.7195235,
+          3.2031279,
+          101.7215693,
+          3.2058032
+        ],
+        "height_tag": null,
+        "levels_tag": "6",
+        "building_tag": "yes",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Setapak Sentral",
+        "osm_url": "https://www.openstreetmap.org/node/9550893107",
+        "representative_wgs84_lon_lat": [
+          101.7209105,
+          3.204852
+        ],
+        "source_bounds_wgs84": [
+          101.7209105,
+          3.204852,
+          101.7209105,
+          3.204852
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": "bus_stop",
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Setapak Sentral",
+        "osm_url": "https://www.openstreetmap.org/node/9550893108",
+        "representative_wgs84_lon_lat": [
+          101.720968,
+          3.2048962
+        ],
+        "source_bounds_wgs84": [
+          101.720968,
+          3.2048962,
+          101.720968,
+          3.2048962
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ],
+    "Titiwangsa and surroundings": [
+      {
+        "name": "AG3 SP3 Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/way/24375043",
+        "representative_wgs84_lon_lat": [
+          101.6952662,
+          3.1735465
+        ],
+        "source_bounds_wgs84": [
+          101.69509,
+          3.1731092,
+          101.6954033,
+          3.174003
+        ],
+        "height_tag": null,
+        "levels_tag": "2",
+        "building_tag": "train_station",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "MR11 Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/way/24375054",
+        "representative_wgs84_lon_lat": [
+          101.6959864,
+          3.1732282
+        ],
+        "source_bounds_wgs84": [
+          101.6957172,
+          3.1729096,
+          101.6962882,
+          3.1734673
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": "train_station",
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Taman Tasik Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/way/487114579",
+        "representative_wgs84_lon_lat": [
+          101.7076442,
+          3.1773128
+        ],
+        "source_bounds_wgs84": [
+          101.7028429,
+          3.174636,
+          101.7110625,
+          3.1810592
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "TAMAN TASIK TITIWANGSA",
+        "osm_url": "https://www.openstreetmap.org/way/1052443849",
+        "representative_wgs84_lon_lat": [
+          101.7044955,
+          3.1790197
+        ],
+        "source_bounds_wgs84": [
+          101.704289,
+          3.178881,
+          101.704702,
+          3.1791584
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/node/2364022009",
+        "representative_wgs84_lon_lat": [
+          101.6952583,
+          3.173587
+        ],
+        "source_bounds_wgs84": [
+          101.6952583,
+          3.173587,
+          101.6952583,
+          3.173587
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/node/3478428883",
+        "representative_wgs84_lon_lat": [
+          101.6959497,
+          3.1732286
+        ],
+        "source_bounds_wgs84": [
+          101.6959497,
+          3.1732286,
+          101.6959497,
+          3.1732286
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      },
+      {
+        "name": "Titiwangsa",
+        "osm_url": "https://www.openstreetmap.org/node/9867635525",
+        "representative_wgs84_lon_lat": [
+          101.6952215,
+          3.1735827
+        ],
+        "source_bounds_wgs84": [
+          101.6952215,
+          3.1735827,
+          101.6952215,
+          3.1735827
+        ],
+        "height_tag": null,
+        "levels_tag": null,
+        "building_tag": null,
+        "highway_tag": null,
+        "architectural_status": "Mapped reference only"
+      }
+    ]
+  }
+}

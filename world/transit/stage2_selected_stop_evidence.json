@@ -1,0 +1,644 @@
+{
+  "licence": "CC BY 4.0",
+  "attribution": "Prasarana via Malaysia Government Open API, static GTFS",
+  "basis": "world/transit/transit_graph.json",
+  "scope": "Published stop ordering only. Physical stations, entrances and timed walking transfers were not validated.",
+  "spans": [
+    {
+      "line_id": "AG",
+      "from": "TITIWANGSA",
+      "to": "CHAN SOW LIN",
+      "count": 9,
+      "stops": [
+        {
+          "id": "AG3",
+          "name": "TITIWANGSA",
+          "wgs84_lon_lat": [
+            101.695367,
+            3.173497
+          ],
+          "east_north_m": [
+            -1832.346,
+            1721.146
+          ]
+        },
+        {
+          "id": "AG4",
+          "name": "PWTC",
+          "wgs84_lon_lat": [
+            101.693586,
+            3.166333
+          ],
+          "east_north_m": [
+            -2028.382,
+            927.891
+          ]
+        },
+        {
+          "id": "AG5",
+          "name": "SULTAN ISMAIL",
+          "wgs84_lon_lat": [
+            101.694109,
+            3.161245
+          ],
+          "east_north_m": [
+            -1968.747,
+            365.026
+          ]
+        },
+        {
+          "id": "AG6",
+          "name": "BANDARAYA - UOB",
+          "wgs84_lon_lat": [
+            101.694485,
+            3.155567
+          ],
+          "east_north_m": [
+            -1925.295,
+            -263.169
+          ]
+        },
+        {
+          "id": "AG7",
+          "name": "MASJID JAMEK",
+          "wgs84_lon_lat": [
+            101.696377,
+            3.14927
+          ],
+          "east_north_m": [
+            -1713.042,
+            -959.425
+          ]
+        },
+        {
+          "id": "AG8",
+          "name": "PLAZA RAKYAT",
+          "wgs84_lon_lat": [
+            101.702105,
+            3.144049
+          ],
+          "east_north_m": [
+            -1074.411,
+            -1535.512
+          ]
+        },
+        {
+          "id": "AG9",
+          "name": "HANG TUAH",
+          "wgs84_lon_lat": [
+            101.705984,
+            3.140012
+          ],
+          "east_north_m": [
+            -641.783,
+            -1981.116
+          ]
+        },
+        {
+          "id": "AG10",
+          "name": "PUDU",
+          "wgs84_lon_lat": [
+            101.711957,
+            3.134879
+          ],
+          "east_north_m": [
+            24.087,
+            -2547.399
+          ]
+        },
+        {
+          "id": "AG11",
+          "name": "CHAN SOW LIN",
+          "wgs84_lon_lat": [
+            101.715637,
+            3.128105
+          ],
+          "east_north_m": [
+            435.371,
+            -3295.933
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "KJ",
+      "from": "WANGSA MAJU",
+      "to": "PASAR SENI",
+      "count": 12,
+      "stops": [
+        {
+          "id": "KJ3",
+          "name": "WANGSA MAJU",
+          "wgs84_lon_lat": [
+            101.731796,
+            3.205751
+          ],
+          "east_north_m": [
+            2210.185,
+            5300.983
+          ]
+        },
+        {
+          "id": "KJ4",
+          "name": "SRI RAMPAI",
+          "wgs84_lon_lat": [
+            101.73747,
+            3.199176
+          ],
+          "east_north_m": [
+            2843.24,
+            4575.08
+          ]
+        },
+        {
+          "id": "KJ5",
+          "name": "SETIAWANGSA",
+          "wgs84_lon_lat": [
+            101.73584,
+            3.17576
+          ],
+          "east_north_m": [
+            2668.821,
+            1983.389
+          ]
+        },
+        {
+          "id": "KJ6",
+          "name": "JELATEK",
+          "wgs84_lon_lat": [
+            101.735344,
+            3.167204
+          ],
+          "east_north_m": [
+            2616.152,
+            1036.44
+          ]
+        },
+        {
+          "id": "KJ7",
+          "name": "DATO' KERAMAT",
+          "wgs84_lon_lat": [
+            101.73184,
+            3.16509
+          ],
+          "east_north_m": [
+            2227.009,
+            801.478
+          ]
+        },
+        {
+          "id": "KJ8",
+          "name": "DAMAI",
+          "wgs84_lon_lat": [
+            101.724489,
+            3.164406
+          ],
+          "east_north_m": [
+            1409.538,
+            723.636
+          ]
+        },
+        {
+          "id": "KJ9",
+          "name": "AMPANG PARK",
+          "wgs84_lon_lat": [
+            101.719017,
+            3.159894
+          ],
+          "east_north_m": [
+            802.185,
+            222.75
+          ]
+        },
+        {
+          "id": "KJ10",
+          "name": "KLCC",
+          "wgs84_lon_lat": [
+            101.713287,
+            3.158935
+          ],
+          "east_north_m": [
+            165.103,
+            114.962
+          ]
+        },
+        {
+          "id": "KJ11",
+          "name": "KAMPUNG BARU - CBP COOPBANK PERTAMA",
+          "wgs84_lon_lat": [
+            101.706608,
+            3.161386
+          ],
+          "east_north_m": [
+            -578.519,
+            384.245
+          ]
+        },
+        {
+          "id": "KJ12",
+          "name": "DANG WANGI",
+          "wgs84_lon_lat": [
+            101.701975,
+            3.156942
+          ],
+          "east_north_m": [
+            -1092.572,
+            -108.855
+          ]
+        },
+        {
+          "id": "KJ13",
+          "name": "MASJID JAMEK",
+          "wgs84_lon_lat": [
+            101.696815,
+            3.149714
+          ],
+          "east_north_m": [
+            -1664.45,
+            -910.167
+          ]
+        },
+        {
+          "id": "KJ14",
+          "name": "PASAR SENI",
+          "wgs84_lon_lat": [
+            101.69531,
+            3.142439
+          ],
+          "east_north_m": [
+            -1829.773,
+            -1715.622
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "PH",
+      "from": "TITIWANGSA",
+      "to": "CHAN SOW LIN",
+      "count": 9,
+      "stops": [
+        {
+          "id": "SP3",
+          "name": "TITIWANGSA",
+          "wgs84_lon_lat": [
+            101.695367,
+            3.173497
+          ],
+          "east_north_m": [
+            -1832.346,
+            1721.146
+          ]
+        },
+        {
+          "id": "SP4",
+          "name": "PWTC",
+          "wgs84_lon_lat": [
+            101.693586,
+            3.166333
+          ],
+          "east_north_m": [
+            -2028.382,
+            927.891
+          ]
+        },
+        {
+          "id": "SP5",
+          "name": "SULTAN ISMAIL",
+          "wgs84_lon_lat": [
+            101.694109,
+            3.161245
+          ],
+          "east_north_m": [
+            -1968.747,
+            365.026
+          ]
+        },
+        {
+          "id": "SP6",
+          "name": "BANDARAYA - UOB",
+          "wgs84_lon_lat": [
+            101.694485,
+            3.155567
+          ],
+          "east_north_m": [
+            -1925.295,
+            -263.169
+          ]
+        },
+        {
+          "id": "SP7",
+          "name": "MASJID JAMEK",
+          "wgs84_lon_lat": [
+            101.696377,
+            3.14927
+          ],
+          "east_north_m": [
+            -1713.042,
+            -959.425
+          ]
+        },
+        {
+          "id": "SP8",
+          "name": "PLAZA RAKYAT",
+          "wgs84_lon_lat": [
+            101.702105,
+            3.144049
+          ],
+          "east_north_m": [
+            -1074.411,
+            -1535.512
+          ]
+        },
+        {
+          "id": "SP9",
+          "name": "HANG TUAH",
+          "wgs84_lon_lat": [
+            101.705984,
+            3.140012
+          ],
+          "east_north_m": [
+            -641.783,
+            -1981.116
+          ]
+        },
+        {
+          "id": "SP10",
+          "name": "PUDU",
+          "wgs84_lon_lat": [
+            101.711957,
+            3.134879
+          ],
+          "east_north_m": [
+            24.087,
+            -2547.399
+          ]
+        },
+        {
+          "id": "SP11",
+          "name": "CHAN SOW LIN",
+          "wgs84_lon_lat": [
+            101.715637,
+            3.128105
+          ],
+          "east_north_m": [
+            435.371,
+            -3295.933
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "KGL",
+      "from": "PASAR SENI",
+      "to": "TUN RAZAK EXCHANGE",
+      "count": 4,
+      "stops": [
+        {
+          "id": "KG16",
+          "name": "PASAR SENI",
+          "wgs84_lon_lat": [
+            101.6955642,
+            3.142293265
+          ],
+          "east_north_m": [
+            -1801.456,
+            -1731.676
+          ]
+        },
+        {
+          "id": "KG17",
+          "name": "MERDEKA",
+          "wgs84_lon_lat": [
+            101.70205,
+            3.141969
+          ],
+          "east_north_m": [
+            -1079.934,
+            -1765.694
+          ]
+        },
+        {
+          "id": "KG18A",
+          "name": "BUKIT BINTANG ",
+          "wgs84_lon_lat": [
+            101.710947,
+            3.146503
+          ],
+          "east_north_m": [
+            -91.597,
+            -1261.409
+          ]
+        },
+        {
+          "id": "KG20",
+          "name": "TUN RAZAK EXCHANGE",
+          "wgs84_lon_lat": [
+            101.720156,
+            3.142403
+          ],
+          "east_north_m": [
+            933.933,
+            -1712.441
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "PYL",
+      "from": "TITIWANGSA",
+      "to": "TUN RAZAK EXCHANGE",
+      "count": 7,
+      "stops": [
+        {
+          "id": "PY17",
+          "name": "TITIWANGSA",
+          "wgs84_lon_lat": [
+            101.69581,
+            3.17408
+          ],
+          "east_north_m": [
+            -1783.24,
+            1785.786
+          ]
+        },
+        {
+          "id": "PY18",
+          "name": "HOSPITAL KUALA LUMPUR",
+          "wgs84_lon_lat": [
+            101.70239,
+            3.17405
+          ],
+          "east_north_m": [
+            -1051.346,
+            1784.377
+          ]
+        },
+        {
+          "id": "PY19",
+          "name": "RAJA UDA",
+          "wgs84_lon_lat": [
+            101.71017,
+            3.16794
+          ],
+          "east_north_m": [
+            -184.209,
+            1110.526
+          ]
+        },
+        {
+          "id": "PY20",
+          "name": "AMPANG PARK",
+          "wgs84_lon_lat": [
+            101.71781,
+            3.16225
+          ],
+          "east_north_m": [
+            667.245,
+            483.108
+          ]
+        },
+        {
+          "id": "PY21",
+          "name": "PERSIARAN KLCC",
+          "wgs84_lon_lat": [
+            101.71834,
+            3.15712
+          ],
+          "east_north_m": [
+            727.683,
+            -84.413
+          ]
+        },
+        {
+          "id": "PY22",
+          "name": "CONLAY",
+          "wgs84_lon_lat": [
+            101.71801,
+            3.15145
+          ],
+          "east_north_m": [
+            692.616,
+            -711.94
+          ]
+        },
+        {
+          "id": "PY23",
+          "name": "TUN RAZAK EXCHANGE",
+          "wgs84_lon_lat": [
+            101.72034,
+            3.14289
+          ],
+          "east_north_m": [
+            954.26,
+            -1658.497
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "MR",
+      "from": "TITIWANGSA",
+      "to": "HANG TUAH",
+      "count": 8,
+      "stops": [
+        {
+          "id": "MR11",
+          "name": "TITIWANGSA",
+          "wgs84_lon_lat": [
+            101.696022,
+            3.173192
+          ],
+          "east_north_m": [
+            -1759.404,
+            1687.585
+          ]
+        },
+        {
+          "id": "MR10",
+          "name": "CHOW KIT",
+          "wgs84_lon_lat": [
+            101.698379,
+            3.167358
+          ],
+          "east_north_m": [
+            -1495.555,
+            1042.701
+          ]
+        },
+        {
+          "id": "MR9",
+          "name": "MEDAN TUANKU",
+          "wgs84_lon_lat": [
+            101.69888,
+            3.15935
+          ],
+          "east_north_m": [
+            -1437.523,
+            156.711
+          ]
+        },
+        {
+          "id": "MR8",
+          "name": "BUKIT NANAS",
+          "wgs84_lon_lat": [
+            101.704809,
+            3.156214
+          ],
+          "east_north_m": [
+            -777.134,
+            -188.594
+          ]
+        },
+        {
+          "id": "MR7",
+          "name": "RAJA CHULAN",
+          "wgs84_lon_lat": [
+            101.710432,
+            3.150878
+          ],
+          "east_north_m": [
+            -150.141,
+            -777.432
+          ]
+        },
+        {
+          "id": "MR6",
+          "name": "BUKIT BINTANG ",
+          "wgs84_lon_lat": [
+            101.7115,
+            3.146022
+          ],
+          "east_north_m": [
+            -29.947,
+            -1314.475
+          ]
+        },
+        {
+          "id": "MR5",
+          "name": "IMBI",
+          "wgs84_lon_lat": [
+            101.70945,
+            3.14283
+          ],
+          "east_north_m": [
+            -257.057,
+            -1668.286
+          ]
+        },
+        {
+          "id": "MR4",
+          "name": "HANG TUAH",
+          "wgs84_lon_lat": [
+            101.706029,
+            3.140511
+          ],
+          "east_north_m": [
+            -636.921,
+            -1925.885
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+79558319 /workspace/RealKL/build/stage2-mobile/releases/RealKL-v0.2.0-candidate-arm64.apk

@@ -1,0 +1,7 @@
+11-29 02:51:34.323  3345  3530 I godot   : Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+11-29 02:51:36.111  3345  3530 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - llvmpipe (LLVM 21.1.8, 256 bits)
+11-29 02:51:44.959  3345  3530 I godot   :
+11-29 02:51:46.509  3345  3530 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).
+11-29 02:51:53.732  3345  3530 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).
+11-29 02:51:58.388  3345  3530 I godot   : REALKL_CORRIDOR_READY 3514 samples
+11-29 02:51:58.532  3345  3530 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error 5).

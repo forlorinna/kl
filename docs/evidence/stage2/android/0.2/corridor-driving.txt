@@ -1,0 +1,236 @@
+--------- beginning of main
+11-29 02:34:24.034  3126  3126 I realkl.citylife: Using CollectorTypeCMC GC.
+11-29 02:34:24.035  3126  3126 W realkl.citylife: Unexpected CPU variant for x86: x86_64.
+11-29 02:34:24.035  3126  3126 W realkl.citylife: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+11-29 02:34:24.127  3126  3126 I berberis: Initialized Berberis (aarch64), version 16.0.0
+11-29 02:34:24.891  3126  3126 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-29 02:34:25.181  3126  3126 D nativeloader: Configuring clns-9 for other apk /data/app/~~ldbtTTLTw9Eo7xW84F6t3Q==/com.realkl.citylife-D_J4ZlSjabu675JnDkdVSg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~ldbtTTLTw9Eo7xW84F6t3Q==/com.realkl.citylife-D_J4ZlSjabu675JnDkdVSg==/lib/arm64:/data/app/~~ldbtTTLTw9Eo7xW84F6t3Q==/com.realkl.citylife-D_J4ZlSjabu675JnDkdVSg==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.realkl.citylife
+11-29 02:34:25.317  3126  3126 I realkl.citylife: AssetManager2(0x7feb55a7d5d8) locale list changing from [] to [en-US]
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment: Currently set values for:
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment: com.realkl.citylife is not listed in per-application setting
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment: com.realkl.citylife is not listed in ANGLE allowlist or settings, returning default
+11-29 02:34:25.335  3126  3126 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+--------- beginning of system
+11-29 02:34:25.691  3126  3190 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+11-29 02:34:25.697  3126  3126 I realkl.citylife: AssetManager2(0x7feb55a77818) locale list changing from [] to [en-US]
+11-29 02:34:25.753  3126  3126 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-29 02:34:25.813  3126  3190 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-29 02:34:25.814  3126  3190 I EGL_emulation: Opening libGLESv2_emulation.so
+11-29 02:34:25.826  3126  3126 D CompatChangeReporter: Compat change id reported: 377864165; UID 10216; state: ENABLED
+11-29 02:34:25.829  3126  3190 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-29 02:34:25.835  3126  3126 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-29 02:34:25.842  3126  3126 D GodotActivity: Project command line parameters: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+11-29 02:34:25.848  3126  3126 D GodotActivity: Launch intent Intent { flg=0x10000000 xflg=0x5 cmp=com.realkl.citylife/com.godot.game.GodotAppLauncher } with parameters []
+11-29 02:34:25.863  3126  3126 V GodotActivity: Creating new Godot fragment instance.
+11-29 02:34:25.902  3126  3126 V Godot   : Initializing Godot plugin registry
+11-29 02:34:25.903  3126  3126 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+11-29 02:34:25.906  3126  3126 V Godot   : InitEngine with params: [--xr_mode_regular, --xr-mode, off, --fullscreen, --background_color, #000000]
+11-29 02:34:26.207  3126  3126 D nativeloader: Load /data/app/~~ldbtTTLTw9Eo7xW84F6t3Q==/com.realkl.citylife-D_J4ZlSjabu675JnDkdVSg==/lib/arm64/libgodot_android.so using class loader ns clns-9 (caller=/data/app/~~ldbtTTLTw9Eo7xW84F6t3Q==/com.realkl.citylife-D_J4ZlSjabu675JnDkdVSg==/base.apk): ok
+11-29 02:34:26.226  3126  3126 V Godot   : Godot native layer initialization completed: true
+11-29 02:34:26.226  3126  3126 V Godot   : Setting up native layer with params: [--xr-mode, off, --fullscreen]
+11-29 02:34:27.424  3126  3126 V Godot   : Godot native layer setup completed
+11-29 02:34:27.425  3126  3126 V Godot   : OnInitRenderView: GodotFragment{abfaefd} (96ad4232-c28a-4ac6-bf76-e41e453a890a id=0x7f07002c)
+11-29 02:34:27.426  3126  3126 W HWUI    : Image decoding logging dropped!
+11-29 02:34:27.426  3126  3126 W HWUI    : Image decoding logging dropped!
+11-29 02:34:27.426  3126  3126 W HWUI    : Image decoding logging dropped!
+11-29 02:34:27.432  3126  3126 D Godot   : Render view should be transparent: false
+11-29 02:34:27.434  3126  3126 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+11-29 02:34:27.434  3126  3126 D Godot   : 			renderer: gl_compatibility (ProjectSettings)
+11-29 02:34:27.444  3126  3126 V Godot   : OnStart: GodotFragment{abfaefd} (96ad4232-c28a-4ac6-bf76-e41e453a890a id=0x7f07002c)
+11-29 02:34:27.446  3126  3126 D AutofillManager: Fill dialog is enabled:false, hints=[]
+11-29 02:34:27.447  3126  3126 V Godot   : OnResume: GodotFragment{abfaefd} (96ad4232-c28a-4ac6-bf76-e41e453a890a id=0x7f07002c)
+11-29 02:34:27.451  3126  3126 W HWUI    : Unknown dataspace 0
+11-29 02:34:27.452  3126  3126 D InsetsController: Setting requestedVisibleTypes to -16 (was -9)
+11-29 02:34:27.545  3126  3265 W RegularContextFactory: creating OpenGL ES 3.0 context :
+11-29 02:34:27.563  3126  3265 I godot   : Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+11-29 02:34:27.580  3126  3126 W com.realkl.citylife: type=1400 audit(0.0:13): avc:  denied  { getattr } for  comm=474C546872656164203432 path="/dev/pmsg0" dev="tmpfs" ino=843 scontext=u:r:untrusted_app:s0:c216,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.realkl.citylife
+11-29 02:34:27.588  3126  3126 W com.realkl.citylife: type=1400 audit(0.0:14): avc:  denied  { getattr } for  comm=474C546872656164203432 path="/dev/pmsg0" dev="tmpfs" ino=843 scontext=u:r:untrusted_app:s0:c216,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.realkl.citylife
+11-29 02:34:27.588  3126  3126 W com.realkl.citylife: type=1400 audit(0.0:15): avc:  denied  { getattr } for  comm=474C546872656164203432 path="/dev/pmsg0" dev="tmpfs" ino=843 scontext=u:r:untrusted_app:s0:c216,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.realkl.citylife
+11-29 02:34:28.063  3126  3126 D InsetsController: hide(ime(), fromIme=false)
+11-29 02:34:28.063  3126  3126 I ImeTracker: com.realkl.citylife:82a983e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-29 02:34:28.067  3126  3126 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.realkl.citylife
+11-29 02:34:28.552  3126  3272 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[GodotAppLauncher]#1) as ready
+11-29 02:34:28.573  3126  3272 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[GodotAppLauncher]#2) as ready
+11-29 02:34:28.573  3126  3272 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(SurfaceView[com.realkl.citylife/com.godot.game.GodotAppLauncher]#0) as ready
+11-29 02:34:29.918  3126  3265 I godot   : 1:
+11-29 02:34:29.918  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:29.918  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:29.918  3126  3265 E godot   :
+11-29 02:34:29.918  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:29.918  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:29.918  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:29.954  3126  3265 I godot   : 1:
+11-29 02:34:29.954  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:29.954  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:29.954  3126  3265 E godot   :
+11-29 02:34:29.954  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:29.954  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:29.954  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:29.966  3126  3265 I godot   : 1:
+11-29 02:34:29.966  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:29.966  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:29.966  3126  3265 E godot   :
+11-29 02:34:29.966  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:29.966  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:29.966  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:29.976  3126  3265 I godot   : 1:
+11-29 02:34:29.976  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:29.976  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:29.976  3126  3265 E godot   :
+11-29 02:34:29.976  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:29.976  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:29.976  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:29.977  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:29.977  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:29.977  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:29.977  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:29.977  3126  3265 E godot   : WARNING: shader failed to compile, unable to bind shader.
+11-29 02:34:29.977  3126  3265 E godot   :    at: _version_bind_shader (./drivers/gles3/shader_gles3.h:215)
+11-29 02:34:30.003  3126  3265 I godot   : OpenGL API OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1) - Compatibility - Using Device: Google (Google Inc.) - Android Emulator OpenGL ES Translator (Google SwiftShader)
+11-29 02:34:30.006  3126  3265 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0x7fecf5b91590
+11-29 02:34:30.007  3126  3265 D AudioSystem: getService: checking for service media.audio_flinger: 0x7febe5b23d80
+11-29 02:34:30.007  3126  3265 D realkl.citylife: PlayerBase::PlayerBase()
+11-29 02:34:30.007  3126  3265 D realkl.citylife: TrackPlayerBase::TrackPlayerBase()
+11-29 02:34:30.007  3126  3265 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+11-29 02:34:30.059  3126  3265 I godot   :
+11-29 02:34:35.567  3126  3265 V Godot   : OnGodotSetupCompleted
+11-29 02:34:36.699  3126  3265 V Godot   : OnGodotMainLoopStarted
+11-29 02:34:37.313  3126  3265 I godot   : REALKL_CORRIDOR_READY 3514 samples
+11-29 02:34:37.467  3126  3265 I godot   : 1:
+11-29 02:34:37.468  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.468  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.468  3126  3265 E godot   :
+11-29 02:34:37.468  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.469  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.469  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.513  3126  3265 I godot   : 1:
+11-29 02:34:37.514  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.514  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.514  3126  3265 E godot   :
+11-29 02:34:37.514  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.514  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.514  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.530  3126  3265 I godot   : 1:
+11-29 02:34:37.532  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.532  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.532  3126  3265 E godot   :
+11-29 02:34:37.532  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.532  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.533  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.547  3126  3265 I godot   : 1:
+11-29 02:34:37.547  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.547  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.547  3126  3265 E godot   :
+11-29 02:34:37.547  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.547  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.547  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.547  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.547  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.547  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.547  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.567  3126  3265 I godot   : 1:
+11-29 02:34:37.567  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.567  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.567  3126  3265 E godot   :
+11-29 02:34:37.567  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.567  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.567  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.573  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.573  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.573  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.573  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.573  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.585  3126  3265 I godot   : 1:
+11-29 02:34:37.585  3126  3265 E godot   : ERROR: SkyShaderGLES3: Program linking failed:
+11-29 02:34:37.585  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.585  3126  3265 E godot   :
+11-29 02:34:37.585  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.585  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.585  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.597  3126  3265 I godot   : 1:
+11-29 02:34:37.605  3126  3265 E godot   : ERROR: SkyShaderGLES3: Program linking failed:
+11-29 02:34:37.605  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.605  3126  3265 E godot   :
+11-29 02:34:37.605  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.605  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.605  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.606  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.606  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.669  3126  3265 I godot   : 1:
+11-29 02:34:37.669  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.669  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.669  3126  3265 E godot   :
+11-29 02:34:37.669  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.669  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.669  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.704  3126  3265 I godot   : 1:
+11-29 02:34:37.704  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.704  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.704  3126  3265 E godot   :
+11-29 02:34:37.704  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.704  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.704  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.716  3126  3265 I godot   : 1:
+11-29 02:34:37.716  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.716  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.716  3126  3265 E godot   :
+11-29 02:34:37.716  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.716  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.716  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.735  3126  3265 I godot   : 1:
+11-29 02:34:37.735  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.735  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.735  3126  3265 E godot   :
+11-29 02:34:37.735  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.735  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.735  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.736  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.736  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.736  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.736  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.748  3126  3265 I godot   : 1:
+11-29 02:34:37.748  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.748  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.748  3126  3265 E godot   :
+11-29 02:34:37.748  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.748  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.748  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.749  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.749  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.749  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.749  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.749  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 I godot   : 1:
+11-29 02:34:37.777  3126  3265 E godot   : ERROR: SceneShaderGLES3: Program linking failed:
+11-29 02:34:37.777  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.777  3126  3265 E godot   :
+11-29 02:34:37.777  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.777  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.777  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.777  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.797  3126  3265 I godot   : 1:
+11-29 02:34:37.797  3126  3265 E godot   : ERROR: CanvasShaderGLES3: Program linking failed:
+11-29 02:34:37.797  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.797  3126  3265 E godot   :
+11-29 02:34:37.797  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.797  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.797  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.798  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.808  3126  3265 I godot   : 1:
+11-29 02:34:37.808  3126  3265 E godot   : ERROR: CanvasShaderGLES3: Program linking failed:
+11-29 02:34:37.808  3126  3265 E godot   : Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)
+11-29 02:34:37.808  3126  3265 E godot   :
+11-29 02:34:37.808  3126  3265 E godot   :    at: _display_error_with_code (drivers/gles3/shader_gles3.cpp:262)
+11-29 02:34:37.808  3126  3265 E godot   : ERROR: Method/function failed.
+11-29 02:34:37.808  3126  3265 E godot   :    at: _compile_specialization (drivers/gles3/shader_gles3.cpp:464)
+11-29 02:34:37.808  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:37.808  3126  3265 E emuglGLESv2_enc: hardware/google/gfxstream/guest/GLESv2_enc/GL2Encoder.cpp:s_glGetProgramiv:6799 GL error 0x501 condition [!isShaderOrProgramObject]
+11-29 02:34:44.722  3126  3265 I godot   : REALKL_CORRIDOR_MOVED 5.0685 m
