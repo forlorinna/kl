@@ -2,3 +2,7 @@ Map data © OpenStreetMap contributors. Open Database License (ODbL) 1.0.
 https://www.openstreetmap.org/copyright
 https://opendatacommons.org/licenses/odbl/1-0/
 The project's world/tiles and world/transit directories include the editable map derivative.
+
+Stage 2 DSM derivative
+© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://registry.opendata.aws/copernicus-dem/

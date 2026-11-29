@@ -69,6 +69,9 @@ activity="$package/com.godot.game.GodotAppLauncher"
 "${adb[@]}" shell cmd connectivity airplane-mode enable
 "${adb[@]}" shell svc wifi disable
 test "$("${adb[@]}" shell settings get global airplane_mode_on | tr -d '\r')" = 1
+# The emulator is disposable. Acknowledge the operating system's first-use
+# tutorial before testing coordinates and capturing the game window.
+"${adb[@]}" shell settings put secure immersive_mode_confirmations confirmed
 "${adb[@]}" shell am start -W -n "$activity" | tee "$evidence/start.txt"
 grep -q '^Status: ok' "$evidence/start.txt"
 for attempt in $(seq 1 15); do
@@ -80,6 +83,28 @@ for attempt in $(seq 1 15); do
     sleep 3
 done
 grep -q 'Godot Engine' "$evidence/app.txt"
+"${adb[@]}" shell dumpsys window windows > "$evidence/windows.txt"
+if grep -qi 'ImmersiveModeConfirmation.*isVisible=true' "$evidence/windows.txt"; then
+    timeout 15s "${adb[@]}" shell uiautomator dump /data/local/tmp/realkl-windows.xml
+    "${adb[@]}" exec-out cat /data/local/tmp/realkl-windows.xml > "$evidence/windows.xml"
+    read -r tutorial_x tutorial_y < <(python3 - "$evidence/windows.xml" <<'PY'
+import re
+import sys
+from xml.etree import ElementTree
+for node in ElementTree.parse(sys.argv[1]).iter("node"):
+    if node.get("package") == "com.android.systemui" and (
+        node.get("text") == "Got it" or node.get("resource-id") == "com.android.systemui:id/ok"
+    ):
+        x0, y0, x1, y1 = map(int, re.findall(r"[0-9]+", node.get("bounds", "")))
+        print((x0 + x1) // 2, (y0 + y1) // 2)
+        break
+else:
+    raise SystemExit("Unable to identify the Android fullscreen tutorial button")
+PY
+)
+    "${adb[@]}" shell input tap "$tutorial_x" "$tutorial_y"
+    sleep 2
+fi
 "${adb[@]}" exec-out screencap -p > "$evidence/title.png"
 "${adb[@]}" shell dumpsys activity activities > "$evidence/activities.txt"
 grep -E 'topResumedActivity|mResumedActivity' "$evidence/activities.txt" | grep -q "$package"
