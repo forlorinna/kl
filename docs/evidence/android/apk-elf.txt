@@ -1,0 +1,2 @@
+lib/arm64-v8a/libc++_shared.so ELF AArch64 PT_LOAD alignments: 0x4000, 0x4000, 0x4000
+lib/arm64-v8a/libgodot_android.so ELF AArch64 PT_LOAD alignments: 0x4000, 0x4000, 0x4000

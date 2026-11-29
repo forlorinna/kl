@@ -1,0 +1,15 @@
+[remap]
+
+importer="gaussian.splat.importer"
+importer_version=5
+type="Resource"
+uid="uid://blf6b4qy2smid"
+path="res://.godot/imported/plant.splat-dafe187fd2a85f2a63670498482ccc7e.res"
+
+[deps]
+
+source_file="res://benchmark/plant.splat"
+dest_files=["res://.godot/imported/plant.splat-dafe187fd2a85f2a63670498482ccc7e.res"]
+
+[params]
+

@@ -1,0 +1,18 @@
+{
+  "pack_id": "rail-reference",
+  "version": 1,
+  "engine_version": "4.7.2",
+  "region": "Kuala Lumpur",
+  "bytes": 177396,
+  "unpacked_bytes": 177168,
+  "sha256": "a1e3505d44953123db246f7a9993a918ada699c3e5506b3edca1d121635350e9",
+  "dependencies": [],
+  "relative_paths": [
+    "res://packs/rail-reference/transit_graph.json"
+  ],
+  "asset_count": 1,
+  "license_manifest": {
+    "license": "CC-BY-4.0",
+    "source": "Prasarana via Malaysia Government Open API"
+  }
+}

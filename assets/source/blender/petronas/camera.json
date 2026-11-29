@@ -1,0 +1,189 @@
+{
+  "park_study": {
+    "east_north_up": [
+      -0.9679999947547913,
+      -315.8699951171875,
+      2.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      201.0
+    ],
+    "lens_mm": 24,
+    "horizontal_fov_deg": 73.73979461915735,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "north_study": {
+    "east_north_up": [
+      -20.968000411987305,
+      412.1300048828125,
+      105.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      218.0
+    ],
+    "lens_mm": 30,
+    "horizontal_fov_deg": 61.92751520437556,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "bridge": {
+    "east_north_up": [
+      86.03199768066406,
+      -140.8699951171875,
+      167.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      174.0
+    ],
+    "lens_mm": 45,
+    "horizontal_fov_deg": 43.60282117071586,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "crown": {
+    "east_north_up": [
+      104.03199768066406,
+      -221.8699951171875,
+      423.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      389.0
+    ],
+    "lens_mm": 43,
+    "horizontal_fov_deg": 45.42882443399458,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "overhead": {
+    "east_north_up": [
+      -18.968000411987305,
+      -36.869998931884766,
+      690.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      285.0
+    ],
+    "lens_mm": 55,
+    "horizontal_fov_deg": 36.243719226850246,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "south_east": {
+    "east_north_up": [
+      364.0320129394531,
+      -342.8699951171875,
+      286.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      223.0
+    ],
+    "lens_mm": 36,
+    "horizontal_fov_deg": 53.1301017798049,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "south_west": {
+    "east_north_up": [
+      -344.9679870605469,
+      -351.8699951171875,
+      258.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      223.0
+    ],
+    "lens_mm": 36,
+    "horizontal_fov_deg": 53.1301017798049,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "north_east": {
+    "east_north_up": [
+      379.0320129394531,
+      347.1300048828125,
+      238.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      222.0
+    ],
+    "lens_mm": 36,
+    "horizontal_fov_deg": 53.1301017798049,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "north_west": {
+    "east_north_up": [
+      -360.9679870605469,
+      376.1300048828125,
+      275.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      222.0
+    ],
+    "lens_mm": 36,
+    "horizontal_fov_deg": 53.1301017798049,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "east_side": {
+    "east_north_up": [
+      429.0320129394531,
+      12.130000114440918,
+      200.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      222.0
+    ],
+    "lens_mm": 31,
+    "horizontal_fov_deg": 60.28277150129064,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  },
+  "west_side": {
+    "east_north_up": [
+      -430.9679870605469,
+      12.130000114440918,
+      200.0
+    ],
+    "target_east_north_up": [
+      -0.9679999947547913,
+      2.130000114440918,
+      222.0
+    ],
+    "lens_mm": 31,
+    "horizontal_fov_deg": 60.28277150129064,
+    "renderer": "Blender Cycles CPU",
+    "exposure": "AgX default",
+    "reference_alignment": "study framing"
+  }
+}

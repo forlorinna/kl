@@ -1,0 +1,141 @@
+--------- beginning of system
+11-29 01:37:18.728   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locales.LocaleManagerService
+11-29 01:37:18.728   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locales.LocaleManagerService took to complete: 0ms
+11-29 01:37:18.728   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.grammaticalinflection.GrammaticalInflectionService
+11-29 01:37:18.729   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.grammaticalinflection.GrammaticalInflectionService took to complete: 0ms
+11-29 01:37:18.729   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.apphibernation.AppHibernationService
+11-29 01:37:18.729   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.apphibernation.AppHibernationService took to complete: 0ms
+11-29 01:37:18.729   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-29 01:37:18.850   738   738 W SystemServiceManager: Service com.android.server.locksettings.LockSettingsService$Lifecycle took 120 ms in onStartUser-0
+11-29 01:37:18.871   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locksettings.LockSettingsService$Lifecycle took to complete: 141ms
+11-29 01:37:18.871   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.testharness.TestHarnessModeService
+11-29 01:37:18.871   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.testharness.TestHarnessModeService took to complete: 0ms
+11-29 01:37:18.872   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.DeviceIdleController
+11-29 01:37:18.872   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.DeviceIdleController took to complete: 0ms
+11-29 01:37:18.872   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.devicepolicy.DevicePolicyManagerService$Lifecycle
+11-29 01:37:19.021   738   738 W SystemServiceManager: Service com.android.server.devicepolicy.DevicePolicyManagerService$Lifecycle took 148 ms in onStartUser-0
+11-29 01:37:19.022   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.devicepolicy.DevicePolicyManagerService$Lifecycle took to complete: 149ms
+11-29 01:37:19.022   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.musicrecognition.MusicRecognitionManagerService
+11-29 01:37:19.022   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.musicrecognition.MusicRecognitionManagerService took to complete: 0ms
+11-29 01:37:19.033   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.contentcapture.ContentCaptureManagerService
+11-29 01:37:19.033   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.contentcapture.ContentCaptureManagerService took to complete: 0ms
+11-29 01:37:19.034   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.systemcaptions.SystemCaptionsManagerService
+11-29 01:37:19.034   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.systemcaptions.SystemCaptionsManagerService took to complete: 0ms
+11-29 01:37:19.034   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.texttospeech.TextToSpeechManagerService
+11-29 01:37:19.034   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.texttospeech.TextToSpeechManagerService took to complete: 0ms
+11-29 01:37:19.066   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wearable.WearableSensingManagerService
+11-29 01:37:19.099   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wearable.WearableSensingManagerService took to complete: 32ms
+11-29 01:37:19.099   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ondeviceintelligence.OnDeviceIntelligenceManagerService
+11-29 01:37:19.099   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ondeviceintelligence.OnDeviceIntelligenceManagerService took to complete: 0ms
+11-29 01:37:19.100   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ambientcontext.AmbientContextManagerService
+11-29 01:37:19.100   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ambientcontext.AmbientContextManagerService took to complete: 0ms
+11-29 01:37:19.100   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.speech.SpeechRecognitionManagerService
+11-29 01:37:19.100   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.speech.SpeechRecognitionManagerService took to complete: 1ms
+11-29 01:37:19.100   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.appprediction.AppPredictionManagerService
+11-29 01:37:19.101   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.appprediction.AppPredictionManagerService took to complete: 0ms
+11-29 01:37:19.101   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.contentsuggestions.ContentSuggestionsManagerService
+11-29 01:37:19.101   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.contentsuggestions.ContentSuggestionsManagerService took to complete: 0ms
+11-29 01:37:19.101   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.searchui.SearchUiManagerService
+11-29 01:37:19.102   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.searchui.SearchUiManagerService took to complete: 0ms
+11-29 01:37:19.102   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.smartspace.SmartspaceManagerService
+11-29 01:37:19.102   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.smartspace.SmartspaceManagerService took to complete: 0ms
+11-29 01:37:19.102   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.graphics.fonts.FontManagerService$Lifecycle
+11-29 01:37:19.126   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.graphics.fonts.FontManagerService$Lifecycle took to complete: 1ms
+11-29 01:37:19.127   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.textservices.TextServicesManagerService$Lifecycle
+11-29 01:37:19.127   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.textservices.TextServicesManagerService$Lifecycle took to complete: 0ms
+11-29 01:37:19.127   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.textclassifier.TextClassificationManagerService$Lifecycle
+11-29 01:37:19.190   738   738 W SystemServiceManager: Service com.android.server.textclassifier.TextClassificationManagerService$Lifecycle took 62 ms in onStartUser-0
+11-29 01:37:19.190   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.textclassifier.TextClassificationManagerService$Lifecycle took to complete: 62ms
+11-29 01:37:19.193   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.NetworkScoreService$Lifecycle
+11-29 01:37:19.194   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.NetworkScoreService$Lifecycle took to complete: 0ms
+11-29 01:37:19.203   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.NetworkStatsServiceInitializer
+11-29 01:37:19.203   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.NetworkStatsServiceInitializer took to complete: 1ms
+11-29 01:37:19.204   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.WifiService
+11-29 01:37:19.204   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.WifiService took to complete: 0ms
+11-29 01:37:19.205   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.scanner.WifiScanningService
+11-29 01:37:19.205   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.scanner.WifiScanningService took to complete: 1ms
+11-29 01:37:19.206   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.p2p.WifiP2pService
+11-29 01:37:19.206   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wifi.p2p.WifiP2pService took to complete: 0ms
+11-29 01:37:19.215   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ConnectivityServiceInitializer
+11-29 01:37:19.216   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.ConnectivityServiceInitializer took to complete: 0ms
+11-29 01:37:19.216   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.notification.NotificationManagerService
+11-29 01:37:19.217   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.notification.NotificationManagerService took to complete: 0ms
+11-29 01:37:19.217   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.storage.DeviceStorageMonitorService
+11-29 01:37:19.217   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.storage.DeviceStorageMonitorService took to complete: 0ms
+11-29 01:37:19.218   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timedetector.TimeDetectorService$Lifecycle
+11-29 01:37:19.227   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timedetector.TimeDetectorService$Lifecycle took to complete: 0ms
+11-29 01:37:19.227   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.location.LocationManagerService$Lifecycle
+11-29 01:37:19.245   738  1854 I DropBoxManagerService: add tag=system_server_watchdog isTagEnabled=true flags=0x2
+11-29 01:37:19.346   738   738 W SystemServiceManager: Service com.android.server.location.LocationManagerService$Lifecycle took 118 ms in onStartUser-0
+11-29 01:37:19.352   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.location.LocationManagerService$Lifecycle took to complete: 124ms
+11-29 01:37:19.353   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timezonedetector.TimeZoneDetectorService$Lifecycle
+11-29 01:37:19.354   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timezonedetector.TimeZoneDetectorService$Lifecycle took to complete: 0ms
+11-29 01:37:19.354   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.location.altitude.AltitudeService$Lifecycle
+11-29 01:37:19.354   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.location.altitude.AltitudeService$Lifecycle took to complete: 0ms
+11-29 01:37:19.354   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timezonedetector.location.LocationTimeZoneManagerService$Lifecycle
+11-29 01:37:19.399   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.timezonedetector.location.LocationTimeZoneManagerService$Lifecycle took to complete: 0ms
+11-29 01:37:19.400   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.search.SearchManagerService$Lifecycle
+11-29 01:37:19.401   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.search.SearchManagerService$Lifecycle took to complete: 0ms
+11-29 01:37:19.401   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wallpaper.WallpaperManagerService$Lifecycle
+11-29 01:37:19.402   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wallpaper.WallpaperManagerService$Lifecycle took to complete: 0ms
+11-29 01:37:19.402   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wallpapereffectsgeneration.WallpaperEffectsGenerationManagerService
+11-29 01:37:19.402   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.wallpapereffectsgeneration.WallpaperEffectsGenerationManagerService took to complete: 0ms
+11-29 01:37:19.402   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.audio.AudioService$Lifecycle
+11-29 01:37:19.427   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.audio.AudioService$Lifecycle took to complete: 0ms
+11-29 01:37:19.467   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.soundtrigger_middleware.SoundTriggerMiddlewareService$Lifecycle
+11-29 01:37:19.467   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.soundtrigger_middleware.SoundTriggerMiddlewareService$Lifecycle took to complete: 0ms
+11-29 01:37:19.468   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.DockObserver
+11-29 01:37:19.471   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.DockObserver took to complete: 3ms
+11-29 01:37:19.471   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.midi.MidiService$Lifecycle
+11-29 01:37:19.568   738   738 W SystemServiceManager: Service com.android.server.midi.MidiService$Lifecycle took 97 ms in onStartUser-0
+11-29 01:37:19.569   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.midi.MidiService$Lifecycle took to complete: 97ms
+11-29 01:37:19.569   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.adb.AdbService$Lifecycle
+11-29 01:37:19.569   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.adb.AdbService$Lifecycle took to complete: 1ms
+11-29 01:37:19.570   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.usb.UsbService$Lifecycle
+11-29 01:37:19.570   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.usb.UsbService$Lifecycle took to complete: 0ms
+11-29 01:37:19.570   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.SerialService$Lifecycle
+11-29 01:37:19.617   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.SerialService$Lifecycle took to complete: 1ms
+11-29 01:37:19.617   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.twilight.TwilightService
+11-29 01:37:19.618   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.twilight.TwilightService took to complete: 0ms
+11-29 01:37:19.618   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.display.color.ColorDisplayService
+11-29 01:37:19.642   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.display.color.ColorDisplayService took to complete: 24ms
+11-29 01:37:19.642   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.job.JobSchedulerService
+11-29 01:37:19.687   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.job.JobSchedulerService took to complete: 45ms
+11-29 01:37:19.687   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.soundtrigger.SoundTriggerService
+11-29 01:37:19.687   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.soundtrigger.SoundTriggerService took to complete: 1ms
+11-29 01:37:19.688   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.trust.TrustManagerService
+11-29 01:37:19.743   738   738 W SystemServiceManager: Service com.android.server.trust.TrustManagerService took 55 ms in onStartUser-0
+11-29 01:37:19.744   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.trust.TrustManagerService took to complete: 57ms
+11-29 01:37:19.746   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.backup.BackupManagerService$Lifecycle
+11-29 01:37:19.746   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.backup.BackupManagerService$Lifecycle took to complete: 0ms
+11-29 01:37:19.788   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.appwidget.AppWidgetService
+11-29 01:37:19.788   738   738 V SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.appwidget.AppWidgetService took to complete: 0ms
+11-29 01:37:19.821   738   822 W Watchdog: *** WATCHDOG KILLING SYSTEM PROCESS: Blocked in handler on main thread (main) for 75s
+11-29 01:37:19.825   738   738 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.voiceinteraction.VoiceInteractionManagerService
+11-29 01:37:19.899   738   822 W Watchdog: main annotated stack trace:
+11-29 01:37:19.901   738   822 W Watchdog:     at android.app.AppGlobals.getPackageManager(AppGlobals.java:52)
+11-29 01:37:19.915   738   816 W Looper  : Slow dispatch took 155ms android.fg app=system_server main=false group=FOREGROUND h=com.android.server.DropBoxManagerService$DropBoxManagerBroadcastHandler c=null m=1
+11-29 01:37:19.955   738   822 W Watchdog:     at com.android.server.voiceinteraction.VoiceInteractionManagerService$VoiceInteractionManagerServiceStub.initForUserNoTracing(VoiceInteractionManagerService.java:639)
+11-29 01:37:19.955   738   822 W Watchdog:     at com.android.server.voiceinteraction.VoiceInteractionManagerService$VoiceInteractionManagerServiceStub.initForUser(VoiceInteractionManagerService.java:577)
+11-29 01:37:19.955   738   822 W Watchdog:     at com.android.server.voiceinteraction.VoiceInteractionManagerService.onUserStarting(VoiceInteractionManagerService.java:245)
+11-29 01:37:19.956   738   822 W Watchdog:     at com.android.server.SystemServiceManager.onUser(SystemServiceManager.java:565)
+11-29 01:37:19.956   738   822 W Watchdog:     at com.android.server.SystemServiceManager.onUser(SystemServiceManager.java:512)
+11-29 01:37:19.956   738   822 W Watchdog:     at com.android.server.SystemServiceManager.onUserStarting(SystemServiceManager.java:409)
+11-29 01:37:19.956   738   822 W Watchdog:     at com.android.server.am.UserController$Injector.onUserStarting(UserController.java:4109)
+11-29 01:37:19.957   738   822 W Watchdog:     at com.android.server.am.UserController.onSystemUserStarting(UserController.java:3037)
+11-29 01:37:19.957   738   822 W Watchdog:     at com.android.server.am.ActivityManagerService.systemReady(ActivityManagerService.java:9102)
+11-29 01:37:19.957   738   822 W Watchdog:     at com.android.server.SystemServer.startOtherServices(SystemServer.java:3222)
+11-29 01:37:19.957   738   822 W Watchdog:     at com.android.server.SystemServer.run(SystemServer.java:988)
+11-29 01:37:19.958   738   822 W Watchdog:     at com.android.server.SystemServer.main(SystemServer.java:689)
+11-29 01:37:19.958   738   822 W Watchdog:     at java.lang.reflect.Method.invoke(Native Method)
+11-29 01:37:19.958   738   822 W Watchdog:     at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+11-29 01:37:20.015   738   822 W Watchdog:     at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:910)
+11-29 01:37:20.016   738   822 W Watchdog: *** GOODBYE!
+11-29 01:37:27.265  1880  1880 I wificond: wificond is starting up...
+11-29 01:37:27.618  1880  1880 E HidlServiceManagement: Service android.system.wifi.keystore@1.0::IKeystore/default must be in VINTF manifest in order to register/get.
+11-29 01:37:27.636  1880  1880 I wificond: Did not register wifi keystore HIDL HAL service: -2147483648
+11-29 01:37:44.446  1875  1875 V Zygote64Timing: BeginPreload took to complete: 1261ms
+11-29 01:37:44.701   245   259 W keystore2: system/security/keystore2/watchdog/src/lib.rs:143 - ### Keystore Watchdog report - BEGIN ###
+11-29 01:37:44.701   245   259 W keystore2: system/security/keystore2/watchdog/src/lib.rs:152 - When extracting from a bug report, please include this header and all 1 records below (to footer)
+11-29 01:37:44.708   245   259 W keystore2: system/security/keystore2/watchdog/src/lib.rs:199 - ThreadId(3) await_boot_completed Started: 11-29 01:22:17.087 UTC Pending: 927.620735729s Overdue 627.620799494s
+11-29 01:37:44.708   245   259 W keystore2: system/security/keystore2/watchdog/src/lib.rs:211 - ### Keystore Watchdog report - END ###

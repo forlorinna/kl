@@ -1,0 +1,59 @@
+name: Android ARM64 candidate
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install SHA-verified Godot and templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/realkl-godot" "$HOME/.local/share/godot/export_templates/4.7.2.stable"
+          cd "$RUNNER_TEMP/realkl-godot"
+          release=https://github.com/godotengine/godot/releases/download/4.7.2-stable
+          curl -fsSL "$release/Godot_v4.7.2-stable_linux.x86_64.zip" -o godot.zip
+          curl -fsSL "$release/Godot_v4.7.2-stable_export_templates.tpz" -o templates.tpz
+          sha512sum -c <<'HASHES'
+          9aa00f7a605200940bce3027a567b782f49bd8e940dd06ae9e987bd65aee1b1467edd56ed84fcdcbdd44354bf613bdbb4e5d2913e925850368e150c59ed54c65  godot.zip
+          ca4d71c4d7b81dfc15d1a98baa07534aa95b03fdda78a0075b06672e1648d2e5f40980c9adc28d23e1b92e732ee7bf3461997aa804af74ec2fcd7a93ccb84079  templates.tpz
+          HASHES
+          unzip -j godot.zip
+          mv Godot_v4.7.2-stable_linux.x86_64 godot
+          unzip -jo templates.tpz templates/android_release.apk templates/android_debug.apk templates/version.txt -d "$HOME/.local/share/godot/export_templates/4.7.2.stable"
+          echo "$RUNNER_TEMP/realkl-godot" >> "$GITHUB_PATH"
+      - name: Configure Android tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.7.tres" <<SETTINGS
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/android_sdk_path = "$ANDROID_SDK_ROOT"
+          export/android/java_sdk_path = "$JAVA_HOME_21_X64"
+          SETTINGS
+          echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+          echo "$JAVA_HOME_21_X64/bin" >> "$GITHUB_PATH"
+      - name: Run tests and export preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p releases build/test-data
+          godot --headless --path engine --editor --import
+          godot --headless --path engine --script "$PWD/tools/pack_rail_reference.gd" -- "$PWD/world/transit/transit_graph.json" "$PWD/releases/RealKL-rail-reference-v1.pck"
+          XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/smoke.gd" -- "$PWD/releases/RealKL-rail-reference-v1.pck"
+          tools/build_android.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: RealKL-candidate
+          path: |
+            releases
+            build/logs

@@ -1,0 +1,1444 @@
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+01:20:01 | INFO: Starting glTF 2.0 export
+01:20:01 | INFO: Extracting primitive: KLCC_PETRONAS_1_CROWN
+01:20:01 | INFO: Primitives created: 3
+01:20:01 | INFO: Extracting primitive: KLCC_PETRONAS_1_CURTAIN_WALL
+01:20:01 | INFO: Primitives created: 5
+01:20:01 | INFO: Extracting primitive: KLCC_PETRONAS_2_CROWN
+01:20:01 | INFO: Primitives created: 3
+01:20:01 | INFO: Extracting primitive: KLCC_PETRONAS_2_CURTAIN_WALL
+01:20:01 | INFO: Primitives created: 5
+01:20:01 | INFO: Extracting primitive: Cube.004
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.005
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.006
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.007
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.008
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.034
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.035
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.004
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.005
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.006
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.007
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.009
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.010
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.011
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.012
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.013
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.014
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.015
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.016
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.017
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.018
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.019
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.020
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.021
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.022
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.023
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.024
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.025
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.026
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.027
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.028
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.029
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.030
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.031
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.032
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.033
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.036
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.037
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.038
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.039
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.040
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.041
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.042
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.043
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.044
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.045
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.046
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.047
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.048
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.049
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.050
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.051
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.052
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.053
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.054
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.055
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.056
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.057
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.058
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.059
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.060
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.061
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.062
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.001
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.001
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.002
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cone.003
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.002
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Extracting primitive: Cube.003
+01:20:01 | INFO: Primitives created: 1
+01:20:01 | INFO: Finished glTF 2.0 export in 0.24614214897155762 s
+Blender 4.3.2
+Fra:1 Mem:40.54M (Peak 40.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:40.54M (Peak 40.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:43.22M (Peak 43.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:43.23M (Peak 43.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:43.24M (Peak 43.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:43.25M (Peak 43.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:44.08M (Peak 44.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:45.08M (Peak 45.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:45.08M (Peak 45.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:45.08M (Peak 45.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:45.08M (Peak 45.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:45.09M (Peak 45.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:46.71M (Peak 46.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:46.82M (Peak 46.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:46.83M (Peak 46.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:46.83M (Peak 46.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:46.83M (Peak 46.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:46.83M (Peak 46.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:46.83M (Peak 46.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:47.64M (Peak 47.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:47.64M (Peak 47.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:47.64M (Peak 47.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:47.64M (Peak 47.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:47.64M (Peak 47.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:47.65M (Peak 47.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:47.65M (Peak 47.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:47.66M (Peak 47.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:47.67M (Peak 47.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:47.88M (Peak 47.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:47.88M (Peak 47.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:47.88M (Peak 47.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:47.88M (Peak 47.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:47.88M (Peak 47.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:47.89M (Peak 47.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:47.89M (Peak 47.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:47.89M (Peak 47.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:47.89M (Peak 47.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:47.89M (Peak 47.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:48.10M (Peak 48.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:48.10M (Peak 48.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:48.10M (Peak 48.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:48.10M (Peak 48.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:48.10M (Peak 48.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.07M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.33 | Remaining:00:04.25 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:04.10 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:04.10 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_park_study.png'
+Time: 00:04.34 (Saving: 00:00.23)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:47.41M (Peak 47.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:47.39M (Peak 47.41M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:52.56M (Peak 54.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 54.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 54.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 54.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 54.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 54.18M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 54.18M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 54.18M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 54.18M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 54.18M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 54.18M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.11 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.11 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.11 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.11 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.61 | Remaining:00:11.24 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:11.49 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:11.49 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_bridge.png'
+Time: 00:11.58 (Saving: 00:00.09)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:50.93M (Peak 50.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:52.56M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.32 | Remaining:00:04.59 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:04.95 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:04.95 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_north_study.png'
+Time: 00:05.06 (Saving: 00:00.10)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CROWN
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:47.38M (Peak 47.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:49.92M (Peak 49.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.86M (Peak 50.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.86M (Peak 50.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.86M (Peak 50.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:51.70M (Peak 51.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:52.53M (Peak 52.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:52.53M (Peak 52.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:52.53M (Peak 52.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:52.53M (Peak 52.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:52.53M (Peak 52.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.07M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.36 | Remaining:00:05.14 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:05.35 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:05.35 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_crown.png'
+Time: 00:05.44 (Saving: 00:00.08)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.60M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.57M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:46.58M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:46.59M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:52.56M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 53.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.02 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.13 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.58 | Remaining:00:10.24 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:10.43 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:10.43 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_overhead.png'
+Time: 00:10.53 (Saving: 00:00.10)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:47.40M (Peak 47.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:47.40M (Peak 47.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:47.38M (Peak 47.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:47.39M (Peak 47.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.05M (Peak 50.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.05M (Peak 50.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.05M (Peak 50.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:52.56M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.13 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.13 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.13 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.13 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.13 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.13 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.13 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.41 | Remaining:00:06.29 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.76 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.76 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_south_east.png'
+Time: 00:06.84 (Saving: 00:00.08)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:46.44M (Peak 46.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.55M (Peak 46.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:49.12M (Peak 49.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.04M (Peak 50.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.08M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:50.09M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:50.11M (Peak 50.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.12M (Peak 50.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.07M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.36 | Remaining:00:05.51 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:05.77 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:05.77 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_south_west.png'
+Time: 00:05.88 (Saving: 00:00.10)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CROWN
+Fra:1 Mem:46.52M (Peak 46.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:49.93M (Peak 49.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.87M (Peak 50.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:51.71M (Peak 51.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.009
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:52.54M (Peak 52.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.07M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.14 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.14 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.37 | Remaining:00:05.27 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:07.19 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:07.19 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_north_east.png'
+Time: 00:07.27 (Saving: 00:00.08)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.60M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:46.58M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:46.58M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:52.55M (Peak 52.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:52.56M (Peak 52.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 52.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 52.56M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 52.56M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.07M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.03 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.39 | Remaining:00:06.14 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.49 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.49 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_north_west.png'
+Time: 00:06.58 (Saving: 00:00.09)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.60M (Peak 46.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.08M (Peak 50.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:50.09M (Peak 50.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:50.10M (Peak 50.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:50.92M (Peak 50.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:52.56M (Peak 53.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.01 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.01 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.03 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.04 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.12 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.12 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.12 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.38 | Remaining:00:05.86 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.38 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.38 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_east_side.png'
+Time: 00:06.47 (Saving: 00:00.08)
+
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_1_CURTAIN_WALL
+Fra:1 Mem:43.90M (Peak 43.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_lobby_column.001
+Fra:1 Mem:46.57M (Peak 46.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T1_entry_mast.001
+Fra:1 Mem:46.58M (Peak 46.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CURTAIN_WALL
+Fra:1 Mem:47.39M (Peak 47.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_PETRONAS_2_CROWN
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column
+Fra:1 Mem:50.06M (Peak 50.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_lobby_column.001
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast
+Fra:1 Mem:50.88M (Peak 50.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | T2_entry_mast.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Model-review datum only
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_TOWER_CONNECTION.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_DECK.002
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.001
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION
+Fra:1 Mem:50.89M (Peak 50.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.003
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.001
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.002
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.049
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.003
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.048
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.047
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.004
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.046
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.005
+Fra:1 Mem:50.90M (Peak 50.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.045
+Fra:1 Mem:50.91M (Peak 50.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.006
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.044
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.007
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.043
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.008
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.042
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.041
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.040
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.039
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.038
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.037
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.036
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.035
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.034
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.033
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.032
+Fra:1 Mem:51.72M (Peak 51.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.031
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.030
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.029
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.028
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.027
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.026
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.025
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.010
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.003
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.011
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_GLAZING.002
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG.001
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.012
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_INCLINED_LEG
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.013
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.024
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.014
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.023
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.022
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.021
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.020
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.019
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.018
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.017
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.016
+Fra:1 Mem:51.75M (Peak 51.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | KLCC_SKYBRIDGE_MULLION.015
+Fra:1 Mem:52.56M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.60M (Peak 53.37M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.68M (Peak 53.37M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.70M (Peak 53.37M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.07M (Peak 53.37M) | Time:00:00.02 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:54.35M (Peak 54.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:1.29M, Peak:1.29M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.02 | Mem:8.03M, Peak:8.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:54.34M (Peak 54.35M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:16.06M, Peak:22.79M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.92M (Peak 61.92M) | Time:00:00.05 | Mem:23.64M, Peak:23.64M | Scene, ViewLayer | Updating Images | Loading sky_nishita
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.64M, Peak:24.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.14 | Mem:24.72M, Peak:24.72M | Scene, ViewLayer | Updating Lights | Importance map
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.15 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.15 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:63.93M (Peak 68.43M) | Time:00:00.15 | Mem:25.73M, Peak:28.23M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.15 | Mem:25.65M, Peak:28.23M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.15 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.15 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:63.94M (Peak 68.43M) | Time:00:00.15 | Mem:25.74M, Peak:28.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:87.60M (Peak 87.60M) | Time:00:00.41 | Remaining:00:05.90 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.05 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:98.11M (Peak 119.14M) | Time:00:06.05 | Mem:49.39M, Peak:49.39M | Scene, ViewLayer | Finished
+Saved: '/workspace/RealKL/build/renders/petronas_west_side.png'
+Time: 00:06.16 (Saving: 00:00.10)
+
+
+Info: Saved "petronas.blend"
+Tower exterior stats 75 110472
+
+Blender quit

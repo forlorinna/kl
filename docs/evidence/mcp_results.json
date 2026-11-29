@@ -1,0 +1,27 @@
+{
+  "initial": [
+    {
+      "type": "text",
+      "result": "Scene 'Scene' | 1 camera, 1 light, 1 mesh | active Cube | selected Cube | mode OBJECT\n\nShowing 3 of 3 (name | type | location | size | hidden | children):\nCube | mesh | at (0.0, 0.0, 0.0) | size 2.0x2.0x2.0\nLight | light | at (4.08, 1.01, 5.9)\nCamera | camera | at (7.36, -6.93, 4.96)",
+      "mime": null,
+      "encoded_size": 0
+    }
+  ],
+  "create_modify_save_export": [
+    {
+      "type": "text",
+      "result": "Code executed successfully: Info: Saved \"check.blend\"\nERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so\n01:18:54 | INFO: Starting glTF 2.0 export\n01:18:54 | INFO: Extracting primitive: Cube\n01:18:54 | INFO: Primitives created: 1\n01:18:54 | INFO: Extracting primitive: Icosphere\n01:18:54 | INFO: Primitives created: 1\n01:18:54 | INFO: Finished glTF 2.0 export in 0.010557413101196289 s\n\nRealKL_MCP_Material_Check 162 RealKL brushed metal check\n",
+      "mime": null,
+      "encoded_size": 0
+    }
+  ],
+  "scene_after": [
+    {
+      "type": "text",
+      "result": "Scene 'Scene' | 1 camera, 1 light, 2 mesh | active RealKL_MCP_Material_Check | selected RealKL_MCP_Material_Check | mode OBJECT\n\nShowing 4 of 4 (name | type | location | size | hidden | children):\nCube | mesh | at (0.0, 0.0, 0.0) | size 2.0x2.0x2.0\nLight | light | at (4.08, 1.01, 5.9)\nCamera | camera | at (7.36, -6.93, 4.96)\nRealKL_MCP_Material_Check | mesh | at (0.0, 0.0, 0.0) | size 3.4x3.4x3.4",
+      "mime": null,
+      "encoded_size": 0
+    }
+  ],
+  "viewport_error": "[TextContent(type='text', text='Unknown tool: get_viewport_screenshot', annotations=None, meta=None)]"
+}

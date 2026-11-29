@@ -1,0 +1,183 @@
+[
+  {
+    "asset": "grass_ground",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_ground_Diffuse.jpg",
+    "sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "grass_ground",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_gl_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_ground_nor_gl.jpg",
+    "sha256": "7000e2ccd479bb7b66dcdf4faef7b47554324566886314ca620cbf03e274e826",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "grass_ground",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_rough_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_ground_Rough.jpg",
+    "sha256": "111341f948b7e073edf7ac6add8777e1bf10df8959400df3863243e89bbc8c08",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "grass_concrete_pavement",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_concrete_pavement/grass_concrete_pavement_diff_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_concrete_pavement_Diffuse.jpg",
+    "sha256": "cd9011cc59056d088bbaa5d23f78f0b7b348d873d69312d954d5e0d9a5a75483",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "grass_concrete_pavement",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_concrete_pavement/grass_concrete_pavement_nor_gl_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_concrete_pavement_nor_gl.jpg",
+    "sha256": "f54dc9ca385fef6c9d046a8a04cdc744719171280bd71e8d41ee3cde56fe50a7",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "grass_concrete_pavement",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_concrete_pavement/grass_concrete_pavement_rough_1k.jpg",
+    "author": {
+      "Charlotte Baglioni": "All"
+    },
+    "path": "assets/source/blender/textures/grass_concrete_pavement_Rough.jpg",
+    "sha256": "3c2eadae0b5f0ab8ff285d4f086617e69696b053dd869336bf442776d8120d81",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/island_tree_02/island_tree_02_1k.gltf",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/island_tree_02.gltf",
+    "sha256": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_nor_gl_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_nor_gl_1k.jpg",
+    "sha256": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_diff_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_diff_1k.jpg",
+    "sha256": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_arm_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_arm_1k.jpg",
+    "sha256": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_nor_gl_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+    "sha256": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_diff_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_leaves_diff_1k.jpg",
+    "sha256": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_leaves_arm_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_leaves_arm_1k.jpg",
+    "sha256": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_nor_gl_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_branches_nor_gl_1k.jpg",
+    "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_diff_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_branches_diff_1k.jpg",
+    "sha256": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_branches_arm_1k.jpg",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/textures/island_tree_02_branches_arm_1k.jpg",
+    "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "island_tree_02",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/island_tree_02/island_tree_02.bin",
+    "author": {
+      "Rob Tuytel": "scanning, processing",
+      "Rico Cilliers": "cleanup, processing"
+    },
+    "path": "assets/source/blender/vegetation/island_tree_02/island_tree_02.bin",
+    "sha256": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce",
+    "license": "CC0-1.0"
+  }
+]

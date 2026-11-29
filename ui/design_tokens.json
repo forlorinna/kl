@@ -1,0 +1,13 @@
+{
+  "canvas": [1920, 1080],
+  "colors": {
+    "background": "#0B1118", "surface": "#141F29", "elevated": "#1C2B36",
+    "text": "#F4F7FA", "muted": "#B7C4CF", "accent": "#E5B76A", "route": "#53D7CB",
+    "success": "#65D6A0", "warning": "#F4BF63", "danger": "#FF696D", "focus": "#A5EAF0", "outline": "#54717E"
+  },
+  "spacing": [4, 8, 12, 16, 24, 32, 48],
+  "panel_radius": 16,
+  "font_family": "Noto Sans / Noto Sans CJK SC",
+  "font_px": {"menu_title":64,"section_title":36,"location":30,"body":26,"secondary":22},
+  "touch_min_dp":48
+}

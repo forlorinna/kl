@@ -1,0 +1,11 @@
+/build/
+/releases/
+/data/raw/
+**/.godot/
+**/*.blend1
+**/__pycache__/
+*.jks
+*.keystore
+*.apk
+/assets/source/blender/vegetation/
+*.blend

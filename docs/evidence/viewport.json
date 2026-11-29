@@ -1,0 +1,71 @@
+{
+  "status": "success",
+  "result": {
+    "success": true,
+    "width": 800,
+    "height": 517,
+    "filepath": "/workspace/RealKL/build/mcp-verification/viewport.png",
+    "method": "offscreen",
+    "file": "/workspace/RealKL/build/mcp-verification/check.blend",
+    "scene": "Scene",
+    "scene_count": 1,
+    "view": {
+      "file": "/workspace/RealKL/build/mcp-verification/check.blend",
+      "scene": "Scene",
+      "view_matrix": [
+        [
+          0.40403029322624207,
+          0.9147456288337708,
+          -1.2411510397214442e-07,
+          0.0
+        ],
+        [
+          -0.40777426958084106,
+          0.18010829389095306,
+          0.8951430916786194,
+          0.0
+        ],
+        [
+          0.8188282251358032,
+          -0.36166489124298096,
+          0.4457789361476898,
+          -17.986562728881836
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "window_matrix": [
+        [
+          1.3888888359069824,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.1483359336853027,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0000200271606445,
+          -0.02000020071864128
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "width": 800,
+      "height": 517
+    }
+  }
+}

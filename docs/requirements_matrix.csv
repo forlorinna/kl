@@ -1,0 +1,457 @@
+﻿id,chapter,source_line,status,evidence,requirement
+01.001,工程总控与执行机制,9,PASS,AGENTS.md; docs/requirements_matrix.csv,1. 建立 AGENTS.md，写明本文优先级、禁止事项、阶段验收、技能路径、资产目录、构建命令
+01.002,工程总控与执行机制,9,PASS,AGENTS.md; docs/requirements_matrix.csv,建立 docs/MASTER_REQUIREMENTS.txt（本文）、docs/requirements_matrix.csv，逐条编号记录 NOT_STARTED / BLOCKED / IN_PROGRESS / PASS / FAIL；每个 PASS 必须关联提交哈希、场景、运行截图或测试日志；不能按“已写代码”计通过。
+01.003,工程总控与执行机制,10,NOT_STARTED,,2. 先检查现有环境 OS、CPU、RAM、磁盘、GPU、Vulkan、网络许可、可用 Android SDK/NDK/JDK、Blender、引擎工具、模拟器和 CI 配额
+01.004,工程总控与执行机制,10,NOT_STARTED,,记录真实版本及命令输出
+01.005,工程总控与执行机制,10,NOT_STARTED,,网络不能访问时使用允许的环境或请求必要权限，不伪造搜索记录
+01.006,工程总控与执行机制,10,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,不得默认云端存在 GPU 或目标真机。
+01.007,工程总控与执行机制,11,NOT_STARTED,,3. 独立项目内部按 data/raw、data/research、assets/source/blender、assets/runtime、world/tiles、world/transit、ui、tools、tests、build、docs、releases 分类；源资产不直接全部打进APK；大资源用分卷外置，避免 Git 普通对象膨胀
+01.008,工程总控与执行机制,11,NOT_STARTED,,固定依赖版本、提交哈希、校验值、许可证
+01.009,工程总控与执行机制,11,NOT_STARTED,,可复现脚本需支持从干净目录构建
+01.010,工程总控与执行机制,11,NOT_STARTED,,不要提交签名私钥、令牌、个人照片原始 EXIF 或密码。
+01.011,工程总控与执行机制,12,NOT_STARTED,,4. 每个城市区域有 unique tile_id，每个建筑、车站、道路节点有稳定 ID
+01.012,工程总控与执行机制,12,NOT_STARTED,,统一米制坐标、资产比例与贴图命名，所有 LOD 和碰撞关联同一 ID
+01.013,工程总控与执行机制,12,NOT_STARTED,,生产过程必须包含真实参考—母版—运行模型—验收
+01.014,工程总控与执行机制,12,NOT_STARTED,,每轮先完成可运行切片再扩展，不得把临时白模当最终成果。
+02.001,引擎决策：用可验证的最高写实方案，不盲选,15,IN_PROGRESS,docs/gates.md,优先候选 Unreal Engine 5 稳定版本（Mobile Vulkan / Mobile Forward 或 Deferred，按设备特性选择）；第二候选 Unity 稳定 LTS + URP；第三候选 Godot 4 稳定版 Mobile Vulkan，必要时 Compatibility 兼容路径
+02.002,引擎决策：用可验证的最高写实方案，不盲选,15,IN_PROGRESS,docs/gates.md,Three.js 仅用于可选实时资产审查网页，不把网页壳当原生交付
+02.003,引擎决策：用可验证的最高写实方案，不盲选,15,IN_PROGRESS,docs/gates.md,Blender 无条件强制，不是游戏引擎替代。
+02.004,引擎决策：用可验证的最高写实方案，不盲选,16,IN_PROGRESS,docs/gates.md,A. 在重投入前做同一组基准资产：双子塔局部幕墙、普通街角、室内车站、真实许可的3DGS样件、树、透明玻璃、水面、动态人物、碰撞与触控UI
+02.005,引擎决策：用可验证的最高写实方案，不盲选,16,IN_PROGRESS,docs/gates.md,统一同一相机、时间、分辨率、灯光条件与资产
+02.006,引擎决策：用可验证的最高写实方案，不盲选,16,IN_PROGRESS,docs/gates.md,至少将实际可用候选构建为独立 ARM64 APK；记录支持哪些渲染效果、安装/启动、稳定性、帧时间、峰值内存、GPU/驱动、分块加载、GS深度遮挡
+02.007,引擎决策：用可验证的最高写实方案，不盲选,16,IN_PROGRESS,docs/gates.md,不能把 PC 渲染截图当安卓结果
+02.008,引擎决策：用可验证的最高写实方案，不盲选,16,IN_PROGRESS,docs/gates.md,无法安装某引擎或缺许可证/配额就记录，不得无限迁移。
+02.009,引擎决策：用可验证的最高写实方案，不盲选,17,IN_PROGRESS,docs/gates.md,B. 决策先看硬门槛：合法无新增费用、可重复构建、APK可安装启动、移动端3DGS实际渲染（或验证过的运行集成）、网格混合遮挡、触屏、离线加载
+02.010,引擎决策：用可验证的最高写实方案，不盲选,17,IN_PROGRESS,docs/gates.md,再比较视觉 50%、稳定/性能 25%、构建交付 15%、维护10%；视觉由同机位参考及多人/独立审查（可用时）判定，不凭自报分数
+02.011,引擎决策：用可验证的最高写实方案，不盲选,17,IN_PROGRESS,docs/gates.md,可实测条件下选表现最佳的方案
+02.012,引擎决策：用可验证的最高写实方案，不盲选,17,IN_PROGRESS,docs/gates.md,若 UE5 通过且画质最佳，使用 UE5；若其安卓构建或稳定性不通过，选实际通过的 Unity 或 Godot
+02.013,引擎决策：用可验证的最高写实方案，不盲选,17,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,没有真机则结论仅为暂定；优先保证可交付，不能为了引擎名气延误项目。
+02.014,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,C. Unreal 不默认在移动端启用 Nanite、Lumen、桌面虚拟阴影等
+02.015,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,官方说明移动设备桌面渲染路径仍属实验性，高端设备也须实际验证
+02.016,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,Unity 不将未经测试的桌面 3DGS 插件当安卓支持
+02.017,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,Godot 不在 Mobile/Compatibility 强行调用只支持 Forward+ 的效果
+02.018,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,每个功能须查询当前固定版本特性矩阵，提供合适的烘焙或替代
+02.019,引擎决策：用可验证的最高写实方案，不盲选,18,IN_PROGRESS,docs/gates.md,最终只维护一套正式运行引擎；共享 GLB/FBX/PBR 源资产，避免多套完整游戏。
+02.020,引擎决策：用可验证的最高写实方案，不盲选,19,IN_PROGRESS,docs/gates.md,D. 引擎结果写 docs/engine_decision.md，附基准表、真实截图、APK构建记录、未实测项
+02.021,引擎决策：用可验证的最高写实方案，不盲选,19,IN_PROGRESS,docs/gates.md,无需用户重复选择
+02.022,引擎决策：用可验证的最高写实方案，不盲选,19,IN_PROGRESS,docs/gates.md,正式生产不得因无依据的换引擎冲动重做。
+03.001,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,26,IN_PROGRESS,docs/gates.md,在授权的项目/云沙箱内，先读各官方仓库 README、SKILL.md、许可证及安装脚本；审查第三方脚本的文件/网络行为，固定版本或 commit，不执行可疑远程脚本，不安装与任务无关的工具，不上传项目或用户数据
+03.002,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,26,IN_PROGRESS,docs/gates.md,以下是必须实际尝试安装并使用的候选，不是仅列URL：
+03.003,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,27,IN_PROGRESS,docs/gates.md,- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill （UI/UX Pro Max；整体设计系统、排版、色彩、交互）
+03.004,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,28,IN_PROGRESS,docs/gates.md,- https://github.com/dobromirdikov/codex-frontend-design-skill/tree/main/skills/frontend-design （Frontend Design；视觉质量与界面精修）
+03.005,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,29,IN_PROGRESS,docs/gates.md,- https://github.com/pbakaus/impeccable （Impeccable；审查、布局、对比度、动效与修正）
+03.006,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,30,IN_PROGRESS,docs/gates.md,- https://github.com/gamedev-skills/awesome-gamedev-agent-skills （game-ui-ux、所选引擎的 UI/输入/性能/资源技能；例如 Godot 的 godot-ui-control）
+03.007,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,31,IN_PROGRESS,docs/gates.md,安装方式须以当时官方 README 和 Codex 支持的路径为准
+03.008,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,31,IN_PROGRESS,docs/gates.md,优先项目级 .agents/skills/<name>/SKILL.md，若环境实际支持别的路径则按官方规则；UI/UX Pro Max 可核对 npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max 或其当前官方 CLI；Impeccable 可核对 npx skills add pbakaus/impeccable 或官方安装方法
+03.009,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,31,IN_PROGRESS,docs/gates.md,不要把历史命令当必然有效；工具安装失败要保存原始错误，改用官方源指定技能目录的最小复制方案（保留依赖、许可证及资源相对路径）
+03.010,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,31,IN_PROGRESS,docs/gates.md,若云端不自动发现 Skill，实际在 AGENTS.md 明确路径、在每个相关任务前主动读取 SKILL.md 与必要参考，执行其检查流程；此方式必须标为手动加载而非安装成功。
+03.011,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,32,PASS,docs/skills.lock.json; docs/evidence/ui-pro-max.txt,输出 docs/skills.lock.json：仓库、commit、license、路径、发现状态、实际调用证据、应用对象
+03.012,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,32,IN_PROGRESS,docs/gates.md,UI 设计先输出 design_tokens.json、HUD 坐标表、交互状态表，再做原生 UI
+03.013,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,32,IN_PROGRESS,docs/gates.md,每次视觉任务实际渲染后使用这些规范审查，不得“装了就算完成”
+03.014,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,32,IN_PROGRESS,docs/gates.md,网页偏向技能仅作为视觉原则，原生界面用 UE UMG/CommonUI、Unity UI Toolkit/uGUI 或 Godot Control（按选型）
+03.015,强制安装 GitHub UI/UX Skills 与游戏开发 Skills,32,IN_PROGRESS,docs/gates.md,不要为了 Skill 把游戏 UI 改成网页套壳。
+04.001,强制 Blender + MCP + 视觉纠错闭环,35,IN_PROGRESS,docs/gates.md,必须实际安装运行 Blender 稳定版并生产 .blend 母版；核心建筑、道路细节、车站、列车、人物和道具按类别由 Blender 制作或合法导入后精修
+04.002,强制 Blender + MCP + 视觉纠错闭环,35,IN_PROGRESS,docs/gates.md,MCP 优先使用 https://github.com/ahujasid/mcp-for-blender （社区插件，非 Blender 官方），先审查 README、addon、版本和权限，按实际环境安装；候选命令 uvx mcp-for-blender setup、codex mcp add blender -- uvx mcp-for-blender（检查当前官方说明后运行）
+04.003,强制 Blender + MCP + 视觉纠错闭环,35,IN_PROGRESS,docs/gates.md,在授权会话内仅绑定本地/可信沙箱，禁止将 Blender 执行端口暴露公网；不要让外部资产插件自动购买素材或发送敏感数据
+04.004,强制 Blender + MCP + 视觉纠错闭环,35,PASS,docs/evidence/mcp_results.json; docs/evidence/viewport.png,验证：读取场景、创建测试网格、修改材质、获取视口截图、保存、重新打开、导出；记录实际调用
+04.005,强制 Blender + MCP + 视觉纠错闭环,35,IN_PROGRESS,docs/gates.md,若云端不能启动GUI/MCP或当前会话不能加载新工具，强制使用 Blender Headless + bpy + 实际渲染截图/网格统计的等效闭环，仍必须运行 Blender，不允许退回引擎拼方块
+04.006,强制 Blender + MCP + 视觉纠错闭环,35,IN_PROGRESS,docs/gates.md,示例 blender -b --python tools/build_asset.py -- <asset_id>；具体参数自行实现并验证。
+04.007,强制 Blender + MCP + 视觉纠错闭环,36,IN_PROGRESS,docs/gates.md,每栋地标：先收集多视角参考及有尺度的控制点；生成粗轮廓；校准体积、层数、截面、退台；制作真实窗洞、幕墙框架、檐口、天台设备、建筑入口及裙楼；UV+材质；至少正、后、左、右、四斜向、顶部、街面近景的模型渲染；用真实照片匹配焦距/机位对照；观察实际渲染图后列出错误，修改并重新渲染；合格后制作 LOD/碰撞/阴影代理、导出、引擎加载、再检查运行截图
+04.008,强制 Blender + MCP + 视觉纠错闭环,36,IN_PROGRESS,docs/gates.md,禁止未经视觉检查就批量生成错误模型
+04.009,强制 Blender + MCP + 视觉纠错闭环,36,IN_PROGRESS,docs/gates.md,对每栋母版保留 source_refs.json、dimensions.json、revision_log、camera.json、材质图和验收图
+04.010,强制 Blender + MCP + 视觉纠错闭环,36,IN_PROGRESS,docs/gates.md,Blender Cycles/EEVEE 用于离线验收和烘焙，不能冒充手机实时画面。
+04.011,强制 Blender + MCP + 视觉纠错闭环,37,IN_PROGRESS,docs/gates.md,可选 Three.js 检查台：加载同一 GLB，查看线框、纹理、UV、LOD、视角与参考并排；仅开发工具，不代替安卓游戏。
+05.001,地理范围、数据与坐标,40,IN_PROGRESS,docs/gates.md,范围从文良港 Setapak / Jalan Genting Klang 到 Dataran Merdeka（独立广场），覆盖 KLCC、TRX、Merdeka 118、Pavilion KL、Bukit Bintang；以真实地图为准，文良港不是一个单独车站
+05.002,地理范围、数据与坐标,40,IN_PROGRESS,docs/gates.md,北侧增加 Danau Kota、Setapak Central 附近，东北连接 Wangsa Maju / Sri Rampai 等实际轨道服务区域；中间包括 Titiwangsa、Jalan Pahang、Jalan Tun Razak、Chow Kit、Kampung Baru、Raja Uda、Jalan Ampang；南侧包括 Chinatown/Petaling Street、Pasar Seni、Stadium Merdeka；东南 TRX 与 Imbi
+05.003,地理范围、数据与坐标,40,IN_PROGRESS,docs/gates.md,建议以约纬度3.13–3.23、经度101.68–101.75作为初步研究边框（仅搜索包络，不是实际边界或交付面积），查证后用覆盖所有路线的多边形和外围低LOD缓冲区确定最终面积
+05.004,地理范围、数据与坐标,40,IN_PROGRESS,docs/gates.md,不要把整个矩形每一处都宣称达到同等精度
+05.005,地理范围、数据与坐标,40,IN_PROGRESS,docs/gates.md,核心区独立高精分块，连接走廊保持完整，远景城区有地理依据。
+05.006,地理范围、数据与坐标,41,IN_PROGRESS,docs/gates.md,使用合法 OSM 数据（遵守 ODbL、署名及衍生数据库义务）、公开可授权地形、政府开放数据、官方资料和自采/许可照片
+05.007,地理范围、数据与坐标,41,IN_PROGRESS,docs/gates.md,先保存版本、下载时间、数据许可及校验值
+05.008,地理范围、数据与坐标,41,IN_PROGRESS,docs/gates.md,禁止直接批量抓取或离线重分发 Google Maps/Earth/Street View 或其他受限商业地图数据；可在许可允许的范围内进行人工参考；不允许绕过 API 限制
+05.009,地理范围、数据与坐标,41,IN_PROGRESS,docs/gates.md,公开可见不等于可下载、可训练或可再分发
+05.010,地理范围、数据与坐标,41,IN_PROGRESS,docs/gates.md,地形 DEM 必须记录分辨率和垂直基准，不把粗分辨率 DEM 当人行道高差实测。
+05.011,地理范围、数据与坐标,42,IN_PROGRESS,docs/gates.md,坐标统一 WGS84 数据层；以经核实的市中心固定原点投影至适合当地的米制平面（例如 WGS84 / UTM zone 47N，实际验证），记录 EPSG 与转换、经纬度、高程、轴向、原点变换、单位
+05.012,地理范围、数据与坐标,42,IN_PROGRESS,docs/gates.md,长距离使用分块本地坐标/浮动原点，避免 float 精度问题
+05.013,地理范围、数据与坐标,42,IN_PROGRESS,docs/gates.md,桥梁/车站/楼层层级用真实 layer、level、bridge、tunnel 信息并结合参考照片校核，禁止自动平面连接所有交叉线。
+05.014,地理范围、数据与坐标,43,IN_PROGRESS,docs/gates.md,建立 geodata.gpkg 或等效数据、control_points.csv、road_graph.json、transit_graph.json、building_inventory.csv
+05.015,地理范围、数据与坐标,43,IN_PROGRESS,docs/gates.md,控制点覆盖每个地标、重要道路交叉口、轨道出入口、河流与桥台；记录来源精度
+05.016,地理范围、数据与坐标,43,IN_PROGRESS,docs/gates.md,项目验收目标：关键可确认平面控制点偏差尽量≤3m（若来源精度不支持则明确误差范围），地标高度误差目标≤1%（可信资料），普通建筑与道路轮廓按来源质量评估；不可把推测值算实测
+05.017,地理范围、数据与坐标,43,IN_PROGRESS,docs/gates.md,确保路线距离、方向和天际线相对位置合理，不随意缩放挪动建筑
+05.018,地理范围、数据与坐标,43,IN_PROGRESS,docs/gates.md,提供全地图正射俯视叠图与误差分布图。
+06.001,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,每一个真实对象先建档再建模
+06.002,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,调查官方开发商、建筑师、运营商、DBKL、MRT Corp、Rapid KL/Prasarana、Wikimedia Commons、OSM、Mapillary（许可核对）、学术数据集、合法公开模型库、用户授权照片
+06.003,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,公开新闻/视频只在允许范围内用作视觉参考；禁止直接抽取未经许可的摄影纹理/模型用于游戏
+06.004,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,每个引用记录 URL、访问日期、作者、许可、用途（仅参考/可训练/可分发）、来源置信度
+06.005,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,每栋一级地标目标至少3个独立参考来源与5个有效方向（以实际可取得资料为准），最好有设计方尺寸、正面、侧面、顶部、底部、夜景、入口
+06.006,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,来源冲突时以官方设计/现状可核实影像优先，记录时间差；不得把概念图当成已建成现状
+06.007,强制联网资料工作流,46,IN_PROGRESS,docs/gates.md,冻结地图现状日期，未建成建筑/路线只可作独立未来模式，不污染现状。
+06.008,强制联网资料工作流,47,IN_PROGRESS,docs/gates.md,重点入口： https://www.openstreetmap.org/ ; https://www.dbkl.gov.my/ ; https://www.data.gov.my/ ; https://commons.wikimedia.org/ ; https://www.mymrt.com.my/ ; https://myrapid.com.my/ ; https://www.petronastwintowers.com.my/ ; https://www.suriaklcc.com.my/ ; https://www.merdeka118.com/ ; https://www.trx.my/ ; https://www.theexchangetrx.com/ ; https://www.pavilion-kl.com/ 
+06.009,强制联网资料工作流,47,IN_PROGRESS,docs/gates.md,以上为调研入口，具体页面须重新打开核实，不保证所有链接始终可用
+06.010,强制联网资料工作流,47,IN_PROGRESS,docs/gates.md,严禁虚构搜索结果、尺寸、下载记录或许可。
+07.001,一级地标逐栋精建：城市天际线,50,IN_PROGRESS,docs/gates.md,1. Petronas Twin Towers：双塔的实际高度、楼层与相互位置，八角星平面及圆弧构成、层级收分、真实重复幕墙节奏、尖塔、双层空中桥与连接层、裙楼及广场
+07.002,一级地标逐栋精建：城市天际线,50,IN_PROGRESS,docs/gates.md,两塔不可用圆柱叠环简单替代
+07.003,一级地标逐栋精建：城市天际线,50,IN_PROGRESS,docs/gates.md,官方公开高度约452m，精确数值及测量口径需核对；Skybridge 位置与结构查官方资料
+07.004,一级地标逐栋精建：城市天际线,50,IN_PROGRESS,docs/gates.md,Suria KLCC 独立建模，正确入口及弧形/多层体量。
+07.005,一级地标逐栋精建：城市天际线,51,IN_PROGRESS,docs/gates.md,2. Merdeka 118：核对约679m级总高度与塔尖口径，晶体切面、斜向折线、非对称尖塔、玻璃反射、裙楼、地面场地、与 Stadium Merdeka/Negara 和 Jalan Hang Jebat 的关系
+07.006,一级地标逐栋精建：城市天际线,51,IN_PROGRESS,docs/gates.md,不能用一个三角锥或斜柱代替
+07.007,一级地标逐栋精建：城市天际线,51,IN_PROGRESS,docs/gates.md,塔尖与主体分别制作、LOD 不丢失特征。
+07.008,一级地标逐栋精建：城市天际线,52,IN_PROGRESS,docs/gates.md,3. The Exchange 106：注意 Exchange 106 是超高层办公塔，The Exchange TRX 是商场，两者不是同一建筑；独立建模并核实高度口径、方形体量、顶冠结构/照明、幕墙与场地
+07.009,一级地标逐栋精建：城市天际线,52,IN_PROGRESS,docs/gates.md,TRX 片区包括真实道路、步行广场、办公楼、商场入口、可见屋顶公园与建筑连接。
+07.010,一级地标逐栋精建：城市天际线,53,IN_PROGRESS,docs/gates.md,4. Menara Kuala Lumpur / KL Tower：Bukit Nanas 的实际地形高差、塔身、观景舱、天线与下部平台，森林周边，不可将塔与双子塔错误同高或同地块。
+07.011,一级地标逐栋精建：城市天际线,54,IN_PROGRESS,docs/gates.md,5. 其他核心天际线：四季酒店、Ilham Tower、Menara Maxis、Menara Public Bank、Grand Hyatt、Kuala Lumpur Convention Centre、KLCC 周边塔楼、TRX 周边真实已建办公/住宅、Pavilion 周边建筑及 Berjaya Times Square
+07.012,一级地标逐栋精建：城市天际线,54,IN_PROGRESS,docs/gates.md,逐栋确认名称和身份；无可靠资料的普通楼可采用有真实 footprint 的参数化近似，但必须显式标记
+07.013,一级地标逐栋精建：城市天际线,54,IN_PROGRESS,docs/gates.md,禁止复制同一塔楼形成假天际线。
+08.001,一级地标逐栋精建：商业、历史及城市公共空间,57,IN_PROGRESS,docs/gates.md,A. Pavilion KL：Jalan Bukit Bintang 正门、台阶、前广场、喷泉、立面、入口雨棚、商场体量及周边 Starhill、Fahrenheit88、Lot 10、Sungei Wang、Berjaya Times Square；用实际招牌位置和尺寸参考，商业标识仅在合理合法的环境识别用途范围内使用，不能暗示官方授权或赞助
+08.002,一级地标逐栋精建：商业、历史及城市公共空间,57,IN_PROGRESS,docs/gates.md,商场公共区内部可选重点可进入区域，其余以实际外观加透明橱窗/合法内景近似
+08.003,一级地标逐栋精建：商业、历史及城市公共空间,57,IN_PROGRESS,docs/gates.md,禁止用整块玻璃盒子代替。
+08.004,一级地标逐栋精建：商业、历史及城市公共空间,58,IN_PROGRESS,docs/gates.md,B. KLCC Park：真实湖形、喷泉、步道、桥、植被层次、广场、儿童区及相邻建筑关系
+08.005,一级地标逐栋精建：商业、历史及城市公共空间,58,IN_PROGRESS,docs/gates.md,湖水与黄昏照明、喷泉运行、道路高差
+08.006,一级地标逐栋精建：商业、历史及城市公共空间,58,IN_PROGRESS,docs/gates.md,Saloma Link：真实钢结构、几何纹样、彩色灯光、两端坡道/步道与 Kampung Baru 和 KLCC 周边的真实衔接
+08.007,一级地标逐栋精建：商业、历史及城市公共空间,58,IN_PROGRESS,docs/gates.md,不能让桥悬空
+08.008,一级地标逐栋精建：商业、历史及城市公共空间,58,IN_PROGRESS,docs/gates.md,KLCC–Bukit Bintang 行人连廊以实际可公开查证路线建模，正确桥跨、进出口及楼层，不将所有商场直接互连。
+08.009,一级地标逐栋精建：商业、历史及城市公共空间,59,IN_PROGRESS,docs/gates.md,C. Dataran Merdeka：真实草坪轮廓、旗杆、广场边界、道路、Sultan Abdul Samad Building 独立穹顶/钟楼/砖石拱券、Royal Selangor Club、St Mary’s Cathedral、周边殖民历史建筑及 Masjid Jamek 的公开外观；保留独立建筑年代与材料差异
+08.010,一级地标逐栋精建：商业、历史及城市公共空间,59,IN_PROGRESS,docs/gates.md,River of Life：Klang 与 Gombak 河汇合、岸线、防洪墙、步道、栏杆、桥梁、夜间照明，禁止用随意直河替代。
+08.011,一级地标逐栋精建：商业、历史及城市公共空间,60,IN_PROGRESS,docs/gates.md,D. Merdeka 118 区：Stadium Merdeka、Stadium Negara 的真实场地外轮廓、道路及公共可见立面，与 Merdeka MRT、Plaza Rakyat 的真实连接关系
+08.012,一级地标逐栋精建：商业、历史及城市公共空间,60,IN_PROGRESS,docs/gates.md,Chinatown：Petaling Street 入口牌坊、街巷遮棚、商铺、Central Market 的立面色彩及门窗，Pasar Seni 交通节点
+08.013,一级地标逐栋精建：商业、历史及城市公共空间,60,IN_PROGRESS,docs/gates.md,每栋历史地标独立母版、实际近景，禁止通用欧式或中式街道模板冒充。
+08.014,一级地标逐栋精建：商业、历史及城市公共空间,61,IN_PROGRESS,docs/gates.md,E. Setapak：以 Jalan Genting Klang 为主的真实连续街区，核实 Setapak Central、Danau Kota、当地住宅、公寓、商业排屋、路口、巴士站与可通行道路；向南连接 Pahang/Titiwangsa 或经实际导航可行走廊到城市中心
+08.015,一级地标逐栋精建：商业、历史及城市公共空间,61,IN_PROGRESS,docs/gates.md,住宅与普通商铺也要有真实轮廓、层数、屋顶水箱/空调、骑楼或真实底商，不得只有地标孤岛和空草地
+08.016,一级地标逐栋精建：商业、历史及城市公共空间,61,IN_PROGRESS,docs/gates.md,可纳入 UTMKL / Jalan Sultan Yahya Petra 连接片区（非硬性全校内景，先确认范围）；不要建模私人室内空间或识别个人住址。
+09.001,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,核对 Jalan Genting Klang、Jalan Pahang、Jalan Tun Razak、Jalan Sultan Yahya Petra（旧称 Jalan Semarak，按现状）、Jalan Ampang、Jalan Sultan Ismail、Jalan Bukit Bintang、Jalan Imbi、Jalan Raja Laut、Jalan Raja、Jalan Kuching、Jalan Hang Tuah、Jalan Hang Jebat、Jalan Raja Chulan 与实际支路
+09.002,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,完整路网应含真实路口、车道方向、中央分隔、匝道、弯道、掉头、公交停靠、停车入口、人行过街、排水沟与不同路面高差
+09.003,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,马来西亚左侧通行，驾驶座常见右舵，信号和标线按现实参考
+09.004,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,不可直接用 OSM 折线贴地代替车道曲面；由中心线、宽度、层级、标记和照片生成网格，并核对曲线平滑及路缘
+09.005,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,关键桥梁、立交、地下通道需分别校准两端坡度与碰撞，逐路线人工驾驶及自动图连通性检查
+09.006,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,每个连接位置不得有可见裂缝、悬空、强烈法线突变、交叉道路假连接
+09.007,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,桥台/路面接缝建议≤2cm游戏几何目标（非测量精度）
+09.008,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,地下轨道与道路使用独立层，避免冲突
+09.009,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,河水材质具有真实棕绿水色、反射、流向；禁止统一鲜蓝
+09.010,道路、桥梁、河流、地形、交通骨架,64,IN_PROGRESS,docs/gates.md,热带坡地、排水及雨后路面必须表现。
+10.001,轨道交通范围：按真实站序，不跳站、不乱连接,67,IN_PROGRESS,docs/gates.md,官方资料优先：https://www.mymrt.com.my/projects/kajang-line/stations/ ; https://www.mymrt.com.my/projects/putrajaya-line/stations/ ; https://myrapid.com.my/ 
+10.002,轨道交通范围：按真实站序，不跳站、不乱连接,67,IN_PROGRESS,docs/gates.md,站名、赞助冠名、线路色、出口、可用换乘、车站建筑以及运营状态以冻结日期的公开信息再次核实
+10.003,轨道交通范围：按真实站序，不跳站、不乱连接,67,IN_PROGRESS,docs/gates.md,以下为规划片段，不得把每个换乘都当作同站台换乘。
+10.004,轨道交通范围：按真实站序，不跳站、不乱连接,68,IN_PROGRESS,docs/gates.md,A. Kelana Jaya LRT：Wangsa Maju → Sri Rampai → Setiawangsa → Jelatek → Dato' Keramat → Damai → Ampang Park → KLCC → Kampung Baru → Dang Wangi → Masjid Jamek → Pasar Seni；必要时延伸 Taman Melati 或 KL Sentral
+10.005,轨道交通范围：按真实站序，不跳站、不乱连接,68,IN_PROGRESS,docs/gates.md,中间站不可省略并假称实际直达；完整开放片段按实际架空/地下形态、站台方向与车站顺序实现
+10.006,轨道交通范围：按真实站序，不跳站、不乱连接,68,IN_PROGRESS,docs/gates.md,文良港居民可经真实地面走廊步行/驾车/接驳至合适车站，不能创造名为 Setapak 的虚假 LRT 站。
+10.007,轨道交通范围：按真实站序，不跳站、不乱连接,69,IN_PROGRESS,docs/gates.md,B. MRT Kajang：Pasar Seni → Merdeka → Bukit Bintang → Tun Razak Exchange (TRX) → Cochrane（延伸可选）
+10.008,轨道交通范围：按真实站序，不跳站、不乱连接,69,IN_PROGRESS,docs/gates.md,反向同样可乘
+10.009,轨道交通范围：按真实站序，不跳站、不乱连接,69,IN_PROGRESS,docs/gates.md,Merdeka 与 Plaza Rakyat 的真实换乘通道须查证；Pasar Seni 与 LRT 换乘实际接驳；TRX 与 Putrajaya Line 的换乘关系查站内公开导向图并建模。
+10.010,轨道交通范围：按真实站序，不跳站、不乱连接,70,IN_PROGRESS,docs/gates.md,C. MRT Putrajaya：Titiwangsa → Hospital Kuala Lumpur → Raja Uda → Ampang Park → Persiaran KLCC → Conlay → TRX → Chan Sow Lin（末站延伸可选）
+10.011,轨道交通范围：按真实站序，不跳站、不乱连接,70,IN_PROGRESS,docs/gates.md,必须区分 Persiaran KLCC MRT 与 KLCC LRT 两个不同车站；Ampang Park 两线的步行接驳及付费区关系不得凭空设计；Titiwangsa 等站的换乘需查证
+10.012,轨道交通范围：按真实站序，不跳站、不乱连接,70,IN_PROGRESS,docs/gates.md,禁止将相近站点合并。
+10.013,轨道交通范围：按真实站序，不跳站、不乱连接,71,IN_PROGRESS,docs/gates.md,D. KL Monorail：Titiwangsa → Chow Kit → Medan Tuanku → Bukit Nanas → Raja Chulan → Bukit Bintang → Imbi → Hang Tuah（可再延伸 Maharajalela、KL Sentral）
+10.014,轨道交通范围：按真实站序，不跳站、不乱连接,71,IN_PROGRESS,docs/gates.md,必须正确单轨梁、车站高架结构、转弯、地面道路关系
+10.015,轨道交通范围：按真实站序，不跳站、不乱连接,71,IN_PROGRESS,docs/gates.md,不能把 Monorail 当普通两根钢轨
+10.016,轨道交通范围：按真实站序，不跳站、不乱连接,71,IN_PROGRESS,docs/gates.md,Bukit Bintang Monorail 与 MRT 之间按公开实际步行换乘路径，不瞬移。
+10.017,轨道交通范围：按真实站序，不跳站、不乱连接,72,IN_PROGRESS,docs/gates.md,E. LRT Ampang/Sri Petaling 共线段：Titiwangsa → PWTC（查现用站名）→ Sultan Ismail → Bandaraya → Masjid Jamek → Plaza Rakyat → Hang Tuah → Pudu → Chan Sow Lin（以真实运营站序和地理边界确认）；根据范围分期完整实现，不能宣称全网完成
+10.018,轨道交通范围：按真实站序，不跳站、不乱连接,72,IN_PROGRESS,docs/gates.md,轨道地图同时列出未开放延伸方向，明确未开放。
+10.019,轨道交通范围：按真实站序，不跳站、不乱连接,73,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,实施优先级：第一可玩完整跨区线段为 Kelana Jaya 从文良港服务区至 KLCC/Masjid Jamek；第二为 Kajang 从 Pasar Seni 到 TRX；第三 Putrajaya 完整城市段；第四 Monorail；第五 Ampang/Sri Petaling
+10.020,轨道交通范围：按真实站序，不跳站、不乱连接,73,IN_PROGRESS,docs/gates.md,可根据实际生产依赖并行制作，但前两条不能只有传送原型
+10.021,轨道交通范围：按真实站序，不跳站、不乱连接,73,IN_PROGRESS,docs/gates.md,最终开放所有本文承诺的线段（可选延伸另列）；报告每站建成/可进/可乘/可换乘状态，不能用站点数量掩盖质量。
+11.001,车站实体建模：禁止空房间和贴字传送,76,NOT_STARTED,,每一站建 station_dossier.json：真实线路、站台类型、地面入口名称/编号、主要通道、楼层关系、站厅位置、装修特征、公开导向图、列车类型、公开资料与推测区
+11.002,车站实体建模：禁止空房间和贴字传送,76,NOT_STARTED,,真实资料仅限公开乘客空间；不制作或搜集非公开控制室、安全设施内部布局、限制区或敏感工程细节；未公开地下结构采用游戏化通用模型，明确标记模拟而非测绘，不能影响正常公共换乘体验。
+11.003,车站实体建模：禁止空房间和贴字传送,77,NOT_STARTED,,必须有连续三维公共入口、遮雨棚、楼梯/扶梯、电梯、站厅、售票/充值机、无障碍通道、闸机、服务柜台、通风口、承重柱、梁、合理净高、吊顶板、照明、导向牌、广告框、站台座椅、电子屏、垃圾桶、消防公共标志、站台边界和屏蔽门（仅按真实站型）、轨道/高架梁、真实可见列车
+11.004,车站实体建模：禁止空房间和贴字传送,77,NOT_STARTED,,站台不能全是封闭空盒子；高架站可看真实城市，地下站可见正常隧道口
+11.005,车站实体建模：禁止空房间和贴字传送,77,NOT_STARTED,,真实站地面应依据照片使用防滑瓷砖、石材或混凝土等；禁止室外草缝砖铺地下站；禁用随机粗糙噪声、过曝白灯、文字漂浮在墙上替代设施
+11.006,车站实体建模：禁止空房间和贴字传送,77,NOT_STARTED,,导向使用马来语和英语为主，游戏 UI 可切中文；实际站标识与游戏辅助提示分离
+11.007,车站实体建模：禁止空房间和贴字传送,77,NOT_STARTED,,线路标识颜色按官方规范，不使用一条红色饰带替代全部车站。
+11.008,车站实体建模：禁止空房间和贴字传送,78,NOT_STARTED,,重点车站分别建 .blend：KLCC LRT（商场/地面入口公共关系）、Persiaran KLCC MRT（独立站）、TRX MRT（真实双线换乘关系、不同方向和层级的公共空间）、Bukit Bintang MRT（公开可见主题立面/导视）、Merdeka MRT（历史主题及公共换乘）、Pasar Seni MRT/LRT（不同站体、河流与地面/高架关系）、Masjid Jamek LRT（不同线的公共接驳）、Wangsa Maju LRT（高架站与周边住宅/道路）、Titiwangsa、Raja Uda、Conlay、Hospital Kuala Lumpur、Monorail Bukit Bintang/Imbi 等
+11.009,车站实体建模：禁止空房间和贴字传送,78,NOT_STARTED,,必须联网查每站实际照片，不能复制模板只改站名
+11.010,车站实体建模：禁止空房间和贴字传送,78,NOT_STARTED,,重复构件可模块化，但站厅布局、材质、标志、柱式、颜色、站台环境要独立
+11.011,车站实体建模：禁止空房间和贴字传送,78,NOT_STARTED,,站厅模拟区必须在档案/游戏说明中标记，不应在玩家画面放巨大水印破坏体验。
+11.012,车站实体建模：禁止空房间和贴字传送,79,NOT_STARTED,,车站施工验收：真实参考/游戏同机位；入口到站台连续步行；扶梯坡度和电梯可用；碰撞无穿模；闸机有实际状态变化、方向、票卡；站台安全边界和屏蔽门（若实际存在）；所有出入口回到正确地面位置与高度；站名与地图一致；不因异步加载坠入地底。
+12.001,完整列车资产与轨道运行（不能是传送）,82,NOT_STARTED,,按线路实际车辆型号、编组、车长宽、车门数、车头、涂装、车窗、驾驶室外观、座椅/扶手、车厢灯、可视信息屏及连接处调研并制作 .blend、运行网格、动画与碰撞
+12.002,完整列车资产与轨道运行（不能是传送）,82,NOT_STARTED,,具体车辆型号先核实，不混用 Kajang 与 Putrajaya、LRT Kelana Jaya、Ampang/Sri Petaling、Monorail
+12.003,完整列车资产与轨道运行（不能是传送）,82,NOT_STARTED,,列车不是一整块带贴图盒子；有可进入实体车厢、真实车门、玻璃、可见前后车、转向架/单轨结构及站台对应开门侧
+12.004,完整列车资产与轨道运行（不能是传送）,82,NOT_STARTED,,车厢门缝、扶手、座椅必须在近距离清晰
+12.005,完整列车资产与轨道运行（不能是传送）,82,NOT_STARTED,,内部灯光和窗外亮度随场景协调。
+12.006,完整列车资产与轨道运行（不能是传送）,83,NOT_STARTED,,轨道沿真实地理走廊与可确认层级建立 spline/path；精确地下工程数据未知则使用明确标记的合理游戏化路径，保持站序、距离及方向
+12.007,完整列车资产与轨道运行（不能是传送）,83,NOT_STARTED,,实际可见轨道、架空梁/墩、隧道和站台位置连续；运行物理可使用轨道约束的运动学系统，不要求复现真实运营控制系统
+12.008,完整列车资产与轨道运行（不能是传送）,83,NOT_STARTED,,列车状态机：SPAWN → APPROACH → BRAKE → STOP_ALIGNED → OPEN_DOORS → DWELL → CLOSE_DOORS → DEPART → CRUISE → APPROACH
+12.009,完整列车资产与轨道运行（不能是传送）,83,NOT_STARTED,,站台开门仅在列车停止对齐后同步；车门动画 1–2s、候车/停站 15–35s 是初始游戏配置而非现实运营数值；速度/加速度/制动曲线依据公开资料或舒适可玩参数，明确模拟
+12.010,完整列车资产与轨道运行（不能是传送）,83,NOT_STARTED,,不得用开门动画掩盖传送。
+12.011,完整列车资产与轨道运行（不能是传送）,84,NOT_STARTED,,玩家上车通过空间触发、列车局部坐标/移动平台机制保持相对位置，车内可步行/坐下/转视角、换车厢（实际可通行时）；行驶时具备实际连续位置、窗外景物位移、隧道灯变化、车辆运动音、适度摇晃、报站、电子线路进度
+12.012,完整列车资产与轨道运行（不能是传送）,84,NOT_STARTED,,禁止将站间移动实现为瞬间更换 player transform 或黑屏切换
+12.013,完整列车资产与轨道运行（不能是传送）,84,NOT_STARTED,,后台预加载、浮动原点和视觉连续分块允许；停站时下车落到真实站台
+12.014,完整列车资产与轨道运行（不能是传送）,84,NOT_STARTED,,不允许飞行穿越到未加载的地下空间；允许显式调试工具和另设快速旅行，但与正常乘车功能独立且默认不出现。
+12.015,完整列车资产与轨道运行（不能是传送）,85,NOT_STARTED,,NPC 与运营：双向列车、合理游戏班次、动态站台屏、正确方向/终点、票价以RM表示并明确游戏模拟、刷卡扣费、可退回/取消、进站出站状态、换乘付费区规则（无法核实的模拟规则需说明）、错过车后可等下一班
+12.016,完整列车资产与轨道运行（不能是传送）,85,NOT_STARTED,,基础人群按车站容量和性能预算生成，不堵死闸机或车门
+12.017,完整列车资产与轨道运行（不能是传送）,85,NOT_STARTED,,火车声、关门提示、报站用合法原创或许可音频，不盗录受限运营音源
+12.018,完整列车资产与轨道运行（不能是传送）,85,NOT_STARTED,,出现加载问题时暂停运动并明确显示加载，不偷偷把玩家传送到终点。
+12.019,完整列车资产与轨道运行（不能是传送）,86,NOT_STARTED,,验收录像（无剪切或加速冒充连续）：1 Wangsa Maju 地面→LRT→KLCC 出站至双塔；2 KLCC LRT→Masjid Jamek 下车→步行至独立广场；3 Pasar Seni→Merdeka→Bukit Bintang→TRX；4 TRX 换乘 Putrajaya→Conlay→Persiaran KLCC（反向站序按实际）；5 Raja Uda/Titiwangsa 的实际运行；6 Monorail 高架穿城；7 Merdeka 与 Plaza Rakyat 换乘；8 Pasar Seni 真实步行换乘
+12.020,完整列车资产与轨道运行（不能是传送）,86,NOT_STARTED,,保存每趟轨道弧长、列车位姿采样、到站事件及玩家相对位移，验证不是传送
+12.021,完整列车资产与轨道运行（不能是传送）,86,NOT_STARTED,,未开放的可选区不虚假录制。
+13.001,真实 3D Gaussian Splatting（3DGS）强制工作流,89,IN_PROGRESS,docs/gates.md,Gaussian Splatting 是真实三维椭球高斯表示与相应渲染，不是粒子特效、普通点云、模糊贴图或程序噪声
+13.002,真实 3D Gaussian Splatting（3DGS）强制工作流,89,IN_PROGRESS,docs/gates.md,必须实际安装、导入或训练一份合法真实多视角扫描，渲染在最终运行引擎，证明相机视差、深度遮挡与动态物体交互；另行努力取得真实吉隆坡数据
+13.003,真实 3D Gaussian Splatting（3DGS）强制工作流,89,IN_PROGRESS,docs/gates.md,样件与吉隆坡实际覆盖分开统计，0覆盖就写0，不能宣称扫描全城。
+13.004,真实 3D Gaussian Splatting（3DGS）强制工作流,90,IN_PROGRESS,docs/gates.md,A. 数据调研：查询 Kuala Lumpur photogrammetry dataset / Kuala Lumpur urban Gaussian Splatting / KL city textured mesh / Malaysia multi-view street reconstruction / KLCC 3D scan / Malaysia open LiDAR；GitHub、Hugging Face、Zenodo、Figshare、学术论文附属数据、马来西亚开放数据、DBKL及合法自采
+13.005,真实 3D Gaussian Splatting（3DGS）强制工作流,90,IN_PROGRESS,docs/gates.md,每项记录可下载性、授权训练/再分发权、覆盖坐标、拍摄时间、分辨率、是否包含个人/隐私信息
+13.006,真实 3D Gaussian Splatting（3DGS）强制工作流,90,IN_PROGRESS,docs/gates.md,严禁从 Google 或其他受限地图提取离线网格或街景训练；公开照片没有明确许可不可直接作为训练/再分发数据
+13.007,真实 3D Gaussian Splatting（3DGS）强制工作流,90,IN_PROGRESS,docs/gates.md,用户自采可提供可选操作说明，不依赖用户才能完成其他网格工作；遵循当地摄影、无人机规定和私人场地许可，避免敏感设施，做隐私模糊/去除
+13.008,真实 3D Gaussian Splatting（3DGS）强制工作流,90,IN_PROGRESS,docs/gates.md,优先公共区域地面多视角采集，不建议无许可飞无人机。
+13.009,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,B. 工具： https://colmap.github.io/ ; https://github.com/nerfstudio-project/gsplat ; https://docs.nerf.studio/nerfology/methods/splat.html ; https://github.com/graphdeco-inria/gaussian-splatting （注意该原版代码的许可限制，需单独核对是否适合游戏分发）
+13.010,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,记录版本、GPU需求、训练配置与许可，不擅自付费
+13.011,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,合法数据优先局部扫描 KLCC Park、Saloma Link 公开步行区、Dataran Merdeka、Pavilion 外广场、TRX 公共广场及 Setapak 街角
+13.012,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,若没有 GPU，使用合法预训练资产或允许的运行环境；不得声称完成实际训练
+13.013,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,保留 CPU 可做的位姿检查、配准、资产处理脚本
+13.014,真实 3D Gaussian Splatting（3DGS）强制工作流,91,IN_PROGRESS,docs/gates.md,照片数量依遮挡与覆盖而定，不硬凑；建议相邻视角较高重叠、不同距离/高度、控制曝光、尽量移除移动人车，划分训练和留出测试视角。
+13.015,真实 3D Gaussian Splatting（3DGS）强制工作流,92,IN_PROGRESS,docs/gates.md,C. 管线：合法原图→去隐私及质量过滤→COLMAP SfM 位姿与点云→尺度控制点/坐标配准→训练/导入3DGS→清除浮点、天空伪影、漂浮物→压缩/量化/空间切块→引擎混合渲染→留出机位对照→Android验证
+13.016,真实 3D Gaussian Splatting（3DGS）强制工作流,92,IN_PROGRESS,docs/gates.md,保存 PLY/SPZ 或真实后端支持格式、资产元数据、训练日志、位姿、变换矩阵及许可
+13.017,真实 3D Gaussian Splatting（3DGS）强制工作流,92,IN_PROGRESS,docs/gates.md,仅允许经验证的格式转换，不能把普通 PLY 点云改扩展名冒充高斯数据
+13.018,真实 3D Gaussian Splatting（3DGS）强制工作流,92,IN_PROGRESS,docs/gates.md,检查尺度/旋转/透明度/球谐系数是否真实存在及被渲染器使用
+13.019,真实 3D Gaussian Splatting（3DGS）强制工作流,92,IN_PROGRESS,docs/gates.md,按实际情况评估 PSNR/SSIM/LPIPS 或其他重建指标（使用同曝光且留出的照片；不能用训练帧分数冒充泛化），并提供可视伪影审核。
+13.020,真实 3D Gaussian Splatting（3DGS）强制工作流,93,IN_PROGRESS,docs/gates.md,D. 引擎候选：
+13.021,真实 3D Gaussian Splatting（3DGS）强制工作流,94,IN_PROGRESS,docs/gates.md,UE: https://github.com/Roseglyph/MobileGaussianSplatting （Android Vulkan 候选）；https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE （候选，核对许可、Android架构、具体版本）；
+13.022,真实 3D Gaussian Splatting（3DGS）强制工作流,95,IN_PROGRESS,docs/gates.md,Godot: https://github.com/ReconWorldLab/godot-gaussian-splatting （GDGS，核对 Raster 移动支持及版本）；
+13.023,真实 3D Gaussian Splatting（3DGS）强制工作流,96,IN_PROGRESS,docs/gates.md,Unity: https://github.com/aras-p/UnityGaussianSplatting （参考实现，README未证明移动支持，不直接认定能跑；需找经验证移动实现或移植并实测）。
+13.024,真实 3D Gaussian Splatting（3DGS）强制工作流,97,IN_PROGRESS,docs/gates.md,都必须实际检查许可、ABI、渲染后端、深度测试、排序/透明、Android导出、性能，失败则保留真实记录；不得仅凭仓库介绍宣称支持
+13.025,真实 3D Gaussian Splatting（3DGS）强制工作流,97,IN_PROGRESS,docs/gates.md,插件不是自动扫描工具。
+13.026,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,E. 四层混合：实体精细建筑/PBR + 摄影3DGS外观 + 简化碰撞代理 + 动态人车/水/天气
+13.027,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,所有层用同一坐标和尺度
+13.028,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,对同一墙面避免双重表面、深度冲突、透明排序、视差错误；优先分区域融合或遮罩，动态对象正确遮挡
+13.029,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,道路、楼梯、车站与可进入室内必须保留实体碰撞
+13.030,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,高斯资产不能直接作为碰撞或改变地理位置
+13.031,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,普通3DGS光照常被拍摄时固定：默认游戏模式使用可重光照网格与动态昼夜，高斯可在匹配拍摄光照条件下启用；提供明确独立“实景摄影模式”或实际验证过的重光照方案；夜间/雨天不能让白天高斯层错误自发光
+13.032,真实 3D Gaussian Splatting（3DGS）强制工作流,98,IN_PROGRESS,docs/gates.md,不同天气资源不足时切换网格而非伪造动态扫描。
+13.033,真实 3D Gaussian Splatting（3DGS）强制工作流,99,IN_PROGRESS,docs/gates.md,F. 分块/LOD：按 32–128m 局部块或实际包围盒组织，视锥/距离剔除、显存池、透明排序代价、逐块渐进加载、相机移动预取；先从10万级高斯样件测到可接受范围，再决定分块预算，绝不把固定高斯数量当质量标准
+13.034,真实 3D Gaussian Splatting（3DGS）强制工作流,99,IN_PROGRESS,docs/gates.md,记录实际可见 splats、纹理/缓冲占用、帧时和加载
+13.035,真实 3D Gaussian Splatting（3DGS）强制工作流,99,IN_PROGRESS,docs/gates.md,移动端稳定性不合格不得全城无条件启用，可在高端摄影模式使用经过真实验证的3DGS。
+13.036,真实 3D Gaussian Splatting（3DGS）强制工作流,100,IN_PROGRESS,docs/gates.md,G. 验收：同机位真实照片、源数据许可、训练/导入日志、旋转相机实际运行视频、遮挡测试、移动端渲染日志、资源加载记录、真实KL覆盖多边形和面积（区分有效覆盖与整个包围框）
+13.037,真实 3D Gaussian Splatting（3DGS）强制工作流,100,IN_PROGRESS,docs/gates.md,真实KL数据不可获得时，报告 BLOCKED，样件仅标技术验证，同时继续完成精细网格城市；不得把不相关样件贴到KL冒充完成
+13.038,真实 3D Gaussian Splatting（3DGS）强制工作流,100,IN_PROGRESS,docs/gates.md,未来导入接口、合法补充数据说明必须保留。
+14.001,真实 PBR 材质、纹理、资产工厂,103,IN_PROGRESS,docs/gates.md,优先合法摄影扫描库 https://polyhaven.com/ ; https://ambientcg.com/ 及其他经许可核对来源；所有实际资产记录 license/url/author/hash/导入路径/使用实例
+14.002,真实 PBR 材质、纹理、资产工厂,103,IN_PROGRESS,docs/gates.md,目标200套有效PBR、12套HDRI、150种真实街景道具、40种符合吉隆坡热带生态的植被、100种建筑细部构件（需求驱动，不凑数；缺少某个数量但实际满足视觉要求可说明，反之数量充足不等于验收）
+14.003,真实 PBR 材质、纹理、资产工厂,103,IN_PROGRESS,docs/gates.md,下载真实材质而非随机噪声，禁止将一个纹理改颜色计为十套。
+14.004,真实 PBR 材质、纹理、资产工厂,104,IN_PROGRESS,docs/gates.md,母版优先4K–8K（近景或大型立面确有需要），运行贴图按屏幕像素覆盖使用512/1K/2K/4K及分块虚拟纹理（引擎实际支持时）；每个 PBR 材质核对 base color sRGB、normal/roughness/metallic/AO 线性空间、法线 Y 方向、真实尺度、UV 和重复率
+14.005,真实 PBR 材质、纹理、资产工厂,104,IN_PROGRESS,docs/gates.md,玻璃不是纯蓝/白：反射与透射按平台能力，近景可见合理内层、窗框和楼板；不要全楼透明导致排序爆炸，使用分区、内景卡片、视差室内或合法低成本替代
+14.006,真实 PBR 材质、纹理、资产工厂,104,IN_PROGRESS,docs/gates.md,外墙石材/砖/混凝土需要真实缝隙、倒角、磨损，不用夸张脏污统一覆盖所有建筑
+14.007,真实 PBR 材质、纹理、资产工厂,104,IN_PROGRESS,docs/gates.md,金属金属度和粗糙度合理；灯光不烘入基础色，除非明确摄影材质并限定模式。
+14.008,真实 PBR 材质、纹理、资产工厂,105,IN_PROGRESS,docs/gates.md,道路不同材质：沥青、混凝土、人行道、斑马线、修补、排水盖、雨水沟、马路标线、停车位、路缘、泥土/草坪；纹理尺度校准，禁止巨型道路砖和无限重复同图
+14.009,真实 PBR 材质、纹理、资产工厂,105,IN_PROGRESS,docs/gates.md,道具按真实当地标识及位置制作，城市电箱、公交站、栏杆、指路牌、道路反光标、交通灯、路灯、遮棚、垃圾桶、商场入口
+14.010,真实 PBR 材质、纹理、资产工厂,105,IN_PROGRESS,docs/gates.md,植被选择当地常见热带街树、棕榈、灌木、草及公园植被，根据实景核对种类/密度；多种变体与尺度，不生成整齐随机针叶林
+14.011,真实 PBR 材质、纹理、资产工厂,105,IN_PROGRESS,docs/gates.md,保留行人可通行空间
+14.012,真实 PBR 材质、纹理、资产工厂,105,IN_PROGRESS,docs/gates.md,近景树叶使用正确 alpha cutoff、风动画与阴影，远景实例化/LOD。
+14.013,真实 PBR 材质、纹理、资产工厂,106,IN_PROGRESS,docs/gates.md,建立 assets_manifest.csv 与 unused_asset_report，所有近景关键表面检查实际绑定材质和贴图是否打入运行包；自动检测 missing texture、默认材质、紫色/白色错误、错误 UV、无碰撞、非有限顶点、异常法线、LOD空洞、资产未被引用
+14.014,真实 PBR 材质、纹理、资产工厂,106,IN_PROGRESS,docs/gates.md,母版材质与运行时压缩纹理分开，不能因素材已下载就认为已使用。
+15.001,光照与电影级渲染规范,109,NOT_STARTED,,所有场景的曝光、白平衡、色调映射、太阳高度和环境光必须按实际运行后端设置
+15.002,光照与电影级渲染规范,109,NOT_STARTED,,白天基准使用真实吉隆坡湿热气候参考；晴天有蓝天与积云，阴天柔光，傍晚有暖色太阳与冷环境光，夜间保留城市灯光层次，雨天有湿润反射、排水、能见度变化
+15.003,光照与电影级渲染规范,109,NOT_STARTED,,禁止所有场景一律灰白、高曝光、紫色滤镜、巨大Bloom、纯黑阴影或塑料感
+15.004,光照与电影级渲染规范,109,NOT_STARTED,,可用 ACES/AgX 类色调映射或引擎实际支持方案，固定比较曝光；摄影模式提供曝光±2EV、焦距、景深和无HUD，禁止默认重度色差
+15.005,光照与电影级渲染规范,109,NOT_STARTED,,太阳方位基于KL地理位置和模拟日期时间计算，不用固定一盏灯假装昼夜。
+15.006,光照与电影级渲染规范,110,NOT_STARTED,,引擎支持的实时 GI/反射/软阴影可在高端模式测试；移动端采用烘焙间接光、环境探针、局部反射探针、接触阴影、阴影级联、材质近似；动态昼夜不可只烘焙一个白天然后夜晚地面仍亮
+15.007,光照与电影级渲染规范,110,NOT_STARTED,,使用分时段光照资源或中性烘焙间接光+动态直接光，必要时交叉渐变
+15.008,光照与电影级渲染规范,110,NOT_STARTED,,室内车站用独立曝光与照明区域，过渡平滑；避免入口一片白、站内完全黑
+15.009,光照与电影级渲染规范,110,NOT_STARTED,,建筑灯光按实际立面分组，双子塔、Exchange 106、Merdeka 118、Saloma Link 及商业街各自独立夜景；随机窗口亮灯有稳定种子，不闪烁
+15.010,光照与电影级渲染规范,110,NOT_STARTED,,广场喷泉、道路雨水、河面用适当动态法线和反射，避免水面镜像所有物体或泛滥至人行道
+15.011,光照与电影级渲染规范,110,NOT_STARTED,,热带雷雨、闪电、雨声、积水、雨滴可调，闪光强度可禁用；不把现实KL常态设为雪天，若保留娱乐雪景明确标记虚构模式
+15.012,光照与电影级渲染规范,110,NOT_STARTED,,每个效果必须在实际安卓后端截图验证；不支持时降低或替换，不得空写设置项。
+16.001,开放世界玩法与真实城市生活,113,IN_PROGRESS,docs/gates.md,第一人称步行（正常走速初始1.5m/s、跑步4.5m/s，可调；为游戏参数）、第三人称跟随镜头、跳跃/下蹲（可选）、自由飞行、汽车驾驶、轨道乘坐、地图与导航、摄影、时间/天气、城市导览、NPC行人、城市车流、公交/接驳（可选重点路线）、存档、RM模拟钱包、手机界面
+16.002,开放世界玩法与真实城市生活,113,NOT_STARTED,,驾驶遵循左侧交通，红绿灯状态与车流一致；碰撞和转向可调，真实上车/下车，不瞬移到车里（必要短动画可用）；手机横屏触控同时支持摇杆和镜头，不抢占多点触控
+16.003,开放世界玩法与真实城市生活,113,NOT_STARTED,,自由飞行支持起降/高度/速度，AGL相对地面高度与海拔分开，禁止超过合理加载范围后整片城市消失
+16.004,开放世界玩法与真实城市生活,113,NOT_STARTED,,任务仅轻量探索导览，不将暴力/犯罪作为必需玩法
+16.005,开放世界玩法与真实城市生活,113,NOT_STARTED,,NPC采用导航网格、过街/候车/进站状态，密度按场景和性能控制，不能出现车辆开上人行道或行人穿墙
+16.006,开放世界玩法与真实城市生活,113,IN_PROGRESS,docs/gates.md,游戏地图基于真实路网及站点，支持点击地标、最短可达路线、步行/驾驶/轨道模式、换乘与距离，显示真实与游戏化近似差异
+16.007,开放世界玩法与真实城市生活,113,IN_PROGRESS,docs/gates.md,所有地图瓦片、寻路和公共交通时刻表使用离线本地数据，模拟班次明确标注，不承诺实时公交信息
+16.008,开放世界玩法与真实城市生活,113,NOT_STARTED,,存档包括位置、时间、天气、画质、语言、车辆、进站状态、资源版本；原子写入、校验和备份；玩家位于资源已移除区域时回到安全出生点并提示。
+17.001,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,116,IN_PROGRESS,docs/gates.md,设计风格：现代城市探索、电影感、克制的深色石墨/暖金与青绿强调，参考高品质开放世界HUD的空间利用方式，不复制 GTA 标识、字体、美术或其他专有UI
+17.002,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,116,IN_PROGRESS,docs/gates.md,世界画面优先，避免聊天软件式卡片、彩色按钮堆、默认引擎控件、廉价圆圈内写一堆汉字、随机渐变
+17.003,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,116,IN_PROGRESS,docs/gates.md,每屏一个视觉重点，操作可读、方便双手拇指触达，保持视线中心清洁
+17.004,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,116,IN_PROGRESS,docs/gates.md,允许高对比无障碍主题。
+17.005,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,基准设计画布：1920×1080 横屏逻辑像素（不是要求所有手机实际分辨率固定1080p）
+17.006,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,原点左上，X向右、Y向下；所有下文 x/y/w/h 在安全区域内以此基准计算
+17.007,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,读取系统 WindowInsets/safe area/display cutout，不将真实刘海区域视为可点击
+17.008,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,先将可用宽高映射成参考短边1080：s=H_safe/1080；有效参考宽度 W=W_safe/s；基准W=1920，宽屏/窄屏使用左右/中心锚点重新计算，而非拉伸/裁切
+17.009,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,HUD 允许自定义缩放 85%–125%，优先遵守触控最小尺寸与安全区
+17.010,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,真实点击区域至少48dp（换算实际像素需使用系统密度），常用动作目标≥56dp；尺寸不足就提高参考尺寸或启用紧凑布局
+17.011,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,所有图标矢量或高分辨率图集，1x/2x 验证不模糊；可见图标与触摸区分开，避免小图标难点
+17.012,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,117,IN_PROGRESS,docs/gates.md,基准网格4px、主间距8/12/16/24/32/48；面板圆角12–18；边线1–2px；阴影轻微；数字对齐，禁止全屏重度模糊造成掉帧。
+17.013,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,118,IN_PROGRESS,docs/gates.md,设计 token（初始设计值，可经Skill审查后调整且记录版本）：
+17.014,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,119,IN_PROGRESS,docs/gates.md,- background #0B1118；surface #141F29；elevated #1C2B36；text #F4F7FA；muted #B7C4CF；accent #E5B76A（暖金）；route #53D7CB（青绿）；success #65D6A0；warning #F4BF63；danger #FF696D；focus #A5EAF0；outline #54717E。
+17.015,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,120,IN_PROGRESS,docs/gates.md,- HUD 背景不透明度约72–88%，可随背景亮度或高对比设置提高；关键正文对比度目标4.5:1，大文本和关键非文本图形3:1，不能仅靠颜色表示状态；加图标、文字、形状区分
+17.016,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,120,IN_PROGRESS,docs/gates.md,禁用闪烁、色弱不友好线路
+17.017,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,120,IN_PROGRESS,docs/gates.md,真实轨道线路色依据运营商规范，与游戏主题色独立。
+17.018,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,121,IN_PROGRESS,docs/gates.md,- 字体：Noto Sans / Noto Sans SC（许可核对后使用，含中英马字符）、可选有许可的等宽数字字体；不依赖在线字体
+17.019,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,121,IN_PROGRESS,docs/gates.md,标题48–56，二级34–40，正文26–30，标签22–24，次要信息20–22；均为1920×1080基准像素，检查真实dp/sp视觉效果，长马来语/中文不截断
+17.020,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,121,IN_PROGRESS,docs/gates.md,数字使用 tabular figures
+17.021,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,121,IN_PROGRESS,docs/gates.md,主菜单字重600、正文400–500
+17.022,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,121,IN_PROGRESS,docs/gates.md,字号可设置100–130%。
+17.023,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,122,IN_PROGRESS,docs/gates.md,- 状态：idle/hover（PC）/pressed/focus/disabled/loading/error/success；触控按下90–110ms，面板进出180–240ms，地图切换200–300ms，可关闭动效；禁用无意义循环动画
+17.024,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,122,IN_PROGRESS,docs/gates.md,按钮触觉轻反馈可关闭
+17.025,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,122,IN_PROGRESS,docs/gates.md,UI动画保持响应，不阻塞驾驶和镜头。
+17.026,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,123,IN_PROGRESS,docs/gates.md,- 图标：可选 Lucide / Material Symbols 中经许可核实的集合，固定24/32/40/48规格，线宽与风格统一；禁止emoji作主要操作图标；轨道运营标志自行绘制合法替代或使用明确许可资产
+17.027,UI 专项：设计系统与像素基准（强制实际安装Skill并执行）,123,IN_PROGRESS,docs/gates.md,生成 design_tokens.json、icon_manifest、typography_spec、ui_layout.csv（每组件 anchor、offset、w/h、padding、font、states、hitbox、z-index、屏幕适配规则）。
+18.001,HUD 像素级布局（1920×1080、安全区域、基准目标）,126,IN_PROGRESS,docs/gates.md,"组件坐标为 x,y,w,h；如可用宽 W 不等1920，左锚点保持x，右锚点保持 W-(1920-x)，中心锚点保持相对中心，底锚点保持与1080底边距离"
+18.002,HUD 像素级布局（1920×1080、安全区域、基准目标）,126,IN_PROGRESS,docs/gates.md,触摸区需至少48dp，即使基准矩形较小也扩展或响应式重排
+18.003,HUD 像素级布局（1920×1080、安全区域、基准目标）,126,IN_PROGRESS,docs/gates.md,禁止重叠与越界。
+18.004,HUD 像素级布局（1920×1080、安全区域、基准目标）,127,IN_PROGRESS,docs/gates.md,"1. 小地图左上 (36,36,236,236)，圆形/可选方形，外框2px，北标16–22px，玩家箭头22px，路线宽6px，站点图标20–26px；地图默认跟随朝向，可北向锁定；点击地图打开全屏，不能遮住状态条"
+18.005,HUD 像素级布局（1920×1080、安全区域、基准目标）,127,IN_PROGRESS,docs/gates.md,地图地理方向与实际位置一致，不能用静态图片
+18.006,HUD 像素级布局（1920×1080、安全区域、基准目标）,127,IN_PROGRESS,docs/gates.md,"缩放按钮可放地图下方 (40,280,64,64) 和 (112,280,64,64)，平时隐藏以减少遮挡。"
+18.007,HUD 像素级布局（1920×1080、安全区域、基准目标）,128,IN_PROGRESS,docs/gates.md,"2. 地点/时间/天气卡片 (292,36,400,84)，内边距16，地点30px，时间/天气22px，最多两行；长站名可换行或拓宽，不盖小地图"
+18.008,HUD 像素级布局（1920×1080、安全区域、基准目标）,128,IN_PROGRESS,docs/gates.md,"RM钱包 (292,132,200,52) 可选显示，健康/体力仅有实际玩法时显示细条，不要无意义五星通缉。"
+18.009,HUD 像素级布局（1920×1080、安全区域、基准目标）,129,IN_PROGRESS,docs/gates.md,"3. 右上快捷区：地图/手机/环境/暂停4枚，基准每个72×72、间距12，从右边36px反向排列，即 x=1560,1644,1728,1812，y=36；实际占宽336"
+18.010,HUD 像素级布局（1920×1080、安全区域、基准目标）,129,IN_PROGRESS,docs/gates.md,图标36px、触摸区最小48dp，文字可在展开菜单呈现
+18.011,HUD 像素级布局（1920×1080、安全区域、基准目标）,129,IN_PROGRESS,docs/gates.md,拍照键可在摄影模式或上下文菜单出现，避免第五按钮挤压。
+18.012,HUD 像素级布局（1920×1080、安全区域、基准目标）,130,IN_PROGRESS,docs/gates.md,"4. 左下移动摇杆中心(182,884)，外环直径236，内核88，死区初始12%可调，视觉透明度45–60%，实际触摸激活区域(24,704,340,340)，支持固定/动态摇杆和左手布局"
+18.013,HUD 像素级布局（1920×1080、安全区域、基准目标）,130,IN_PROGRESS,docs/gates.md,"摇杆不覆盖底部系统手势安全区；左下冲刺可放 (382,912,96,96) 或随摇杆幅度触发，不重复默认按钮。"
+18.014,HUD 像素级布局（1920×1080、安全区域、基准目标）,131,IN_PROGRESS,docs/gates.md,"5. 右下动作区：常用主动作中心(1772,876)，可视直径104，触摸至少128逻辑px或48dp较大者；次动作中心(1640,952)、(1640,800)、(1772,726) 可视84、触摸108；交互键中心(1508,864) 可视88，靠近对象才显示上下文（进站、刷卡、开门、上车）"
+18.015,HUD 像素级布局（1920×1080、安全区域、基准目标）,131,IN_PROGRESS,docs/gates.md,不常驻“上车/飞行/跳/跑/视角”等所有文字按钮
+18.016,HUD 像素级布局（1920×1080、安全区域、基准目标）,131,IN_PROGRESS,docs/gates.md,"右半屏中部保留连续自由看向触摸区（约x900–1480,y200–700），UI不可拦截无关手势；双指与摇杆同时工作，处理指针取消。"
+18.017,HUD 像素级布局（1920×1080、安全区域、基准目标）,132,IN_PROGRESS,docs/gates.md,"6. 中央准星可选 (952,532,16,16)，低透明度；交互提示中心锚点基准 (720,622,480,70)，包含动作图标、对象名及距离，进入范围才出现；正常画面中心不显示巨大的文字墙"
+18.018,HUD 像素级布局（1920×1080、安全区域、基准目标）,132,IN_PROGRESS,docs/gates.md,"任务/导航顶部中央条 (748,36,424,64) 可按状态显示，必须与地点卡和右上快捷不重叠；窄屏时迁移到 (W/2-212,132)。"
+18.019,HUD 像素级布局（1920×1080、安全区域、基准目标）,133,IN_PROGRESS,docs/gates.md,"7. 驾驶模式：左下转向控制中心(184,880)，右下油门 (1768,850,104,164)，刹车(1636,886,104,128)，手刹/切视角/上下车上下文在其上方；速度仪表底部中心 (810,894,300,142)，大数字58、单位22、挡位30；导航转向提示顶部中央(760,136,400,92)"
+18.020,HUD 像素级布局（1920×1080、安全区域、基准目标）,133,IN_PROGRESS,docs/gates.md,支持自动挡、左侧通行、限速提示、无实际联网路况误导
+18.021,HUD 像素级布局（1920×1080、安全区域、基准目标）,133,IN_PROGRESS,docs/gates.md,不得同时保留步行和驾驶整套控件。
+18.022,HUD 像素级布局（1920×1080、安全区域、基准目标）,134,IN_PROGRESS,docs/gates.md,"8. 飞行模式：保留左摇杆与看向，右侧垂直上升/下降按钮各96×96，基准(1752,710)和(1752,826)，速度切换(1624,826,96,96)，底部高度/速度卡(710,944,500,88)，显示AGL与海拔单位、速度"
+18.023,HUD 像素级布局（1920×1080、安全区域、基准目标）,134,IN_PROGRESS,docs/gates.md,降落按钮仅在可安全降落时提示
+18.024,HUD 像素级布局（1920×1080、安全区域、基准目标）,134,IN_PROGRESS,docs/gates.md,可隐藏HUD。
+18.025,HUD 像素级布局（1920×1080、安全区域、基准目标）,135,IN_PROGRESS,docs/gates.md,"9. 轨道模式：站内左上地图自动改为所在站局部，顶部站名与线路色标签，右下只显示有效动作（刷卡/开门/上下车/换乘）；乘车底部中央信息板(620,916,680,120)，站序横向进度条、下一站与方向、到站提示；列车内也可正常看向/移动"
+18.026,HUD 像素级布局（1920×1080、安全区域、基准目标）,135,IN_PROGRESS,docs/gates.md,支持最小化，不遮车窗
+18.027,HUD 像素级布局（1920×1080、安全区域、基准目标）,135,IN_PROGRESS,docs/gates.md,票卡界面明确RM、余额与确认按钮；不做现实支付。
+18.028,HUD 像素级布局（1920×1080、安全区域、基准目标）,136,IN_PROGRESS,docs/gates.md,10. 通知条顶部或底部安全区域，短通知3秒左右，可关闭；加载状态显示真实进度、失败原因和重试，不伪造进度；切换场景不改变玩家视角状态
+18.029,HUD 像素级布局（1920×1080、安全区域、基准目标）,136,IN_PROGRESS,docs/gates.md,所有HUD组件独立锚点、游戏内可编辑布局并保存，提供重置
+18.030,HUD 像素级布局（1920×1080、安全区域、基准目标）,136,IN_PROGRESS,docs/gates.md,低配置使用不透明/半透明面板替代实时模糊。
+19.001,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,139,NOT_STARTED,,A. 启动：独立品牌 PROJECT REAL KL / 吉隆坡城市人生（暂定名，可改）；logo区域不超过画面高度20%，实际初始化显示阶段/错误；首次运行离线资源检查，不能黑屏
+19.002,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,139,IN_PROGRESS,docs/gates.md,"主菜单使用真实引擎场景或合法本地静态预览，清楚标注摄影图与游戏截图；主面板左锚(80,200,560,720)，标题64、说明26，按钮(96,390,480,84)起纵向间距16；继续游戏/新游戏/选择出生点/设置/资源/退出按语义布局，主动作暖金、次动作为中性"
+19.003,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,139,NOT_STARTED,,"右下版本/资源状态(1400,1000,480,40)，不占世界主要视线"
+19.004,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,139,NOT_STARTED,,首次新游戏选择文良港、KLCC、TRX、独立广场、Merdeka等真实地面安全出生点；不得预设私人住址。
+19.005,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,140,IN_PROGRESS,docs/gates.md,"B. 全屏地图：安全边距36；左栏(36,108,390,876)，搜索(52,124,358,64)，地标列表行高72，分类标签行56；地图(442,108,1442,876)基准，宽屏动态伸展，右下缩放/定位按钮72×72间隔12；顶部路线选择栏(36,36,1848,56)，底部可展开路线信息"
+19.006,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,140,NOT_STARTED,,真实矢量道路、站点/线路、方向箭头、玩家位置、缩放与拖拽，离线搜索中英马名称，路线必须走实际道路/站点连接而不是直线
+19.007,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,140,IN_PROGRESS,docs/gates.md,小屏时左栏变可折叠抽屉，保留地图宽≥60%（或全屏抽屉切换）
+19.008,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,140,NOT_STARTED,,站点换乘用明确符号，图例和线色与真实官方参考核对
+19.009,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,140,NOT_STARTED,,不可把 KLCC LRT 和 Persiaran KLCC MRT 合并。
+19.010,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,141,NOT_STARTED,,"C. 游戏手机：右侧抽屉基准(1352,84,532,912)，圆角24，顶部状态栏高度56，应用图标80×80、4列或响应式3列、间距24；导航、轨道交通、摄影图库、钱包、设置、导览；内部是实际可交互 UI，退出可恢复视角"
+19.011,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,141,IN_PROGRESS,docs/gates.md,非必要时不暂停车流，菜单状态清楚；小屏改全屏
+19.012,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,141,IN_PROGRESS,docs/gates.md,轨道图可以选择线路/站点，显示模拟班次、下一站、换乘步行说明，不假装真实运营 App。
+19.013,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,142,NOT_STARTED,,"D. 环境控制中心：面板右锚(1300,100,584,880)，内边距24，标题36，控制行高72，时间滑块轨道高8、把手32且触控≥48dp；00:00–23:59、天气晴/阴/雨/雷雨、湿度/雾（游戏参数）、人流/车流档位、恢复默认"
+19.014,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,142,NOT_STARTED,,所有选项即时影响引擎世界；截图核实实际变化
+19.015,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,142,NOT_STARTED,,无效选项禁用并标明所选引擎/设备限制
+19.016,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,142,NOT_STARTED,,不要做只有菜单值变化而环境不变的假设置。
+19.017,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,143,NOT_STARTED,,"E. 摄影模式：默认隐藏HUD；上下左右边缘小工具栏，右侧(1436,160,448,760)可收起；焦距/视野、曝光、景深（支持时）、时间冻结（游戏时间）、相机高度、网格线、截图保存"
+19.018,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,143,NOT_STARTED,,底部中心拍照按钮96×96，其他图标64×64；点击拍照生成真实引擎画面，提供原生系统分享或本地导出，保存失败有提示
+19.019,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,143,NOT_STARTED,,截图输出实际设备分辨率，可选验证过的高分辨率离屏渲染；不宣称8K如果设备不支持。
+19.020,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,144,NOT_STARTED,,"F. 设置：顶部标题(80,48,800,64)，左分类(80,152,320,848)，右内容(424,152,1416,848)，内容内边距32，设置行≥76，滑块/开关右对齐；画质、性能、触控、音频、语言、无障碍、数据/存档、隐私/许可"
+19.021,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,144,NOT_STARTED,,Low/Medium/High/Ultra/Cinematic预设，显示实际启用效果与预计设备限制；不强制重启除非必要
+19.022,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,144,NOT_STARTED,,支持中文/English/Bahasa Melayu，全部字符串本地化 key，不在代码硬编码；真实马来语地名保留
+19.023,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,144,NOT_STARTED,,中文、英文、马来语均检查换行与截断
+19.024,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,144,NOT_STARTED,,驾驶触控可左右互换；字幕、色弱、降低动效、取消闪电、UI缩放。
+19.025,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,145,NOT_STARTED,,"G. 资源管理：全屏或中心面板(280,100,1360,880)，列表列：资源名称、区域、版本、大小、实际状态、哈希、导入/删除/修复；每行84，主按钮宽240高72；显示已占用空间、预计额外临时解压空间、可用磁盘"
+19.026,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,145,NOT_STARTED,,通过Android系统文件选择器导入本地分卷，断网也可用；错误明确指出分卷编号、实际SHA不一致或版本冲突，不弹空白提示
+19.027,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,145,NOT_STARTED,,取消导入需清理临时文件，已安装资源不被破坏；删除资源前保护存档。
+19.028,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,146,IN_PROGRESS,docs/gates.md,"H. 暂停：中间(660,170,600,740)，按钮高80、间距12；继续、地图、设置、返回主菜单（确认存档）、退出；不把暂停误当后台下载"
+19.029,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,146,NOT_STARTED,,所有对话框最大宽960，正文28、可滚动，主要/取消按钮顺序一致，返回键关闭当前层
+19.030,主菜单、地图、手机、环境、摄影、设置与资源中心像素级规范,146,NOT_STARTED,,所有触控动作支持按下反馈；可访问性焦点顺序和键盘/手柄可选支持。
+20.001,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,至少渲染测试1280×720、1920×1080、2400×1080（20:9）、2340×1080（19.5:9）、1440×1080（4:3平板）、有刘海/圆角/手势栏设备安全区；还要测用户实际设备分辨率（能取得时），不假定所有系统dp相同
+20.002,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,基准坐标误差目标±2逻辑px（按响应式规则计算后），禁止直接拉伸图标、文本溢出、触控热区重叠、视角区域被透明控件截获
+20.003,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,建立自动截图回归，UI tree 记录边界、字体、状态、触摸区域与 safe area；对照 design_tokens、检查可见/隐藏状态，语言切换、长地名、低电量/存储不足、资源导入失败、断网、横屏旋转、多点触控、返回键、后台恢复
+20.004,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,实际对屏幕截图做UI Skill审查：对比度、对齐、视觉节奏、文字层级、拇指热区、遮挡与易读性；每轮保存 before/after 与修复日志
+20.005,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,不能仅提供Figma/HTML/静态图
+20.006,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,所选引擎原生实现，所有按钮连接真实功能
+20.007,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,UI覆盖面积目标：默认步行静止非透明/半透明HUD主要占用安全区域≤约22%（可用面积估算，不牺牲触摸区），核心画面中部尽量无永久面板；导航/列车/摄影状态独立
+20.008,UI 实施、适配与像素验收,149,IN_PROGRESS,docs/gates.md,若某项像素规则与实际触达/文字可读性冲突，优先可用性并更新表格，不能死守坐标导致不可点击。
+21.001,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,地表基础 tile 建议256×256m或512×512m，核心街区更细分；远景地形/建筑按层级合并 HLOD，近景按真实建筑实体加载，车站与商场独立室内块
+21.002,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,地理层和碰撞先于可见块预加载，避免玩家坠落；飞行按速度预取前方走廊，优先远景轮廓后细节
+21.003,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,卸载采用滞回，避免边界来回抖动
+21.004,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,所有LOD按投影像素误差和真实视距确定；初始建议 LOD0 近距0–80m、LOD1 80–250m、LOD2 250–800m、HLOD 800m以上，可按超高层轮廓与设备调整；禁止远景塔尖或天桥突然消失
+21.005,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,近景道路、地面和轨道不因LOD切换丢失碰撞
+21.006,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,实例化重复窗框、道具和植被，静态网格合批但保留遮挡剔除粒度；避免每个窗户单独材质导致海量 draw calls
+21.007,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,贴图 mipmap、ASTC优先及适用 ETC2 fallback，实际验证设备支持；透明玻璃控制过绘制；高斯排序/缓冲按设备上限
+21.008,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,限制 CPU AI 更新频率和远处人车仿真，事件驱动 HUD，不逐帧重建地图
+21.009,移动端大世界分块、优化、性能与质量档,152,NOT_STARTED,,室内和室外分开可见性，不能渲染所有地下站台。
+21.010,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,预设初始目标：Low 内部渲染比例0.60–0.70、少阴影/人群、30fps；Medium 0.75–0.85、标准阴影和纹理、30fps；High 0.85–1.0、高材质/反射探针/适量人群、30fps；Ultra 1.0、更多近景细节与动态光、30fps目标（支持时60）；Cinematic 1.0或经验证超采样、最高可用材质、摄影级高斯/阴影，可接受低帧率用于摄影但不得频繁崩溃
+21.011,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,以上为初始目标，自动分级依据实际 GPU/RAM/温控、分辨率和帧时间；不能声称所有设备都达标
+21.012,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,UI 使用独立清晰分辨率
+21.013,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,动态分辨率仅调整世界画面，不能让文字变糊
+21.014,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,帧率上限30/45/60可选（设备支持时）；长时温控自动降低非必要效果并提示
+21.015,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,记录 frame time p50/p95/p99、fps、系统RSS/引擎内存、GPU占用如可测、加载卡顿、温度与电量如可测、崩溃及驱动
+21.016,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,至少测试15分钟步行、10分钟驾驶、10分钟飞行、完整地铁线路、连续切换天气和加载资源；High目标中位≥30fps、p95帧时≤50ms（目标设备测量），Medium稳定优先
+21.017,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,不能用编辑器或服务器CPU代替真机数据
+21.018,移动端大世界分块、优化、性能与质量档,153,NOT_STARTED,,测试机有限时明确实际环境、模拟器和未测真机，不写虚构设备名单。
+22.001,20GB级离线资源架构（必须实际实现）,156,IN_PROGRESS,docs/gates.md,参考运行包预算：基础APK及核心资源0.4GB，地标与城区网格4.2GB，PBR/纹理5.5GB，真实3DGS或可用合法扫描4.0GB，地形/道路/桥梁1.6GB，轨道与车站2.2GB，人物/车辆/植被/音频1.6GB，索引/其他0.5GB，共20.0GB；仅预算示例，不要求凑满，不把不存在的扫描计入实交付
+22.002,20GB级离线资源架构（必须实际实现）,156,IN_PROGRESS,docs/gates.md,主APK目标尽量控制在100–400MB可直接安装（若引擎/必要资产需要更多，实测解释）；主包自带至少一个真实可玩基础区与基本UI，首次无网络可进入；高清资源包独立导入
+22.003,20GB级离线资源架构（必须实际实现）,156,NOT_STARTED,,APK不能装载20GB单一压缩包
+22.004,20GB级离线资源架构（必须实际实现）,156,IN_PROGRESS,docs/gates.md,Windows预览可用相同资源，但不是Android交付替代。
+22.005,20GB级离线资源架构（必须实际实现）,157,IN_PROGRESS,docs/gates.md,资源格式用选定引擎支持的官方运行打包机制，例如 UE Pak/IoStore（实际验证Android挂载能力）、Unity Addressables本地包或 Godot PCK（实际测试动态加载）
+22.006,20GB级离线资源架构（必须实际实现）,157,IN_PROGRESS,docs/gates.md,包的二进制和元数据都需有版本与兼容规则，不能依赖未验证的运行时执行代码/远程脚本
+22.007,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,"分卷建议256–768MiB，必要时≤1.5GiB，始终符合实际托管单文件限制；每个独立包最好可独立恢复，跨包依赖写 manifest.json：pack_id, version, engine_version, region, bytes, unpacked_bytes, sha256, dependencies, relative_paths, asset_count, license_manifest"
+22.008,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,总体清单含所有分卷哈希，签名/真实性验证方案与APK版本绑定
+22.009,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,使用 Android SAF 选择目录或多文件，流式校验和导入应用专属存储，检查磁盘剩余和临时空间，路径穿越/重复文件/解压炸弹防护，断点恢复、取消回滚、旧版本共存或安全迁移
+22.010,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,不要申请无关广泛文件权限
+22.011,20GB级离线资源架构（必须实际实现）,157,IN_PROGRESS,docs/gates.md,资源导入后保存索引、可用地图边界、版本/校验结果；重启和飞行模式实际离线加载；包缺失时明确提示并回退已装区域，不能空白坠落或假装全地图存在
+22.012,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,用户存档不随包删除而丢失
+22.013,20GB级离线资源架构（必须实际实现）,157,NOT_STARTED,,发布可提供逐包下载与校验说明，GitHub免费配额不足需明确限制并提供已生成文件的合法可用交付路径，不擅自付费。
+23.001,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,新项目独立 applicationId（例如 com.realkl.citylife，先检查唯一性并固定），versionCode逐次递增，versionName语义化，固定签名证书用于覆盖升级；私钥保存在安全秘密存储，不放入Git、日志或聊天
+23.002,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,按所选引擎支持的稳定 SDK/NDK/JDK/Gradle/导出模板配置，记录实际版本
+23.003,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,ARM64-v8a独立签名 APK 是主交付，不能是 .aab、.apks、.xapk、单个 split APK 改名；AAB仅可选
+23.004,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,目标 Android 12及更新（初始minSdk API31，若兼容性/引擎需要调整则记录），重点 Android16/17 可用环境；targetSdk 与当前平台及引擎要求一致，不能硬猜
+23.005,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,校验 manifest、资源表、原生库ABI、签名、压缩、权限及16KB内存页兼容（ZIP与ELF对齐均要验证）
+23.006,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),160,IN_PROGRESS,docs/gates.md,对 Android 16/17 无实际设备或镜像时如实写未测，不能伪造兼容结论。
+23.007,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),161,IN_PROGRESS,docs/gates.md,从最终发布 URL重新下载同一文件，再运行（按实际 Build Tools 路径和支持参数调整）：
+23.008,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),162,PASS,docs/evidence Android static validation logs,unzip -t KL.apk
+23.009,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),163,PASS,docs/evidence Android static validation logs,apksigner verify --verbose --print-certs KL.apk
+23.010,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),164,PASS,docs/evidence Android static validation logs,aapt2 dump badging KL.apk
+23.011,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),165,PASS,docs/evidence Android static validation logs,apkanalyzer manifest print KL.apk
+23.012,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),166,PASS,docs/evidence Android static validation logs,zipalign -c -P 16 -v 4 KL.apk
+23.013,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),167,IN_PROGRESS,docs/gates.md,adb shell getprop ro.build.version.sdk
+23.014,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),168,IN_PROGRESS,docs/gates.md,adb shell getprop ro.product.cpu.abilist
+23.015,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),169,IN_PROGRESS,docs/gates.md,adb shell getconf PAGE_SIZE
+23.016,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),170,IN_PROGRESS,docs/gates.md,adb install -r KL.apk
+23.017,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),171,IN_PROGRESS,docs/gates.md,adb shell am start -W -n <actual_package>/<actual_activity>
+23.018,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),172,IN_PROGRESS,docs/gates.md,adb logcat -d
+23.019,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,检测未压缩 .so 的 ZIP 对齐和每个 native ELF LOAD segment 对齐（官方16KB文档工具/llvm-readelf等）；签名后不可随意修改ZIP
+23.020,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,若 ADB 报 INSTALL_PARSE_FAILED / INVALID_APK / ABI错误等，依据真实日志修复
+23.021,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,模拟器x86_64测试包不得冒充正式ARM64包安装结果；若使用辅助x86构建，应明确与主交付不同
+23.022,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,尽可能用ARM64环境、可用设备与CI模拟器验证实际安装、启动、触控、资源导入、离线、崩溃、覆盖升级和存档；实际手机测试需要可用设备，无法自动取得则只标测试候选版
+23.023,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,文件SHA正确不是安装通过证据
+23.024,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,官方参考 https://developer.android.com/guide/practices/page-sizes ; https://developer.android.com/tools/zipalign 
+23.025,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,IN_PROGRESS,docs/gates.md,禁止让用户先卸载可用版本来掩盖签名冲突；先检查签名及版本
+23.026,Android打包与安装 P0 门槛：严禁 packageInfo is null (33),173,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,发布前从文件管理器点击安装测试（有实际设备时），并记录真机安装录屏和系统版本。
+24.001,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,建立独立仓库 GitHub Actions 自动构建、静态检查、引擎测试、Android签名验证、可用环境安装测试、资源打包、SHA256、发布附件及重新下载验收
+24.002,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,按实际授权使用 GITHUB_TOKEN，发布任务最小权限 contents: write，其他任务默认只读；签名密钥使用仓库秘密、不得向用户索取聊天内明文密码或PAT
+24.003,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,不要将凭证写入代码/报告
+24.004,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,第三方Actions固定可信提交，依赖下载核实校验值，避免供应链风险
+24.005,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,自动化需实际运行，失败时读取真实日志、修复重跑，不反复提交无效脚本
+24.006,GitHub CI 与可复现交付,176,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,Release正式标签只在硬门槛通过后发布；无法真机测试可提供明确标记 candidate / preview 的版本与未测试说明
+24.007,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,发布附件名称例如 RealKL-v1.0.0-arm64.apk、RealKL-base-manifest.json、KLCC-001.pack 等，命名与实际文件一致
+24.008,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,不要把源码zip当APK链接，不使用无访问权限的临时本地路径冒充公开下载
+24.009,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,保留源码、构建脚本、Blender母版、运行资源及许可证清单；大型母版资源分卷提供单独可获取路径，避免全部塞入 Git
+24.010,GitHub CI 与可复现交付,176,IN_PROGRESS,docs/gates.md,提交版本、发布版本、APK哈希、资源清单相互一致。
+25.001,执行阶段与不可跳过的验收关卡,179,IN_PROGRESS,docs/gates.md,G0 工具与引擎：实际安装Skill、Blender/MCP或等效路径，实际候选引擎对比和APK样件，高斯样件可渲染、碰撞/遮挡、记录选择
+25.002,执行阶段与不可跳过的验收关卡,179,IN_PROGRESS,docs/gates.md,失败不得声称工具就绪；可并行调查地理资料。
+25.003,执行阶段与不可跳过的验收关卡,180,IN_PROGRESS,docs/gates.md,G1 地理骨架：真实范围多边形、地标和车站坐标、道路/河流/轨道图、控制点检查、Setapak→KLCC→TRX→Merdeka118→独立广场路线实际驾驶/步行
+25.004,执行阶段与不可跳过的验收关卡,180,IN_PROGRESS,docs/gates.md,桥梁和立交连通性先通过再铺资产
+25.005,执行阶段与不可跳过的验收关卡,180,IN_PROGRESS,docs/gates.md,提交全图、偏差报告、录像。
+25.006,执行阶段与不可跳过的验收关卡,181,IN_PROGRESS,docs/gates.md,G2 视觉样板：KLCC广场及双塔、Pavilion外街、TRX外街、Dataran Merdeka历史广场、Setapak实际商业街、一个完整真实车站
+25.007,执行阶段与不可跳过的验收关卡,181,IN_PROGRESS,docs/gates.md,先逐一达到可信视觉标准再扩大生产，不能批量复制不合格模型
+25.008,执行阶段与不可跳过的验收关卡,181,IN_PROGRESS,docs/gates.md,提供真实参考、Blender多视图、引擎截图、Android运行截图（可用时）。
+25.009,执行阶段与不可跳过的验收关卡,182,IN_PROGRESS,docs/gates.md,G3 全核心区：全部一级地标、周边街区、真实天际线、夜景及商业招牌、Saloma Link、河流和历史区；中景不能大片白模或草地占位
+25.010,执行阶段与不可跳过的验收关卡,182,IN_PROGRESS,docs/gates.md,高空100/300/500/1000m AGL多角度检查城市布局和LOD
+25.011,执行阶段与不可跳过的验收关卡,182,IN_PROGRESS,docs/gates.md,核心可见建筑身份与真实位置核对，未证实建筑标记近似。
+25.012,执行阶段与不可跳过的验收关卡,183,IN_PROGRESS,docs/gates.md,G4 轨道：逐站公共空间、实体列车、连续可见轨道、完整乘车录像和换乘，不能传送；测试两方向、多次上下车和未赶上列车，车辆碰撞、玩家相对位姿、站序、报站和出入口一致
+25.013,执行阶段与不可跳过的验收关卡,183,IN_PROGRESS,docs/gates.md,未实现线路片段标明未开放
+25.014,执行阶段与不可跳过的验收关卡,183,IN_PROGRESS,docs/gates.md,独立美术与真实站点照片对照。
+25.015,执行阶段与不可跳过的验收关卡,184,IN_PROGRESS,docs/gates.md,G5 高斯：合法3DGS样件真实运行并完成移动端遮挡/性能测试；真实KL数据覆盖与合法性单独验收，数据不可获取则 BLOCKED，持续网格制作
+25.016,执行阶段与不可跳过的验收关卡,184,IN_PROGRESS,docs/gates.md,不能用与KL无关样件代替真实地理，不能以程序化假扫描宣布完成。
+25.017,执行阶段与不可跳过的验收关卡,185,IN_PROGRESS,docs/gates.md,G6 UI：实际Skill执行证据、像素规格文件、真实设备/模拟尺寸截图矩阵、中英马语言、触控、状态切换、地图定位和资源中心真实操作
+25.018,执行阶段与不可跳过的验收关卡,185,IN_PROGRESS,docs/gates.md,所有按键能实际操作，默认界面不拥挤，不能只提供设计稿。
+25.019,执行阶段与不可跳过的验收关卡,186,IN_PROGRESS,docs/gates.md,G7 离线与性能：主APK基础区、真实高清分卷、导入/中断恢复/删除/空间不足/损坏/离线重启、飞行预载和质量切换
+25.020,执行阶段与不可跳过的验收关卡,186,IN_PROGRESS,docs/gates.md,测试记录标明真实资源体积与已导入大小
+25.021,执行阶段与不可跳过的验收关卡,186,IN_PROGRESS,docs/gates.md,实测帧率和稳定性，修复卡死与OOM。
+25.022,执行阶段与不可跳过的验收关卡,187,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,G8 最终交付：最终公开下载的实际ARM64 APK、签名与16KB检查、安装及启动验证（若无真机明确未测）、所有源文件及资源、参考和验收报告
+25.023,执行阶段与不可跳过的验收关卡,187,IN_PROGRESS,docs/gates.md,不得将候选预览称正式完成
+25.024,执行阶段与不可跳过的验收关卡,187,IN_PROGRESS,docs/gates.md,最终全场景照片级结论须经过G2/G3视觉证据、G5实际数据限制核对；全城不达标直接写未通过，不允许修改版本号就称完成。
+26.001,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,固定至少以下机位，输出 camera.json（坐标、AGL、朝向、FOV、时间、渲染档位、版本），与合法现实参考对照，不把AI生成照片当真实照片
+26.002,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,每个地标至少正面、侧/背面、顶部和街面；关键机位按实际参考匹配地理和焦距
+26.003,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,优先：双子塔广场近景、双塔桥/塔冠远景、KLCC Park湖边、Jalan Ampang、Saloma Link两端与夜景、Pavilion喷泉与门面、Bukit Bintang路口、TRX商场正门和Exchange106塔冠、TRX公园外观、Merdeka118从不同街道的轮廓、Stadium Merdeka、独立广场旗杆与苏丹阿都沙末大厦、Masjid Jamek河口、Petaling Street、Central Market、Setapak Central及Jalan Genting Klang、Wangsa Maju站、KLCC LRT、TRX两线站厅与列车、Merdeka MRT、Pasar Seni换乘、Monorail高架穿街
+26.004,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,提供晴天/阴天/傍晚/夜间/暴雨，各选关键机位；动态光照不可全是同一贴图
+26.005,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,照片对照必须同机位，不允许仅比较旧版与新版
+26.006,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,能精确标注时测地标高度/关键比例/屏幕轮廓重叠，视角匹配后目标轮廓IoU≥0.85（工程目标，仅适合可分割清晰照片，不适用就用人工逐特征验收）；评估关键轮廓、入口、屋顶、比例、材质、道路连续性、光影，每项0–5并给证据，任何明显错误的一级地标不得通过
+26.007,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,Blender离线截图与真实运行截图分别标注，不能混淆
+26.008,视觉验收矩阵：每一张图都必须能追溯,190,IN_PROGRESS,docs/gates.md,若无独立人类验收，明确自评未获用户认可；不得把指标达标等同于照片级。
+27.001,最终交付目录与禁止事项,193,IN_PROGRESS,docs/gates.md,交付：README_zh.txt（安装与操作）、实际ARM64 APK、可选Windows预览、离线基础与高清分卷及哈希清单、项目源码和复现脚本、Blender母版/导出资产/LOD、真实3DGS资产及许可/训练工具（按许可可分发部分）、真实地理数据及许可、UI设计tokens/像素表/Skill锁文件、真实参考索引、地标/站点/路线覆盖清单、视频及对照截图、Android安装/启动/性能/存储测试日志、engine_decision.md、requirements_matrix.csv、未完成清单
+27.002,最终交付目录与禁止事项,193,IN_PROGRESS,docs/gates.md,提供清晰中文下载/安装/导入步骤及每个文件真实大小；用户只需下载APK和所需资源，不必先配置开发环境。
+27.003,最终交付目录与禁止事项,194,BLOCKED,docs/gates.md; docs/evidence/android-smoke.txt,严禁：白模/积木楼当正式资产；真实地标名称贴在错误几何上；地铁空房间+文字+瞬移；道路随机圆环、错层相交、桥头悬空；从商业地图盗取模型；假高斯扫描；生成照片冒充实景；离线渲染冒充运行；虚构工具安装、GPU、APK、下载链接、截图、帧率、真机测试；虚构实际20GB资源；为减少包体把精细资产全部替换为假楼；付费而未授权；暴露密钥；只写文档不实际开发；阶段成果当最终完成
+27.004,最终交付目录与禁止事项,194,IN_PROGRESS,docs/gates.md,允许真实阻塞，但必须报告原因、尝试、替代、可复现的剩余工作，并继续可完成部分。
+28.001,立即执行的第一批具体任务,197,IN_PROGRESS,docs/gates.md,(1) 初始化独立项目及验收矩阵；实际探测环境，审查并安装指定UI Skills、Blender和MCP；(2) 下载或制作许可明确的基准资产、合法真实高斯样件，完成候选引擎同场景移动端测试，锁定可行最高质量引擎；(3) 在线核实全地图边界、道路图、轨道站序及各地标档案；(4) Blender制作双子塔、Merdeka118、Exchange106/TRX、Pavilion、苏丹阿都沙末大厦及文良港街角样板，并逐栋截图修正；(5) 真实地形/道路及连续交通骨架；(6) 制作KLCC LRT及TRX MRT等真实车站、实体列车，完成连续乘车；(7) 应用本文件像素级UI与Skill审查；(8) 持续合法KL高斯数据获取与融合；(9) 扩展全核心区、动态渲染与游戏系统；(10) 打包与资源分卷、离线、Android安装和发布验证
+28.002,立即执行的第一批具体任务,197,IN_PROGRESS,docs/gates.md,每一步输出实际产物和证据，完成后持续执行下一步，不以计划书或口头承诺代替
+28.003,立即执行的第一批具体任务,197,IN_PROGRESS,docs/gates.md,严格执行全部28章。

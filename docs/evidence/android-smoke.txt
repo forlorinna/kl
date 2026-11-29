@@ -1,0 +1,7 @@
+
+36
+x86_64,arm64-v8a
+4096
+releases/RealKL-v0.1.0-candidate-arm64.apk: 1 file pushed, 0 skipped. 8.9 MB/s (75124846 bytes in 8.075s)
+Performing Push Install
+Error: device is still booting.

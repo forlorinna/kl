@@ -1,0 +1,6 @@
+'editors' is not supported by the native Unity Hub.
+Use the standalone Unity CLI instead: unity editors
+
+Install: https://docs.unity3d.com/hub/unity-cli
+  macOS/Linux: curl -fsSL https://unity.com/install.sh | bash
+  Windows:     irm https://unity.com/install.ps1 | iex

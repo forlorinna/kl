@@ -1,0 +1,65 @@
+id,name,longitude,latitude,source,precision_note
+AG15,PANDAN INDAH,101.746509,3.134581,Prasarana GTFS,Published station point
+AG14,PANDAN JAYA,101.739122,3.130141,Prasarana GTFS,Published station point
+AG10,PUDU,101.711957,3.134879,Prasarana GTFS,Published station point
+AG9,HANG TUAH,101.705984,3.140012,Prasarana GTFS,Published station point
+AG8,PLAZA RAKYAT,101.702105,3.144049,Prasarana GTFS,Published station point
+AG7,MASJID JAMEK,101.696377,3.14927,Prasarana GTFS,Published station point
+AG6,BANDARAYA - UOB,101.694485,3.155567,Prasarana GTFS,Published station point
+AG5,SULTAN ISMAIL,101.694109,3.161245,Prasarana GTFS,Published station point
+AG4,PWTC,101.693586,3.166333,Prasarana GTFS,Published station point
+AG3,TITIWANGSA,101.695367,3.173497,Prasarana GTFS,Published station point
+AG2,SENTUL,101.695542,3.178484,Prasarana GTFS,Published station point
+AG1,SENTUL TIMUR,101.695217,3.185897,Prasarana GTFS,Published station point
+KJ15,KL SENTRAL - REDONE,101.68625,3.13442,Prasarana GTFS,Published station point
+KJ14,PASAR SENI,101.69531,3.142439,Prasarana GTFS,Published station point
+KJ13,MASJID JAMEK,101.696815,3.149714,Prasarana GTFS,Published station point
+KJ12,DANG WANGI,101.701975,3.156942,Prasarana GTFS,Published station point
+KJ11,KAMPUNG BARU - CBP COOPBANK PERTAMA,101.706608,3.161386,Prasarana GTFS,Published station point
+KJ10,KLCC,101.713287,3.158935,Prasarana GTFS,Published station point
+KJ9,AMPANG PARK,101.719017,3.159894,Prasarana GTFS,Published station point
+KJ8,DAMAI,101.724489,3.164406,Prasarana GTFS,Published station point
+KJ7,DATO' KERAMAT,101.73184,3.16509,Prasarana GTFS,Published station point
+KJ6,JELATEK,101.735344,3.167204,Prasarana GTFS,Published station point
+KJ5,SETIAWANGSA,101.73584,3.17576,Prasarana GTFS,Published station point
+KJ4,SRI RAMPAI,101.73747,3.199176,Prasarana GTFS,Published station point
+KJ3,WANGSA MAJU,101.731796,3.205751,Prasarana GTFS,Published station point
+KJ2,TAMAN MELATI,101.72197,3.219558,Prasarana GTFS,Published station point
+SP10,PUDU,101.711957,3.134879,Prasarana GTFS,Published station point
+SP9,HANG TUAH,101.705984,3.140012,Prasarana GTFS,Published station point
+SP8,PLAZA RAKYAT,101.702105,3.144049,Prasarana GTFS,Published station point
+SP7,MASJID JAMEK,101.696377,3.14927,Prasarana GTFS,Published station point
+SP6,BANDARAYA - UOB,101.694485,3.155567,Prasarana GTFS,Published station point
+SP5,SULTAN ISMAIL,101.694109,3.161245,Prasarana GTFS,Published station point
+SP4,PWTC,101.693586,3.166333,Prasarana GTFS,Published station point
+SP3,TITIWANGSA,101.695367,3.173497,Prasarana GTFS,Published station point
+SP2,SENTUL,101.695542,3.178484,Prasarana GTFS,Published station point
+SP1,SENTUL TIMUR,101.695217,3.185897,Prasarana GTFS,Published station point
+KG15,MUZIUM NEGARA,101.687336,3.137317,Prasarana GTFS,Published station point
+KG16,PASAR SENI,101.6955642,3.142293265,Prasarana GTFS,Published station point
+KG17,MERDEKA,101.70205,3.141969,Prasarana GTFS,Published station point
+KG18A,BUKIT BINTANG ,101.710947,3.146503,Prasarana GTFS,Published station point
+KG20,TUN RAZAK EXCHANGE,101.720156,3.142403,Prasarana GTFS,Published station point
+KG21,COCHRANE,101.722962,3.132829,Prasarana GTFS,Published station point
+PY15,JALAN IPOH,101.681145,3.189319,Prasarana GTFS,Published station point
+PY16,SENTUL BARAT,101.684742,3.179369,Prasarana GTFS,Published station point
+PY17,TITIWANGSA,101.69581,3.17408,Prasarana GTFS,Published station point
+PY18,HOSPITAL KUALA LUMPUR,101.70239,3.17405,Prasarana GTFS,Published station point
+PY19,RAJA UDA,101.71017,3.16794,Prasarana GTFS,Published station point
+PY20,AMPANG PARK,101.71781,3.16225,Prasarana GTFS,Published station point
+PY21,PERSIARAN KLCC,101.71834,3.15712,Prasarana GTFS,Published station point
+PY22,CONLAY,101.71801,3.15145,Prasarana GTFS,Published station point
+PY23,TUN RAZAK EXCHANGE,101.72034,3.14289,Prasarana GTFS,Published station point
+MR1,KL SENTRAL,101.687817,3.132852,Prasarana GTFS,Published station point
+MR2,TUN SAMBANTHAN,101.69085,3.13132,Prasarana GTFS,Published station point
+MR3,MAHARAJALELA,101.699268,3.138743,Prasarana GTFS,Published station point
+MR4,HANG TUAH,101.706029,3.140511,Prasarana GTFS,Published station point
+MR5,IMBI,101.70945,3.14283,Prasarana GTFS,Published station point
+MR6,BUKIT BINTANG ,101.7115,3.146022,Prasarana GTFS,Published station point
+MR7,RAJA CHULAN,101.710432,3.150878,Prasarana GTFS,Published station point
+MR8,BUKIT NANAS,101.704809,3.156214,Prasarana GTFS,Published station point
+MR9,MEDAN TUANKU,101.69888,3.15935,Prasarana GTFS,Published station point
+MR10,CHOW KIT,101.698379,3.167358,Prasarana GTFS,Published station point
+MR11,TITIWANGSA,101.696022,3.173192,Prasarana GTFS,Published station point
+KLCC_T1,Petronas Tower 1,101.71142545287213,3.157605452980948,OSM mapped spire outline,Bounding-box center; accuracy unmeasured
+KLCC_T2,Petronas Tower 2,101.71215724678528,3.1582330983059443,OSM mapped spire outline,Bounding-box center; accuracy unmeasured

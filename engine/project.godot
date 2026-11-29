@@ -1,0 +1,37 @@
+config_version=5
+
+[application]
+config/name="Project Real KL"
+config/icon="res://ui/app-icon.svg"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/quit_on_go_back=false
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/handheld/orientation=0
+
+[internationalization]
+locale/translations=PackedStringArray("res://ui/text.en.translation", "res://ui/text.zh_CN.translation", "res://ui/text.ms.translation")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.52, 0.67, 0.73, 1)
+
+[input]
+walk_forward={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":87)]}
+walk_left={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":65)]}
+walk_backward={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":83)]}
+walk_right={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":68)]}
+walk_run={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":4194325)]}
+
+[editor_plugins]
+enabled=PackedStringArray("res://addons/gdgs/plugin.cfg")
+
+[gdgs]
+rendering/backend="Raster"

@@ -1,0 +1,10 @@
+id,name,source,confirmed,scope
+klcc_petronas,Petronas Twin Towers,https://pcparch.com/work/petronas-towers,88 storeys and eight-point plan,Blender exterior study
+klcc_park,KLCC Park,https://www.suriaklcc.com.my/attractions/esplanade-lake-symphony,Lake Symphony outside the mall with two musical fountains,OSM landscape study
+klcc_suria,Suria KLCC,https://www.suriaklcc.com.my/,Mall adjacent to Lake Symphony,reference only
+merdeka_118,Merdeka 118,https://merdeka118.com/,678.9 m; name Menara Merdeka Maybank,reference only
+exchange_106,Exchange 106,https://www.trx.my/,Office tower in TRX,reference only
+exchange_trx,The Exchange TRX,https://www.theexchangetrx.com/,Shopping destination distinct from Exchange 106,reference only
+pavilion_kl,Pavilion Kuala Lumpur,https://www.pavilion-kl.com/,Retail centre on Jalan Bukit Bintang,reference only
+dataran_merdeka,Dataran Merdeka,https://www.tourism.gov.my/media/view/a-free-walk-down-kuala-lumpur-s-memory-lane,Historic public square and grass field,reference only
+sultan_abdul_samad,Sultan Abdul Samad Building,https://www.tourism.gov.my/media/view/a-free-walk-down-kuala-lumpur-s-memory-lane,Clock tower 41m; arched colonnades; copper domes,reference only

@@ -1,0 +1,10 @@
+component,anchor,x,y,width,height,padding,font_px,states,hitbox,z,adaptation
+map_small,top_left,36,36,236,236,0,22,idle|pressed|focus,self,1,open map
+place,top_left,292,36,400,84,16,30,idle,none,1,bridge label in map
+pause,top_right,1812,36,72,72,0,32,idle|pressed|focus,minimum 48dp,2,right inset 36
+map,top_right,1560,36,72,72,0,26,idle|pressed|focus,minimum 48dp,2,available action
+joystick,bottom_left,64,766,236,236,0,0,idle|pressed,24 704 340 340,2,look independent
+menu_panel,top_left,80,200,560,720,16,64,idle,children,4,short edge scale
+menu_main,top_left,96,390,480,84,16,28,idle|pressed|focus,minimum 48dp,5,short edge scale
+menu_language,top_left,96,490,480,84,16,28,idle|pressed|focus,minimum 48dp,5,short edge scale
+map_panel,stretch,36,108,1848,876,36,36,idle|pressed|focus,children,4,width expands

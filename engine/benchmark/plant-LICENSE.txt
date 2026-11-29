@@ -1,0 +1,6 @@
+Houseplant, Marcel Padilla
+Captured from phone video, 113,648 Gaussians.
+Source https://github.com/marcelpadilla/splats/tree/data-2026-08-11/data/plant
+License Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Unmodified .splat.

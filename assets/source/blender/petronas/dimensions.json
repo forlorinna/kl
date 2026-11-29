@@ -1,0 +1,10 @@
+{
+  "asset_id": "KLCC_PETRONAS",
+  "height_m": 451.9,
+  "floors": 88,
+  "bridge": {"length_m": 58.4,"nominal_above_ground_m":170,"floor_numbers":[41,42]},
+  "actual_tower_centers": "../../../../data/research/petronas_placement.json",
+  "height_source": "https://www.skyscrapercenter.com/kuala-lumpur/petronas-tower-1/149",
+  "bridge_source": "https://www.petronastwintowers.com.my/the-towers/design-structure/",
+  "geometry_limits": "Only the known total height, number of storeys and cited bridge dimensions are constrained by documentation. Widths, floor heights, tier boundaries, supports and fenestration remain visual estimates."
+}

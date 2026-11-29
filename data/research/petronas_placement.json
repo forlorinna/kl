@@ -1,0 +1,20 @@
+{
+  "center_tower1_east_north": [
+    -41.5765,
+    -32.7025
+  ],
+  "center_tower2_east_north": [
+    39.641000000000005,
+    36.963499999999996
+  ],
+  "midpoint_east_north": [
+    -0.968,
+    2.13
+  ],
+  "spacing_metres": 107.00296193213532,
+  "heading_radians_east_ccw": 0.708988150779126,
+  "coordinate_source": [
+    "https://www.openstreetmap.org/way/137396373",
+    "https://www.openstreetmap.org/way/137331261"
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+    "license": "MIT",
+    "path": [
+      ".agents/skills/ui-ux-pro-max"
+    ],
+    "status": "project files installed; manually loaded; automatic session discovery unverified",
+    "use_evidence": "Local search: evidence/ui-pro-max.txt and UI design tokens."
+  },
+  {
+    "repository": "https://github.com/dobromirdikov/codex-frontend-design-skill",
+    "commit": "983119775a936d123df9fbfbc3821bdee5bb58fd",
+    "license": "Apache-2.0",
+    "path": [
+      ".agents/skills/frontend-design"
+    ],
+    "status": "project files installed; manually loaded; automatic session discovery unverified",
+    "use_evidence": "Reviewed native title, map and gameplay captures with the rendered scene as the visual focus."
+  },
+  {
+    "repository": "https://github.com/pbakaus/impeccable",
+    "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+    "license": "Apache-2.0",
+    "path": [
+      ".agents/skills/impeccable"
+    ],
+    "status": "project files installed; manually loaded; automatic session discovery unverified",
+    "use_evidence": "Ran verified context launcher, read native Android and craft-floor references, examined initial and revised captures."
+  },
+  {
+    "repository": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+    "license": "Apache-2.0",
+    "path": [
+      ".agents/skills/game-ui-ux",
+      ".agents/skills/godot-ui-control",
+      ".agents/skills/godot-3d-essentials",
+      ".agents/skills/godot-physics",
+      ".agents/skills/godot-export",
+      ".agents/skills/godot-gdscript-headless-testing"
+    ],
+    "status": "project files installed; manually loaded; automatic session discovery unverified",
+    "use_evidence": "Native Control UI, geographic data, input smoke test, and ARM64 export."
+  }
+]

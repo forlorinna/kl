@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=RealKL development candidate
+Signer #1 certificate SHA-256 digest: f3f7c6a781177948e75132be71eac6213c4284f91a9f6c46c284c33d571770f5
+Signer #1 certificate SHA-1 digest: b66e30196b070acefa88b60b3a95ec46b9aa2948
+Signer #1 certificate MD5 digest: 00fa2f87382b8563efe7f5f1716b4137
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 30bf3519d1e1f47a4e1356b8052614ff44813439f114054680f72df2019eeaa0
+Signer #1 public key SHA-1 digest: 861bea71fb049863528bfd44a63e93f2bdfa5bf4
+Signer #1 public key MD5 digest: 8cbdc9490a3d7abc800d7f21ee0cc371

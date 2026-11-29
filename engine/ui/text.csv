@@ -1,0 +1,24 @@
+keys,en,zh_CN,ms
+AREA_TITLE,KLCC exterior study,吉隆坡城中城室外样件,Kajian luar KLCC
+CANDIDATE,Development preview,开发预览,Pratonton pembangunan
+EXPLORE,Explore KLCC,探索 KLCC,Jelajah KLCC
+LANGUAGE,Language,语言,Bahasa
+LANG_NAME,English,中文,Bahasa Melayu
+AREA_STATUS,Park paths · preview,公园步道 · 预览,Laluan taman · pratonton
+MAP,Map,地图,Peta
+MAP_TITLE,KLCC Park map,KLCC 公园地图,Peta Taman KLCC
+PAUSE,Pause,暂停,Jeda
+RESUME,Resume,继续,Sambung
+TITLE,Main menu,主菜单,Menu utama
+CLOSE,Close,关闭,Tutup
+CENTER,Recenter,重新定位,Pusatkan
+BENCHMARK,Photographic 3D sample,实拍三维样件,Sampel 3D fotografi
+BACK,Back,返回,Kembali
+OCCLUSION,Mesh occlusion,网格遮挡,Oklusi jejaring
+RESOURCES,Offline resources,离线资源,Sumber luar talian
+RAIL_PACK,Rail reference · v1,轨道资料 · 第1版,Rujukan rel · v1
+PACK_READY,%s lines available · reference data only,已载入 %s 条线路 · 仅供参考,%s laluan tersedia · data rujukan
+PACK_MISSING,Optional pack · no playable rail in this preview,可选资源 · 本预览尚未开放乘车,Pek pilihan · tren belum boleh dinaiki
+PACK_ERROR,Unable to import rail reference (%s),无法导入轨道资料（%s）,Gagal mengimport rujukan rel (%s)
+IMPORT,Import PCK,导入 PCK,Import PCK
+NO_PICKER,The system file picker is unavailable,此环境无法打开系统文件选择器,Pemilih fail sistem tidak tersedia

@@ -1,0 +1,10 @@
+action,source,input,target
+explore,title,button,walk
+change_language,title,button,title
+map,walk,HUD button or M,map
+close_map,map,close or Android back,walk
+pause,walk,HUD pause or Escape,pause
+resume,pause,resume or Android back,walk
+title,pause,return button,title
+walk,walk,touch stick or WASD,walk
+look,walk,independent finger or captured mouse,walk
