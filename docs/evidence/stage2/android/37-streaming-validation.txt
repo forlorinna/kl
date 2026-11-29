@@ -1,0 +1,44 @@
+emulator (37, android-37.0)	Boot, install and launch with network disabled	﻿2026-11-29T02:18:59.8414986Z ##[group]Run set -euo pipefail
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8415281Z [36;1mset -euo pipefail[0m
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8415659Z [36;1mtools/run_android_emulator_validation.sh build/android 2>&1 | tee build/android/validation.txt[0m
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8454600Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8454904Z env:
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8455099Z   REALKL_RELEASE_TAG: android-ci-46214051652
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8455367Z   REALKL_ANDROID_API: 37
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8455573Z   REALKL_ANDROID_IMAGE: android-37.0
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8455884Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8456484Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:18:59.8456795Z ##[endgroup]
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:19:00.8036733Z /home/runner/work/_temp/android-tools.zip: OK
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:19:06.3319568Z yes: standard output: Broken pipe
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:03.6402480Z accel:
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:03.6403958Z 0
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:03.6416838Z KVM (version 12) is installed and usable.
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:03.6417226Z accel
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.1651063Z Loading local repository...                                                     
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.1652035Z [=========                              ] 25% Loading local repository...       
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.1652880Z [=========                              ] 25% Fetch remote repository...        
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.1653392Z [=======================================] 100% Fetch remote repository...       
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.1877062Z Auto-selecting single ABI x86_64
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.5589177Z * daemon not running; starting now at tcp:5037
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:04.6540975Z * daemon started successfully
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:59.3449308Z 17
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:59.4998203Z x86_64,arm64-v8a
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:59.5317352Z 4096
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:20:59.5555914Z Physical size: 1080x2400
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:11.7636272Z Performing Streamed Install
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:11.7644382Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:11.7645386Z 
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:11.7681617Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:32.8811501Z Performing Streamed Install
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:32.8816818Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:32.8826687Z 
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:32.8844804Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:32.8846976Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0021403Z Performing Streamed Install
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0022858Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0024002Z 
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0064996Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0066946Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:21:57.0068608Z adb: failed to install /home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: cmd: Failure calling service package: Broken pipe (32)
+emulator (37, android-37.0)	Boot, install and launch with network disabled	2026-11-29T02:22:09.1617148Z ##[error]Process completed with exit code 1.

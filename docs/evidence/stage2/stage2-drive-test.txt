@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Reached klcc at 7118.08861111111 m
+Reached trx at 10004.0886111111 m
+Reached pavilion at 11097.5886111111 m
+Reached merdeka118 at 14554.0886111111 m
+OSM route driven to 18564.068 m; steps=37418; largest physics step=0.50000000000045 m

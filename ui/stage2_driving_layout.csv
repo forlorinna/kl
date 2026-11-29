@@ -1,0 +1,7 @@
+control,baseline_1920x1080_HUD,coordinate_rule,interaction
+route,36 36 610 154,top left within system safe rectangle,Shows next real checkpoint and progress
+speed,814 893 292 150,horizontally centred on safe width,Shows speed and left-hand traffic reminder
+back,1722 36 162 78,pin to safe right 36,Returns to title
+brake,1588 904 140 140,pin before accelerator with 16 px gap,Hold brakes
+accelerator,1744 904 140 140,pin to safe right 36,Hold adds throttle
+route replay,36 36 610 154,same as route card,Labels accelerated footage

@@ -4,7 +4,9 @@ cd "$(dirname "$0")/.."
 sdk=${ANDROID_SDK_ROOT:-"$PWD/build/android-sdk"}
 tools="$sdk/build-tools/36.0.0"
 mkdir -p build/logs releases
-apk="$PWD/releases/RealKL-v0.1.0-candidate-arm64.apk"
+app_version=$(sed -nE 's/^version\/name="([0-9]+\.[0-9]+\.[0-9]+[-a-z0-9]*)"$/\1/p' engine/export_presets.cfg)
+test -n "$app_version"
+apk="$PWD/releases/RealKL-v$app_version-arm64.apk"
 if [[ ! -e build/realkl-candidate.jks ]]; then
     umask 077
     openssl rand -hex 24 > build/keystore.pass

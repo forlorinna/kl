@@ -1,0 +1,10 @@
+source,query,result,license_and_coverage,disposition
+https://github.com/search?q=Kuala+Lumpur+Gaussian+Splatting&type=repositories,Kuala Lumpur Gaussian Splatting,Returned six repositories including splatbench and a broad curation index,No verified qualifying KL photography or distribution licence,Not used
+https://github.com/search?q=Kuala+Lumpur+photogrammetry&type=repositories,Kuala Lumpur photogrammetry,Returned nine repositories largely links and unrelated research,No verified downloadable KL multiview set suitable for these landmarks,Not used
+https://huggingface.co/api/datasets?search=Kuala%20Lumpur,Kuala Lumpur,No matching dataset in the API result,No verified coverage,Not used
+https://huggingface.co/api/datasets?search=KLCC,KLCC,Two name matches for science-fiction datasets,No photographic coverage,Not used
+https://zenodo.org/,"Kuala Lumpur AND (photogrammetry OR LiDAR OR Gaussian splatting)",Reviewed first ten results,Returned unrelated coverage including Batu Caves species observations and forest benchmarks,Not used
+https://zenodo.org/,Malaysia digital twin reconstruction,Reviewed first ten results,Returned unrelated technical papers and preprints,Not used
+https://api.figshare.com/v2/articles/search,Kuala Lumpur photogrammetry and Kuala Lumpur LiDAR,Empty results for both exact API searches,No verified coverage,Not used
+https://rsopendata.mysa.gov.my/index.php,MYSA remote-sensing catalogue,Public catalogue reviewed,No verified high-detail redistributable landmark scan identified,Not used
+https://registry.opendata.aws/copernicus-dem/,Copernicus GLO-30 Kuala Lumpur N03 E101,Downloaded and hashed actual tile,30 m surface heights including buildings and vegetation,Used for approximate terrain only

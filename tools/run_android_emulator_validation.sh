@@ -2,7 +2,7 @@
 set -euo pipefail
 
 evidence="$(realpath "$1")"
-image="system-images;${REALKL_ANDROID_IMAGE:?};google_apis;x86_64"
+image="system-images;${REALKL_ANDROID_IMAGE:?};${REALKL_ANDROID_VARIANT:-google_apis};x86_64"
 sdk="$RUNNER_TEMP/android-emulator-sdk"
 archive="$RUNNER_TEMP/android-tools.zip"
 mkdir -p "$sdk/cmdline-tools"
@@ -36,7 +36,10 @@ done
 test "$("${adb[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = "$REALKL_ANDROID_API"
 "${adb[@]}" shell 'getprop ro.build.version.release; getprop ro.product.cpu.abilist; getconf PAGE_SIZE; wm size' | tee "$evidence/guest.txt"
 grep -q 'arm64-v8a' "$evidence/guest.txt"
-apk="$evidence/release/RealKL-v0.1.0-candidate-arm64.apk"
+shopt -s nullglob
+candidates=("$evidence"/release/RealKL-v*-arm64.apk)
+test "${#candidates[@]}" -eq 1
+apk="${candidates[0]}"
 for attempt in 1 2 3; do
     "${adb[@]}" shell cmd package list packages android > "$evidence/package-readiness.txt" 2>&1 || true
     if timeout 100s "${adb[@]}" install --streaming "$apk" 2>&1 | tee -a "$evidence/install.txt"; then
@@ -76,5 +79,23 @@ width, height = struct.unpack('>II', header[16:24])
 assert width > height and height >= 540, (width, height)
 print(f'Foreground landscape capture: {width} × {height}')
 PY
+if [[ "$(basename "$apk")" == RealKL-v0.2.* ]]; then
+    read -r width height < <(python3 - "$evidence/title.png" <<'PY'
+import struct, sys
+with open(sys.argv[1], "rb") as screenshot:
+    print(*struct.unpack(">II",screenshot.read(24)[16:24]))
+PY
+)
+    "${adb[@]}" shell input tap "$((300 * height / 1080))" "$((831 * height / 1080))"
+    sleep 12
+    "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-launch.txt"
+    grep -q 'REALKL_CORRIDOR_READY' "$evidence/corridor-launch.txt"
+    "${adb[@]}" exec-out screencap -p > "$evidence/corridor.png"
+    pedal_x="$((width - 105 * height / 1080))"
+    pedal_y="$((968 * height / 1080))"
+    "${adb[@]}" shell input swipe "$pedal_x" "$pedal_y" "$pedal_x" "$pedal_y" 4300
+    "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-driving.txt"
+    grep -q 'REALKL_CORRIDOR_MOVED' "$evidence/corridor-driving.txt"
+fi
 "${adb[@]}" install --streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
 grep -q '^Success' "$evidence/same-version-reinstall.txt"

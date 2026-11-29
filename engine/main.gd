@@ -2,12 +2,14 @@ extends Node3D
 
 const MapCanvas = preload("res://map_canvas.gd")
 const RailPack = preload("res://rail_pack.gd")
+const DataranPack = preload("res://dataran_pack.gd")
 const TOWER = preload("res://art/petronas.glb")
 const PARK = preload("res://art/klcc_terrain.glb")
 
 var state := ""
 var locale := "en"
 var rail_pack: RefCounted
+var dataran_pack: RefCounted
 var import_error: int = OK
 var colors: Dictionary
 var feature_data: Dictionary
@@ -34,6 +36,8 @@ func _ready() -> void:
 	feature_data = _json("res://data/klcc_map.json")
 	rail_pack = RailPack.new()
 	rail_pack.mount_saved()
+	dataran_pack = DataranPack.new()
+	dataran_pack.mount_saved()
 	_setup_world()
 	var layer := CanvasLayer.new()
 	add_child(layer)
@@ -223,7 +227,7 @@ func _button(parent: Control, key: String, area: Rect2, callback: Callable, prim
 	return button
 
 func _title(width: float) -> void:
-	_panel(viewport_ui, Rect2(80,200,560,632), Color("#0B1118DD"))
+	_panel(viewport_ui, Rect2(80,200,560,732), Color("#0B1118DD"))
 	_label(viewport_ui, "Project Real KL", Rect2(96,224,516,86), 64)
 	_label(viewport_ui, tr("AREA_TITLE"), Rect2(96,312,480,58), 26)
 	_button(viewport_ui, "EXPLORE", Rect2(96,390,480,84), func(): _change_state("walk"), true)
@@ -231,6 +235,7 @@ func _title(width: float) -> void:
 	lang.text = tr("LANGUAGE") + "  /  " + tr("LANG_NAME")
 	_button(viewport_ui, "BENCHMARK", Rect2(96,590,480,84), func(): get_tree().change_scene_to_file("res://benchmark/benchmark.tscn"))
 	_button(viewport_ui, "RESOURCES", Rect2(96,690,480,84), func(): _change_state("resources"))
+	_button(viewport_ui, "DRIVE_OPEN", Rect2(96,790,480,84), func(): get_tree().change_scene_to_file("res://driving/corridor.tscn"))
 	var note := _label(viewport_ui, tr("CANDIDATE"), Rect2(width-520,1000,484,42), 22)
 	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 
@@ -378,29 +383,36 @@ func _capture(path: String) -> void:
 func _resources(width: float) -> void:
 	var panel_width := minf(1360.0, width - 72.0)
 	var x := (width - panel_width) * .5
-	_panel(viewport_ui, Rect2(x,100,panel_width,550), Color("#0B1118F3"))
+	_panel(viewport_ui, Rect2(x,100,panel_width,670), Color("#0B1118F3"))
 	_label(viewport_ui, tr("RESOURCES"), Rect2(x+32,126,panel_width-64,72), 44)
-	_label(viewport_ui, tr("RAIL_PACK"), Rect2(x+32,227,panel_width-64,57), 35)
+	_label(viewport_ui, tr("RAIL_PACK"), Rect2(x+32,228,panel_width-380,54), 35)
 	var info := tr("PACK_READY") % rail_pack.route_count() if rail_pack.mounted else tr("PACK_MISSING")
-	_label(viewport_ui, info, Rect2(x+32,292,panel_width-64,44), 26)
-	if import_error != OK:
-		_label(viewport_ui, tr("PACK_ERROR") % error_string(import_error), Rect2(x+32,357,panel_width-64,42), 23, true)
+	_label(viewport_ui, info, Rect2(x+32,289,panel_width-380,44), 26)
+	_label(viewport_ui, tr("DATARAN_PACK"), Rect2(x+32,382,panel_width-380,54), 35)
+	var artwork := tr("DATARAN_READY") if dataran_pack.mounted else tr("DATARAN_OPTIONAL")
+	_label(viewport_ui, artwork, Rect2(x+32,444,panel_width-380,44), 26)
 	var supported := !OS.has_feature("mobile") or DisplayServer.has_feature(DisplayServer.FEATURE_NATIVE_DIALOG_FILE)
-	var pick := _button(viewport_ui, "IMPORT", Rect2(x+32,454,260,72), _pick_pack, true)
-	pick.disabled = !supported
-	if !supported:
-		_label(viewport_ui, tr("NO_PICKER"), Rect2(x+32,539,panel_width-64,54), 24)
-	_button(viewport_ui, "BACK", Rect2(x+312,454,190,72), func(): _change_state("title"))
+	var rail_import := _button(viewport_ui,"IMPORT",Rect2(x+panel_width-292,247,260,72),
+		func(): _pick_pack("RAIL_PACK",rail_pack),true)
+	var art_import := _button(viewport_ui,"IMPORT",Rect2(x+panel_width-292,401,260,72),
+		func(): _pick_pack("DATARAN_PACK",dataran_pack),true)
+	rail_import.disabled = !supported
+	art_import.disabled = !supported
+	if import_error != OK:
+		_label(viewport_ui,tr("PACK_ERROR") % error_string(import_error),Rect2(x+32,522,panel_width-64,42),23,true)
+	elif !supported:
+		_label(viewport_ui,tr("NO_PICKER"),Rect2(x+32,522,panel_width-64,42),24)
+	_button(viewport_ui,"BACK",Rect2(x+32,639,190,72),func(): _change_state("title"))
 
-func _pick_pack() -> void:
+func _pick_pack(label: String, pack: RefCounted) -> void:
 	var picker := FileDialog.new()
-	picker.title = tr("RAIL_PACK")
+	picker.title = tr(label)
 	picker.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	picker.access = FileDialog.ACCESS_FILESYSTEM
 	picker.use_native_dialog = DisplayServer.has_feature(DisplayServer.FEATURE_NATIVE_DIALOG_FILE)
 	picker.add_filter("*.pck","RealKL PCK")
 	picker.file_selected.connect(func(path: String):
-		import_error = rail_pack.import_pack(path)
+		import_error = pack.import_pack(path)
 		picker.queue_free()
 		_layout())
 	picker.canceled.connect(picker.queue_free)

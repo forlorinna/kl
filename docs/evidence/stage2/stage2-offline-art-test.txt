@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Resumed from 524288 actual bytes; SHA-256 verified; Godot instantiated 1 root children

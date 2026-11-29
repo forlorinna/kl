@@ -22,3 +22,7 @@ APK 为独立 Android ARM64 包。查看同目录 SHA256SUMS.txt，再从 Androi
 5. 另行提供 Blender 母版归档。data/raw 原始地图文件需从记录的合法来源重获。
 
 Runtime screenshot assets and source references are in docs/evidence.
+
+第二阶段开发候选
+从主菜单选择“从文良港出发”，可沿真实路网引导驾驶至市中心的五个目的地。桌面 W 加速、S 刹车、A/D 在车道内微调。Android 使用屏幕上的油门和刹车。
+把 RealKL-dataran-art-v1.pck 导入“独立广场历史建筑外观”，可在路线末段查看苏丹阿都沙末大厦外景。项目文档 docs/stage2.md 说明了现场验收、地形与设备测试限制。

@@ -1,0 +1,1 @@
+West facade reference photo by Ahmad Rithauddin, Sultan Abdul Samad Building (6843885595), CC BY 2.0. The photo in compare.jpg was resized and paired with the Blender render. Source https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Samad_Building_(6843885595).jpg.

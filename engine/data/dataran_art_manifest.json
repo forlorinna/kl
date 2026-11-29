@@ -1,0 +1,19 @@
+{
+  "pack_id": "dataran-art",
+  "version": 1,
+  "engine_version": "4.7.2",
+  "region": "Dataran Merdeka",
+  "bytes": 9006928,
+  "unpacked_bytes": 9006712,
+  "sha256": "b4751cef0b0cf3cfff3f4fb29d1693d040a60e3fe5a1b97684d10f080159259c",
+  "dependencies": [],
+  "relative_paths": [
+    "res://packs/dataran/sultan_abdul_samad.glb"
+  ],
+  "asset_count": 1,
+  "license_manifest": {
+    "footprint": "ODbL-1.0",
+    "texture": "CC0-1.0",
+    "provenance": "assets/source/blender/sultan_abdul_samad"
+  }
+}

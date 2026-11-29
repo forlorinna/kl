@@ -67,7 +67,11 @@ jobs:
           mkdir -p releases build/test-data
           godot --headless --path engine --editor --import
           godot --headless --path engine --script "$PWD/tools/pack_rail_reference.gd" -- "$PWD/world/transit/transit_graph.json" "$PWD/releases/RealKL-rail-reference-v1.pck"
+          godot --headless --path engine --script "$PWD/tools/pack_rail_reference.gd" -- "$PWD/engine/art/sultan_abdul_samad.glb" "$PWD/releases/RealKL-dataran-art-v1.pck" res://packs/dataran/sultan_abdul_samad.glb
+          cp engine/data/dataran_art_manifest.json releases/RealKL-dataran-art-v1.manifest.json
           XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/smoke.gd" -- "$PWD/releases/RealKL-rail-reference-v1.pck"
+          XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/driving_corridor.gd"
+          XDG_DATA_HOME="$PWD/build/test-data" godot --headless --path engine --script "$PWD/tests/offline_art_pack.gd" -- "$PWD/releases/RealKL-dataran-art-v1.pck"
           tools/build_android.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -101,12 +105,12 @@ jobs:
           NOTES
           (
             cd releases
-            sha256sum RealKL-v0.1.0-candidate-arm64.apk RealKL-rail-reference-v1.pck > SHA256SUMS.txt
+            sha256sum ./*.apk ./*.pck ./*.manifest.json > SHA256SUMS.txt
             sha256sum -c SHA256SUMS.txt
           )
           gh release create "$tag" --target "$GITHUB_SHA" --title 'RealKL Android 构建候选' \
             --notes-file build/release-notes.md --prerelease \
-            releases/RealKL-v0.1.0-candidate-arm64.apk releases/RealKL-rail-reference-v1.pck releases/SHA256SUMS.txt
+            releases/*.apk releases/*.pck releases/*.manifest.json releases/SHA256SUMS.txt
           mkdir -p build/release-redownload
           gh release download "$tag" --dir build/release-redownload
           cmp releases/SHA256SUMS.txt build/release-redownload/SHA256SUMS.txt

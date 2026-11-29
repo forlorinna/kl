@@ -1,0 +1,28 @@
+/home/runner/work/_temp/android-tools.zip: OK
+yes: standard output: Broken pipe
+accel:
+0
+KVM (version 12) is installed and usable.
+accel
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       [=========                              ] 25% Fetch remote repository...        [=======================================] 100% Fetch remote repository...       
+Auto-selecting single ABI x86_64
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+16
+x86_64,arm64-v8a
+4096
+Physical size: 1080x2400
+/home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: 1 file pushed, 0 skipped. 32.9 MB/s (75124999 bytes in 2.180s)
+Performing Push Install
+Success
+Starting: Intent { cmp=com.realkl.citylife/com.godot.game.GodotAppLauncher }
+Status: ok
+LaunchState: COLD
+Activity: com.realkl.citylife/com.godot.game.GodotApp
+TotalTime: 8643
+WaitTime: 8684
+Complete
+Foreground landscape capture: 2400 × 1080
+/home/runner/work/kl/kl/build/android/release/RealKL-v0.1.0-candidate-arm64.apk: 1 file pushed, 0 skipped. 178.4 MB/s (75124999 bytes in 0.402s)
+Performing Push Install
+Success

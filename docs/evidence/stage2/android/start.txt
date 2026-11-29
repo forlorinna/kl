@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.realkl.citylife/com.godot.game.GodotAppLauncher }
+Status: ok
+LaunchState: COLD
+Activity: com.realkl.citylife/com.godot.game.GodotApp
+TotalTime: 8643
+WaitTime: 8684
+Complete

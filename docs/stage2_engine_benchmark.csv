@@ -1,0 +1,7 @@
+renderer,scene,width,height,frames,fps_mean,frame_p95_ms,engine_tracked_memory_mib,adapter
+gl_compatibility,klcc,960,540,30,7.55,188.66,40.39,"llvmpipe (LLVM 19.1.7, 256 bits)"
+gl_compatibility,occlusion,960,540,30,8.24,136.63,90.64,"llvmpipe (LLVM 19.1.7, 256 bits)"
+gl_compatibility,splat,960,540,30,7.66,147.03,90.64,"llvmpipe (LLVM 19.1.7, 256 bits)"
+mobile,klcc,960,540,30,9.98,114.34,47.82,"llvmpipe (LLVM 19.1.7, 256 bits)"
+mobile,occlusion,960,540,30,7.59,139.04,97.21,"llvmpipe (LLVM 19.1.7, 256 bits)"
+mobile,splat,960,540,30,6.45,168.93,97.25,"llvmpipe (LLVM 19.1.7, 256 bits)"

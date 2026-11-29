@@ -22,3 +22,15 @@ PACK_MISSING,Optional pack · no playable rail in this preview,可选资源 · �
 PACK_ERROR,Unable to import rail reference (%s),无法导入轨道资料（%s）,Gagal mengimport rujukan rel (%s)
 IMPORT,Import PCK,导入 PCK,Import PCK
 NO_PICKER,The system file picker is unavailable,此环境无法打开系统文件选择器,Pemilih fail sistem tidak tersedia
+DRIVE_OPEN,Drive from Setapak,从文良港出发,Pandu dari Setapak
+DRIVE_SCOPE,OSM road corridor • guided drive,真实路网 · 引导驾驶,Koridor jalan OSM • pemanduan berpandu
+DRIVE_REPLAY,Accelerated corridor replay,道路全程加速回放,Ulang tayang koridor dipercepat
+DRIVE_AERIAL,Corridor view • %d m above local sample,道路概览 · 距当地采样面 %d 米,Pandangan koridor • %d m di atas titik sampel
+DRIVE_KEEP_LEFT,Keep left,靠左行驶,Pandu di kiri
+DRIVE_KEYS,W accelerate   S brake   A/D steer,W 加速   S 刹车   A/D 转向,W pecut   S brek   A/D belok
+DRIVE_BRAKE,Brake,刹车,Brek
+DRIVE_GO,Accelerate,加速,Pecut
+DRIVE_END,Dataran Merdeka • route complete,抵达独立广场,Dataran Merdeka • laluan selesai
+DATARAN_PACK,Dataran heritage exterior,独立广场历史建筑外观,Fasad warisan Dataran
+DATARAN_READY,Installed • visible along the driving route,已安装 · 可在驾驶路线中查看,Dipasang • kelihatan di laluan pemanduan
+DATARAN_OPTIONAL,Optional exterior model and PBR materials,可选外观模型和 PBR 材质,Model fasad dan bahan PBR pilihan
