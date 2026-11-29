@@ -81,33 +81,27 @@ for attempt in $(seq 1 15); do
     pid="$("${adb[@]}" shell pidof "$package" | tr -d '\r' || true)"
     if [[ -n "$pid" ]]; then
         "${adb[@]}" logcat -d --pid "$pid" > "$evidence/app.txt"
-        if grep -q 'Godot Engine' "$evidence/app.txt"; then break; fi
+        if grep -Eq 'Using Device|OpenGL API' "$evidence/app.txt"; then break; fi
     fi
     sleep 3
 done
-grep -q 'Godot Engine' "$evidence/app.txt"
+grep -Eq 'Using Device|OpenGL API' "$evidence/app.txt"
 "${adb[@]}" shell dumpsys window windows > "$evidence/windows.txt"
-if grep -qi 'ImmersiveModeConfirmation.*isVisible=true' "$evidence/windows.txt"; then
-    timeout 15s "${adb[@]}" shell uiautomator dump /data/local/tmp/realkl-windows.xml
-    "${adb[@]}" exec-out cat /data/local/tmp/realkl-windows.xml > "$evidence/windows.xml"
-    read -r tutorial_x tutorial_y < <(python3 - "$evidence/windows.xml" <<'PY'
-import re
-import sys
-from xml.etree import ElementTree
-for node in ElementTree.parse(sys.argv[1]).iter("node"):
-    if node.get("package") == "com.android.systemui" and (
-        node.get("text") == "Got it" or node.get("resource-id") == "com.android.systemui:id/ok"
-    ):
-        x0, y0, x1, y1 = map(int, re.findall(r"[0-9]+", node.get("bounds", "")))
-        print((x0 + x1) // 2, (y0 + y1) // 2)
-        break
-else:
-    raise SystemExit("Unable to identify the Android fullscreen tutorial button")
+if grep -Eq 'Window #[0-9]+ Window\{[^}]* ImmersiveModeConfirmation\}' "$evidence/windows.txt"; then
+    "${adb[@]}" exec-out screencap -p > "$evidence/system-fullscreen-tutorial.png"
+    read -r tutorial_x tutorial_y < <(python3 - "$evidence/system-fullscreen-tutorial.png" <<'PY'
+import struct, sys
+with open(sys.argv[1], "rb") as screenshot:
+    width, height = struct.unpack(">II", screenshot.read(24)[16:24])
+# Pixel 7 landscape's standard system dialog, measured from the observed
+# confirmation screenshot. This branch is only used with that window present.
+print(round(width * .709), round(height * .462))
 PY
 )
     "${adb[@]}" shell input tap "$tutorial_x" "$tutorial_y"
-    sleep 2
+    "${adb[@]}" shell dumpsys window windows > "$evidence/windows-after-confirmation.txt"
 fi
+sleep 12
 "${adb[@]}" exec-out screencap -p > "$evidence/title.png"
 "${adb[@]}" shell dumpsys activity activities > "$evidence/activities.txt"
 grep -E 'topResumedActivity|mResumedActivity' "$evidence/activities.txt" | grep -q "$package"
@@ -127,9 +121,12 @@ with open(sys.argv[1], "rb") as screenshot:
     print(*struct.unpack(">II",screenshot.read(24)[16:24]))
 PY
 )
-    "${adb[@]}" shell input tap "$((300 * height / 1080))" "$((831 * height / 1080))"
-    sleep 12
-    "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-launch.txt"
+    for attempt in 1 2 3; do
+        "${adb[@]}" shell input tap "$((300 * height / 1080))" "$((831 * height / 1080))"
+        sleep 9
+        "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-launch.txt"
+        if grep -q 'REALKL_CORRIDOR_READY' "$evidence/corridor-launch.txt"; then break; fi
+    done
     grep -q 'REALKL_CORRIDOR_READY' "$evidence/corridor-launch.txt"
     "${adb[@]}" exec-out screencap -p > "$evidence/corridor.png"
     pedal_x="$((width - 105 * height / 1080))"
