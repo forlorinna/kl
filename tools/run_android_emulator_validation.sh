@@ -63,7 +63,10 @@ done
 grep -q '^Success' "$evidence/install.txt"
 if [[ -f "$baseline" ]]; then
     "${adb[@]}" shell dumpsys package "$package" > "$evidence/upgrade-after.txt"
-    grep -Eq 'versionCode=2( |$)' "$evidence/upgrade-after.txt"
+    expected_name="$(basename "$apk" | sed -E 's/^RealKL-v(.*)-arm64\.apk$/\1/')"
+    grep -Fq "versionName=$expected_name" "$evidence/upgrade-after.txt"
+    upgraded_code="$(sed -nE 's/^[[:space:]]*versionCode=([0-9]+).*/\1/p' "$evidence/upgrade-after.txt" | head -1)"
+    test "$upgraded_code" -gt 1
 fi
 activity="$package/com.godot.game.GodotAppLauncher"
 "${adb[@]}" shell cmd connectivity airplane-mode enable
@@ -134,6 +137,11 @@ PY
     "${adb[@]}" shell input swipe "$pedal_x" "$pedal_y" "$pedal_x" "$pedal_y" 4300
     "${adb[@]}" logcat -d --pid "$pid" > "$evidence/corridor-driving.txt"
     grep -q 'REALKL_CORRIDOR_MOVED' "$evidence/corridor-driving.txt"
+fi
+if grep -Ei 'Program linking failed|active uniforms exceed|Could not initialize Vulkan|Fatal signal' \
+    "$evidence/app.txt" "$evidence"/corridor-*.txt; then
+    echo 'The observed application had a graphics failure.'
+    exit 1
 fi
 "${adb[@]}" install --streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
 grep -q '^Success' "$evidence/same-version-reinstall.txt"

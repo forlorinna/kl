@@ -19,7 +19,7 @@ locale/translations=PackedStringArray("res://ui/text.en.translation", "res://ui/
 
 [rendering]
 renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method.mobile="mobile"
 textures/vram_compression/import_etc2_astc=true
 environment/defaults/default_clear_color=Color(0.52, 0.67, 0.73, 1)
 
