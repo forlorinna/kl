@@ -22,7 +22,7 @@ mkdir -p "$ANDROID_AVD_HOME"
 cli="$sdk/cmdline-tools/latest/bin"
 "$cli/sdkmanager" --sdk_root="$sdk" --licenses < <(yes 2>/dev/null) > "$evidence/licenses.txt"
 "$cli/sdkmanager" --sdk_root="$sdk" platform-tools emulator "$image" > "$evidence/packages.txt" 2>&1
-"$sdk/emulator/emulator" -version > "$evidence/emulator-version.txt" 2>&1
+grep '^Pkg.Revision' "$sdk/emulator/source.properties" | tee "$evidence/emulator-version.txt"
 "$sdk/emulator/emulator" -accel-check | tee "$evidence/acceleration.txt"
 "$cli/avdmanager" create avd --name RealKLTest --package "$image" --device pixel_7 < <(printf 'no\n')
 display_args=(-no-window)

@@ -82,6 +82,11 @@ jobs:
           test "$(cat build/android/release/source-commit.txt)" = "$GITHUB_SHA"
           (cd build/android/release && sha256sum -c SHA256SUMS.txt) | tee build/android/release-sha256.txt
           cp build/android/release/{source-commit,candidate-renderer,candidate-elf}.txt build/android/
+      - name: Install X11 and Mesa for windowed emulator tests
+        if: inputs.emulator_display == 'x11'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --no-install-recommends -y xvfb xauth libgl1-mesa-dri
       - name: Boot, install and launch with network disabled
         shell: bash
         run: |
