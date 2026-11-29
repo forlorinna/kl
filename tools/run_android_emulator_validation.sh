@@ -1,0 +1,71 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+evidence="$(realpath "$1")"
+image="system-images;${REALKL_ANDROID_IMAGE:?};google_apis;x86_64"
+sdk="$RUNNER_TEMP/android-emulator-sdk"
+archive="$RUNNER_TEMP/android-tools.zip"
+mkdir -p "$sdk/cmdline-tools"
+curl -fsSL https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip -o "$archive"
+printf '%s  %s\n' 7ec965280a073311c339e571cd5de778b9975026cfcbe79f2b1cdcb1e15317ee "$archive" | sha256sum -c -
+unzip -q "$archive" -d "$RUNNER_TEMP/android-emulator-cli"
+mv "$RUNNER_TEMP/android-emulator-cli/cmdline-tools" "$sdk/cmdline-tools/latest"
+export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+export ANDROID_AVD_HOME="$RUNNER_TEMP/android-avd"
+mkdir -p "$ANDROID_AVD_HOME"
+cli="$sdk/cmdline-tools/latest/bin"
+"$cli/sdkmanager" --sdk_root="$sdk" --licenses < <(yes) > "$evidence/licenses.txt"
+"$cli/sdkmanager" --sdk_root="$sdk" platform-tools emulator "$image" > "$evidence/packages.txt" 2>&1
+"$sdk/emulator/emulator" -accel-check | tee "$evidence/acceleration.txt"
+"$cli/avdmanager" create avd --name RealKLTest --package "$image" --device pixel_7 < <(printf 'no\n')
+"$sdk/emulator/emulator" -avd RealKLTest -accel on -no-window -no-audio -no-metrics -no-boot-anim -no-snapshot -gpu swiftshader -cores 2 -memory 3072 > "$evidence/emulator.txt" 2>&1 &
+emulator_pid=$!
+adb=("$sdk/platform-tools/adb" -s emulator-5554)
+finish() {
+    timeout 15s "${adb[@]}" logcat -d -t 800 > "$evidence/logcat.txt" 2>&1 || true
+    kill "$emulator_pid" 2>/dev/null || true
+}
+trap finish EXIT
+timeout 90s "${adb[@]}" wait-for-device
+for attempt in $(seq 1 65); do
+    boot="$(timeout 8s "${adb[@]}" shell getprop sys.boot_completed | tr -d '\r' || true)"
+    if [[ "$boot" == 1 ]]; then break; fi
+    sleep 5
+done
+[[ "$boot" == 1 ]]
+test "$("${adb[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = "$REALKL_ANDROID_API"
+"${adb[@]}" shell 'getprop ro.build.version.release; getprop ro.product.cpu.abilist; getconf PAGE_SIZE; wm size' | tee "$evidence/guest.txt"
+grep -q 'arm64-v8a' "$evidence/guest.txt"
+apk="$evidence/release/RealKL-v0.1.0-candidate-arm64.apk"
+"${adb[@]}" install --no-streaming "$apk" | tee "$evidence/install.txt"
+grep -q '^Success' "$evidence/install.txt"
+package=com.realkl.citylife
+activity="$package/com.godot.game.GodotAppLauncher"
+"${adb[@]}" shell cmd connectivity airplane-mode enable
+"${adb[@]}" shell svc wifi disable
+test "$("${adb[@]}" shell settings get global airplane_mode_on | tr -d '\r')" = 1
+"${adb[@]}" shell am start -W -n "$activity" | tee "$evidence/start.txt"
+grep -q '^Status: ok' "$evidence/start.txt"
+for attempt in $(seq 1 15); do
+    pid="$("${adb[@]}" shell pidof "$package" | tr -d '\r' || true)"
+    if [[ -n "$pid" ]]; then
+        "${adb[@]}" logcat -d --pid "$pid" > "$evidence/app.txt"
+        if grep -q 'Godot Engine' "$evidence/app.txt"; then break; fi
+    fi
+    sleep 3
+done
+grep -q 'Godot Engine' "$evidence/app.txt"
+"${adb[@]}" exec-out screencap -p > "$evidence/title.png"
+"${adb[@]}" shell dumpsys activity activities > "$evidence/activities.txt"
+grep -E 'topResumedActivity|mResumedActivity' "$evidence/activities.txt" | grep -q "$package"
+python3 - "$evidence/title.png" <<'PY'
+import struct, sys
+with open(sys.argv[1], 'rb') as screenshot:
+    header = screenshot.read(24)
+assert header[:8] == b'\x89PNG\r\n\x1a\n'
+width, height = struct.unpack('>II', header[16:24])
+assert width > height and height >= 540, (width, height)
+print(f'Foreground landscape capture: {width} × {height}')
+PY
+"${adb[@]}" install --no-streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
+grep -q '^Success' "$evidence/same-version-reinstall.txt"
