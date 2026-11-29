@@ -56,9 +56,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          tools/run_android_emulator_validation.sh build/android > build/android/validation.txt 2>&1
+          tools/run_android_emulator_validation.sh build/android 2>&1 | tee build/android/validation.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: Android-${{ matrix.api }}-runtime-evidence
-          path: build/android
+          path: |
+            build/android
+            !build/android/release/

@@ -37,7 +37,16 @@ test "$("${adb[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = "$REALKL
 "${adb[@]}" shell 'getprop ro.build.version.release; getprop ro.product.cpu.abilist; getconf PAGE_SIZE; wm size' | tee "$evidence/guest.txt"
 grep -q 'arm64-v8a' "$evidence/guest.txt"
 apk="$evidence/release/RealKL-v0.1.0-candidate-arm64.apk"
-"${adb[@]}" install --no-streaming "$apk" | tee "$evidence/install.txt"
+for attempt in 1 2 3; do
+    "${adb[@]}" shell cmd package list packages android > "$evidence/package-readiness.txt" 2>&1 || true
+    if timeout 100s "${adb[@]}" install --streaming "$apk" 2>&1 | tee -a "$evidence/install.txt"; then
+        break
+    fi
+    if ! tail -8 "$evidence/install.txt" | grep -Ei 'Broken pipe|device.*booting|offline|closed'; then
+        break
+    fi
+    sleep 12
+done
 grep -q '^Success' "$evidence/install.txt"
 package=com.realkl.citylife
 activity="$package/com.godot.game.GodotAppLauncher"
@@ -67,5 +76,5 @@ width, height = struct.unpack('>II', header[16:24])
 assert width > height and height >= 540, (width, height)
 print(f'Foreground landscape capture: {width} × {height}')
 PY
-"${adb[@]}" install --no-streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
+"${adb[@]}" install --streaming -r "$apk" | tee "$evidence/same-version-reinstall.txt"
 grep -q '^Success' "$evidence/same-version-reinstall.txt"
